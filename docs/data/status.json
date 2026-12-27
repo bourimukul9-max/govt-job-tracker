@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "last_updated_ist": "",
+  "last_run_iso": "",
+  "date": "",
+  "session": "Morning",
+  "new_count": 0,
+  "discovered_new_count": 0,
+  "summary_language": "Bengali",
+  "dashboard_url": "",
+  "tags": [
+    "ITI / Sarkari",
+    "10th Pass",
+    "ITI",
+    "Diploma"
+  ],
+  "ai_status": "idle",
+  "ai_error": null,
+  "sites": [
+    {
+      "id": "anilsiriti",
+      "name": "Anil Sir ITI",
+      "tag": "ITI / Sarkari",
+      "url": "https://anilsiriti.in/category/sarkari-result-com/",
+      "type": "wordpress_list",
+      "status": "pending",
+      "parser": "",
+      "fetched_count": 0,
+      "new_count": 0,
+      "error": null,
+      "checked_at_ist": ""
+    },
+    {
+      "id": "fja_10th",
+      "name": "FreeJobAlert - 10th Pass",
+      "tag": "10th Pass",
+      "url": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
+      "type": "job_table",
+      "status": "pending",
+      "parser": "",
+      "fetched_count": 0,
+      "new_count": 0,
+      "error": null,
+      "checked_at_ist": ""
+    },
+    {
+      "id": "fja_iti",
+      "name": "FreeJobAlert - ITI",
+      "tag": "ITI",
+      "url": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
+      "type": "job_table",
+      "status": "pending",
+      "parser": "",
+      "fetched_count": 0,
+      "new_count": 0,
+      "error": null,
+      "checked_at_ist": ""
+    },
+    {
+      "id": "fja_diploma",
+      "name": "FreeJobAlert - Diploma",
+      "tag": "Diploma",
+      "url": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
+      "type": "job_table",
+      "status": "pending",
+      "parser": "",
+      "fetched_count": 0,
+      "new_count": 0,
+      "error": null,
+      "checked_at_ist": ""
+    }
+  ],
+  "notification_sent": false,
+  "notification_status": "disabled"
+}
