@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="bn" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>সরকারি চাকরি ট্র্যাকার — দৈনিক বাংলা সারসংক্ষেপ</title>
+    <meta
+      name="description"
+      content="সকাল ও বিকেলের স্বয়ংক্রিয় সরকারি চাকরির বিজ্ঞপ্তি এবং সহজ বাংলা AI সারসংক্ষেপ ড্যাশবোর্ড।"
+    />
+    <meta name="theme-color" content="#0F5257" id="meta-theme-color" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="চাকরি ট্র্যাকার" />
+
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("jobtracker_theme");
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme = saved === "dark" || saved === "light" ? saved : prefersDark ? "dark" : "light";
+          document.documentElement.setAttribute("data-theme", theme);
+          var meta = document.getElementById("meta-theme-color");
+          if (meta) meta.setAttribute("content", theme === "dark" ? "#0F1419" : "#0F5257");
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div class="brand">
+          <img
+            src="./icons/icon.svg"
+            alt=""
+            width="38"
+            height="38"
+            class="brand-icon"
+          />
+          <div class="brand-text">
+            <h1 class="brand-title">সরকারি চাকরি ট্র্যাকার</h1>
+            <p class="brand-sub">সকাল ও বিকেলের স্বয়ংক্রিয় বাংলা সারসংক্ষেপ</p>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button
+            type="button"
+            id="status-toggle"
+            class="status-pill"
+            aria-expanded="false"
+            aria-controls="status-panel"
+            title="সাইটের স্ট্যাটাস দেখুন"
+          >
+            <span class="status-dot" id="status-dot" aria-hidden="true"></span>
+            <span id="status-pill-text">লোড হচ্ছে...</span>
+          </button>
+
+          <button
+            type="button"
+            id="install-btn"
+            class="icon-text-btn install-btn"
+            hidden
+            title="অ্যাপ হিসেবে ইনস্টল করুন"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12" />
+              <path d="m7 10 5 5 5-5" />
+              <path d="M5 21h14" />
+            </svg>
+            <span>ইনস্টল</span>
+          </button>
+
+          <button
+            type="button"
+            id="refresh-btn"
+            class="icon-btn"
+            title="নতুন ডেটা রিফ্রেশ করুন"
+            aria-label="ডেটা রিফ্রেশ করুন"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+              <path d="M21 3v6h-6" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn"
+            title="থিম পরিবর্তন করুন"
+            aria-label="লাইট বা ডার্ক মোড পরিবর্তন করুন"
+          >
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="meta-strip">
+        <div class="container meta-strip-inner">
+          <span class="meta-updated" id="last-updated-text">সর্বশেষ আপডেট: অপেক্ষায়...</span>
+          <span class="meta-session-note" id="ai-status-note"></span>
+        </div>
+      </div>
+
+      <section id="status-panel" class="status-panel" hidden aria-label="সাইট স্ট্যাটাস বিস্তারিত">
+        <div class="container status-panel-inner">
+          <div class="status-panel-head">
+            <h2>কনফিগার করা সাইটের অবস্থা</h2>
+            <button type="button" id="status-close" class="icon-btn-sm" aria-label="বন্ধ করুন">✕</button>
+          </div>
+          <div id="status-site-list" class="status-site-list"></div>
+          <div id="status-meta-footer" class="status-meta-footer"></div>
+        </div>
+      </section>
+    </header>
+
+    <main class="container main-content">
+      <section class="controls-bar" aria-label="ফিল্টার ও সময় নির্বাচন">
+        <div class="controls-top-row">
+          <div class="session-tabs" role="tablist" aria-label="সেশন নির্বাচন">
+            <button
+              type="button"
+              role="tab"
+              id="tab-morning"
+              data-session="Morning"
+              class="session-tab active"
+              aria-selected="true"
+            >
+              <span>সকাল</span>
+              <span class="tab-sub">(Morning)</span>
+              <span class="tab-count" id="count-morning">0</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-afternoon"
+              data-session="Afternoon"
+              class="session-tab"
+              aria-selected="false"
+            >
+              <span>বিকেল</span>
+              <span class="tab-sub">(Afternoon)</span>
+              <span class="tab-count" id="count-afternoon">0</span>
+            </button>
+          </div>
+
+          <div class="date-search-group">
+            <label class="date-wrap" aria-label="তারিখ নির্বাচন">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+              </svg>
+              <select id="date-select" aria-label="তারিখ বাছুন"></select>
+            </label>
+
+            <div class="search-wrap">
+              <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <input
+                type="search"
+                id="search-input"
+                placeholder="পদ, সংস্থা বা যোগ্যতা খুঁজুন..."
+                autocomplete="off"
+                aria-label="বিজ্ঞপ্তি খুঁজুন"
+              />
+              <button
+                type="button"
+                id="search-clear"
+                class="search-clear"
+                hidden
+                aria-label="সার্চ মুছুন"
+              >
+                ✕
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="chips-row" id="tag-chips" role="group" aria-label="বিভাগ অনুযায়ী ফিল্টার"></div>
+      </section>
+
+      <section id="overview-card" class="overview-card" hidden aria-label="সেশনের মূল সারসংক্ষেপ">
+        <div class="overview-label">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z" />
+          </svg>
+          <span id="overview-title">আজকের সংক্ষিপ্ত চিত্র</span>
+        </div>
+        <p id="overview-text" class="overview-text"></p>
+      </section>
+
+      <div id="results-summary" class="results-summary" aria-live="polite"></div>
+
+      <section id="jobs-grid" class="jobs-grid" aria-label="চাকরির বিজ্ঞপ্তি তালিকা"></section>
+
+      <section id="empty-state" class="empty-state" hidden>
+        <div class="empty-icon" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="3" width="16" height="18" rx="3" />
+            <path d="M8 8h8M8 12h8M8 16h5" />
+          </svg>
+        </div>
+        <h2 id="empty-title">এই মুহূর্তে কোনো বিজ্ঞপ্তি নেই</h2>
+        <p id="empty-desc">
+          স্বয়ংক্রিয় আপডেট প্রতিদিন সকাল ৮:৩০ ও বিকেল ৫:৩০ (IST)-এ চলে।
+        </p>
+        <button type="button" id="empty-reset-btn" class="btn-secondary" hidden>
+          সব ফিল্টার মুছুন
+        </button>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>সর্বদা আবেদনের আগে মূল ওয়েবসাইটের অফিসিয়াল নোটিফিকেশন যাচাই করে নিন।</p>
+        <p class="footer-note">গত ৩০ দিনের আপডেট সংরক্ষিত থাকে • সম্পূর্ণ ব্যাকগ্রাউন্ডে পরিচালিত</p>
+      </div>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
