@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "last_updated_ist": "",
-  "last_run_iso": "",
-  "date": "",
+  "last_updated_ist": "2026-12-28 01:57 IST",
+  "last_run_iso": "2026-12-28T01:57:49+05:30",
+  "date": "2026-12-28",
   "session": "Morning",
-  "new_count": 0,
-  "discovered_new_count": 0,
+  "new_count": 27,
+  "discovered_new_count": 27,
   "summary_language": "Bengali",
-  "dashboard_url": "",
+  "dashboard_url": "https://bourimukul9-max.github.io/govt-job-tracker/",
   "tags": [
     "ITI / Sarkari",
     "10th Pass",
     "ITI",
     "Diploma"
   ],
-  "ai_status": "idle",
+  "ai_status": "ok",
   "ai_error": null,
   "sites": [
     {
@@ -23,12 +23,12 @@
       "tag": "ITI / Sarkari",
       "url": "https://anilsiriti.in/category/sarkari-result-com/",
       "type": "wordpress_list",
-      "status": "pending",
-      "parser": "",
-      "fetched_count": 0,
-      "new_count": 0,
+      "status": "ok",
+      "parser": "http:wordpress_list",
+      "fetched_count": 8,
+      "new_count": 8,
       "error": null,
-      "checked_at_ist": ""
+      "checked_at_ist": "2026-12-28 01:57 IST"
     },
     {
       "id": "fja_10th",
@@ -36,12 +36,12 @@
       "tag": "10th Pass",
       "url": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
       "type": "job_table",
-      "status": "pending",
-      "parser": "",
-      "fetched_count": 0,
-      "new_count": 0,
+      "status": "ok",
+      "parser": "http:job_table",
+      "fetched_count": 8,
+      "new_count": 7,
       "error": null,
-      "checked_at_ist": ""
+      "checked_at_ist": "2026-12-28 01:57 IST"
     },
     {
       "id": "fja_iti",
@@ -49,12 +49,12 @@
       "tag": "ITI",
       "url": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
       "type": "job_table",
-      "status": "pending",
-      "parser": "",
-      "fetched_count": 0,
-      "new_count": 0,
+      "status": "ok",
+      "parser": "http:job_table",
+      "fetched_count": 8,
+      "new_count": 5,
       "error": null,
-      "checked_at_ist": ""
+      "checked_at_ist": "2026-12-28 01:57 IST"
     },
     {
       "id": "fja_diploma",
@@ -62,12 +62,12 @@
       "tag": "Diploma",
       "url": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
       "type": "job_table",
-      "status": "pending",
-      "parser": "",
-      "fetched_count": 0,
-      "new_count": 0,
+      "status": "ok",
+      "parser": "http:job_table",
+      "fetched_count": 8,
+      "new_count": 7,
       "error": null,
-      "checked_at_ist": ""
+      "checked_at_ist": "2026-12-28 01:57 IST"
     }
   ],
   "notification_sent": false,

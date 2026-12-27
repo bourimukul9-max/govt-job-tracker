@@ -1,5 +1,582 @@
 {
   "schema_version": 1,
-  "last_updated_ist": "",
-  "days": {}
+  "last_updated_ist": "2026-12-28 01:57 IST",
+  "days": {
+    "2026-12-28": {
+      "Morning": {
+        "updated_at_ist": "2026-12-28 01:57 IST",
+        "session_overview": "আজ 28 ডিসেম্বর 2026-এর সকালের সেশনে মোট 27টি নিয়োগের বিজ্ঞপ্তি রয়েছে, যার মধ্যে সবচেয়ে বড় সুযোগগুলো হলো Manipur Police (2,698টি পদ), UPRVUNL Technician Grade-II (265টি পদ), NMDC Maintenance Assistant (200টি পদ) এবং High Court of Madras (143টি পদ)। পদভেদে 8th/10th Pass, ITI (NCVT/SCVT/NAC), Diploma থেকে শুরু করে Graduate ও PG প্রার্থীদের জন্য NPCIL, RCF, CSIR-NEIST, CSIR-CBRI এবং বিভিন্ন AIIMS-এ আবেদনের সুযোগ রয়েছে। নিকটতম শেষ তারিখগুলোর মধ্যে IUST (30-12-2026), Manipur Police (31-12-2026), TRFDCL (05-01-2027) ও RCF (06 জানুয়ারি 2027) অন্যতম, তাই আগ্রহী প্রার্থীদের সময়মতো মূল বিজ্ঞপ্তি যাচাই করে আবেদন করার পরামর্শ দেওয়া হচ্ছে।",
+        "new_count": 27,
+        "jobs": [
+          {
+            "id": "c5616f7d9f21",
+            "title_bn": "India Optel Limited (IOL) Project Technician (Fitter Electronics) নিয়োগ 2026",
+            "organization": "India Optel Limited (IOL)",
+            "qualification": "10th (Matriculation) + NCVT NTC / NAC (সংশ্লিষ্ট ITI Trade)",
+            "vacancies": "10",
+            "last_date": "16 জানুয়ারি 2027",
+            "location": "দেহরাদূন, উত্তরাখণ্ড (IOL Units / সারা দেশে বদলিযোগ্য)",
+            "key_points_bn": [
+              "বয়সসীমা 18 থেকে 32 বছর (সরকারি নিয়মানুযায়ী ছাড়) এবং কোনো আবেদন ফি নেই (Nil)।",
+              "Pay Level ₹20,000 থেকে ₹65,000, সাথে IDA, HRA ও Medical Allowance ₹1,500/মাস (Fixed Term Contract, সর্বোচ্চ 5 বছর)।",
+              "শুধু ডাকযোগে (Speed Post) অফলাইন আবেদন; NTC/NAC নম্বরের Merit ও Trade Test (Practical)-এর মাধ্যমে নির্বাচন।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/india-optel-limited-project-technician-recruitment-2026-2/",
+            "posted_date": "2026-12-25",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "eeb7d0bde3c0",
+            "title_bn": "CSIR-NEIST Technician নিয়োগ 2026 (Advt. No. 07/2026-REC)",
+            "organization": "CSIR-North East Institute of Science and Technology (CSIR-NEIST)",
+            "qualification": "উল্লেখ নেই (বিস্তারিত বিজ্ঞপ্তি neist.res.in-এ দেখুন)",
+            "vacancies": "43",
+            "last_date": "26 জানুয়ারি 2027",
+            "location": "জোরহাট, অসম",
+            "key_points_bn": [
+              "সর্বোচ্চ বয়সসীমা 28 বছর (CSIR/GoI নিয়মানুযায়ী ছাড়); আবেদন ফি ও নির্বাচন প্রক্রিয়া শর্ট নোটিশে উল্লেখ নেই।",
+              "বেতনক্রম Pay Level-2 (₹19,900 থেকে ₹63,200); Post Codes TE-1 থেকে TE-17।",
+              "অনলাইন আবেদন চলবে 28 ডিসেম্বর 2026 থেকে 26 জানুয়ারি 2027 পর্যন্ত (neist.res.in)।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/csir-neist-technician-recruitment-2026-out/",
+            "posted_date": "2026-12-25",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "86e72335b396",
+            "title_bn": "NMDC Maintenance Assistant (ITI) নিয়োগ 2027",
+            "organization": "NMDC Limited (Ministry of Steel, GoI)",
+            "qualification": "সংশ্লিষ্ট ট্রেডে ITI (NCVT/SCVT/GoI অনুমোদিত; Bastar Division-এর বাইরের প্রার্থীরা আবেদনযোগ্য নন)",
+            "vacancies": "200",
+            "last_date": "25 জানুয়ারি 2027",
+            "location": "কিরান্দুল ও বাচেলি কমপ্লেক্স, দান্তেওয়াড়া, ছত্তিশগড়",
+            "key_points_bn": [
+              "বয়সসীমা 18 থেকে 30 বছর (25.01.2027 অনুযায়ী); আবেদন ফি ₹500 (SC/ST/PwBD/Ex-Servicemen-দের জন্য Nil)।",
+              "Basic Pay ₹27,850 (₹27,850-3%-67,820) ও ভাতা; 5 বছরের Fixed Term নিয়োগ।",
+              "নির্বাচন হবে 100 নম্বরের CBT/TBT ও Qualifying Trade Test (1:5 অনুপাত)-এ; অনলাইন আবেদন শুরু 05.01.2027।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/nmdc-maintenance-assistant-recruitment-2026-out/",
+            "posted_date": "2026-12-25",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "6a84a7c6b355",
+            "title_bn": "NPCIL MAPS কালপাক্কাম ST/SA, ST/TN ও অন্যান্য পদ নিয়োগ 2026",
+            "organization": "Nuclear Power Corporation of India Limited (NPCIL), MAPS",
+            "qualification": "উল্লেখ নেই (ST/SA-এর জন্য Diploma/Science Graduate উল্লিখিত; বিস্তারিত npcilcareers.co.in-এ)",
+            "vacancies": "68",
+            "last_date": "18 জানুয়ারি 2027",
+            "location": "কালপাক্কাম (MAPS)",
+            "key_points_bn": [
+              "ST/TN (Category-II) 52টি (Plant Operator 33, Fitter 7, Instrumentation/Electronic Mechanic 11, Plumber 1), ST/SA 14টি, Assistant Grade-1 1টি ও Nurse/A 1টি।",
+              "বয়সসীমা, আবেদন ফি ও নির্বাচন প্রক্রিয়া সংক্ষিপ্ত বিজ্ঞপ্তিতে উল্লেখ নেই (npcilcareers.co.in বা npcil.nic.in-এ দেখুন)।",
+              "অনলাইন আবেদন শুরু 29 ডিসেম্বর 2026 (সকাল 10:00) এবং শেষ 18 জানুয়ারি 2027 (বিকাল 4:00)।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/npcil-maps-kalpakkam-recruitment-2026/",
+            "posted_date": "2026-12-24",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "4fcbf753735e",
+            "title_bn": "RCF Operator (Chemical) Trainee নিয়োগ 2026",
+            "organization": "Rashtriya Chemicals and Fertilizers Ltd (RCF)",
+            "qualification": "B.Sc. (Chemistry/Physics) + AO(CP) অথবা Chemical Engg/Tech Diploma + BOAT / Sandwich Diploma (ন্যূনতম 55%, SC/ST 50%)",
+            "vacancies": "50",
+            "last_date": "06 জানুয়ারি 2027",
+            "location": "ট্রম্বে বা থল (রায়গড়) ইউনিট বা প্রকল্প স্থান",
+            "key_points_bn": [
+              "সর্বোচ্চ বয়স (01-12-2026): UR/EWS 30, OBC (NCL) 33, SC/ST 35 বছর; আবেদন ফি Gen/EWS/OBC ₹700 (+চার্জ/GST), SC/ST/মহিলা/ESM/PwBD-এর জন্য মাফ।",
+              "6 মাসের প্রশিক্ষণে ₹22,000/মাস স্টাইপেন্ড; পরে A6 গ্রেডে ₹22,000-60,000 স্কেলে (মোট প্রায় ₹49,000/মাস) নিয়োগ।",
+              "নির্বাচন হবে Online Test (200 নম্বর, নেগেটিভ মার্কিং সহ) ও Qualifying Skill Test-এর মাধ্যমে (ইন্টারভিউ নেই); আবেদন 23.12.2026 থেকে 06.01.2027।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/rcf-operator-trainee-recruitment-2026/",
+            "posted_date": "2026-12-23",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "ab4cea56f5d8",
+            "title_bn": "CSIR-CBRI রুরকি Technician (1) নিয়োগ 2026 (Advt. No. CSIR-CBRI-04/2026)",
+            "organization": "CSIR-Central Building Research Institute (CSIR-CBRI)",
+            "qualification": "উল্লেখ নেই (বিস্তারিত বিজ্ঞপ্তি cbri.res.in-এ দেখুন)",
+            "vacancies": "49",
+            "last_date": "14 জানুয়ারি 2027",
+            "location": "রুরকি, উত্তরাখণ্ড",
+            "key_points_bn": [
+              "সর্বোচ্চ বয়সসীমা 28 বছর (14.01.2027 অনুযায়ী); আবেদন ফি ও নির্বাচন প্রক্রিয়া নোটিশে উল্লেখ নেই।",
+              "বেতনক্রম Pay Matrix Level-2 (₹19,900 থেকে ₹63,200); সরাসরি নিয়োগ (Direct Recruitment)।",
+              "অনলাইন আবেদন চলবে 15 ডিসেম্বর 2026 (সন্ধ্যা 5:30) থেকে 14 জানুয়ারি 2027 (সন্ধ্যা 5:30) পর্যন্ত।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/csir-cbri-roorkee-technician-recruitment-2026/",
+            "posted_date": "2026-12-21",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "70b77988b8c2",
+            "title_bn": "Ordnance Factory Khamaria Tenure Based DBW (7th Batch) নিয়োগ 2026",
+            "organization": "Ordnance Factory Khamaria (OFK)",
+            "qualification": "ITI সহ NCVT-এর National Apprenticeship Certificate (NAC) – AOCP বা নির্ধারিত Feeder Trade",
+            "vacancies": "54",
+            "last_date": "উল্লেখ নেই",
+            "location": "খামারিয়া, জব্বলপুর, মধ্যপ্রদেশ",
+            "key_points_bn": [
+              "বয়সসীমা 18 থেকে 40 বছর (Ex-Serviceman-দের জন্য ছাড়); আবেদন ফি উল্লেখ নেই এবং PwBD প্রার্থীরা আবেদনযোগ্য নন।",
+              "Basic Pay ₹19,900 + DA (Skilled); চুক্তির ভিত্তিতে প্রথমে 1 বছর (সর্বোচ্চ 4 বছর পর্যন্ত বর্ধিতযোগ্য)।",
+              "শুধু ডাকযোগে অফলাইন আবেদন; NAC নম্বর (80%) এবং Trade Test/Practical (20%)-এর Merit অনুযায়ী নির্বাচন।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/ordnance-factory-khamaria-dbw-recruitment-2026-out/",
+            "posted_date": "2026-12-21",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "643a9ac6de0c",
+            "title_bn": "UPRVUNL Technician Grade-II (TG-2) নিয়োগ 2026 (U-71/UPRVUSA/2026)",
+            "organization": "Uttar Pradesh Rajya Vidyut Utpadan Nigam Limited (UPRVUNL)",
+            "qualification": "উল্লেখ নেই (Fitter, Electrician, Instrument/Electronics Trade-এর পদ; মূল বিজ্ঞপ্তি দেখুন)",
+            "vacancies": "265",
+            "last_date": "উল্লেখ নেই",
+            "location": "উত্তরপ্রদেশ",
+            "key_points_bn": [
+              "পদবিন্যাস: TG-2 যান্ত্রিক/Fitter 57টি, বিদ্যুৎ/Electrician 191টি এবং Instrument/Electronics 17টি (মোট 265টি)।",
+              "বয়সসীমা, বেতন, আবেদন ফি ও নির্বাচন প্রক্রিয়া প্রকাশিত নোটিশে উল্লেখ নেই (www.uprvunl.org-এ মূল বিজ্ঞপ্তি দেখুন)।",
+              "নোটিশ প্রকাশ 15-12-2026; অনলাইন আবেদন শুরু হবে 03-01-2027 থেকে (অন্তিম তারিখ এখনো ঘোষিত হয়নি)।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/uprvunl-tg2-recruitment-2027-out/",
+            "posted_date": "2026-12-21",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "4566d16e42ea",
+            "title_bn": "Punjab and Haryana High Court-এ Additional District & Sessions Judge নিয়োগ 2026 (32টি পদ)",
+            "organization": "High Court of Punjab & Haryana, Chandigarh",
+            "qualification": "Advocate / Subordinate Judicial Service (7 yrs exp), 10th (Hindi), কম্পিউটার জ্ঞান",
+            "vacancies": "32",
+            "last_date": "31-01-2027",
+            "location": "Chandigarh / Haryana",
+            "key_points_bn": [
+              "বয়সসীমা (31.01.2027 অনুযায়ী): 35 থেকে 45 বছর (হরিয়ানার SC, BC, PwBD ও ESM প্রার্থীদের জন্য 5 বছর ছাড়)।",
+              "বেতনক্রম: Pay Level J-5 (প্রারম্ভিক ₹1,44,840)। আবেদন ফি: General/অন্যান্য রাজ্যের জন্য ₹1,000 এবং সংরক্ষিত শ্রেণি ও সকল মহিলার জন্য ₹500।",
+              "অনলাইন আবেদন চলবে 05.01.2027 থেকে 31.01.2027 পর্যন্ত (www.highcourtchd.gov.in)। নির্বাচন হবে প্রতিযোগিতামূলক পরীক্ষার মাধ্যমে (Advt No. 255 Gaz.I/VI.F.2)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/punjab-and-haryana-high-court-additional-district-recruitment-2026-3094423",
+            "posted_date": "28/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "08877edbb6b2",
+            "title_bn": "District and Sessions Judge, Ludhiana-তে Process Server নিয়োগ 2026 (3টি পদ)",
+            "organization": "District and Sessions Judge, Ludhiana",
+            "qualification": "10th Pass (Punjabi ভাষা জ্ঞানসহ)",
+            "vacancies": "3",
+            "last_date": "11-01-2027",
+            "location": "Ludhiana, Punjab",
+            "key_points_bn": [
+              "বয়সসীমা (01.01.2026 অনুযায়ী): 18 থেকে 35 বছর (সংরক্ষিত শ্রেণির জন্য নিয়ম অনুযায়ী ছাড়); আবেদন ফি: উল্লেখ নেই।",
+              "বেতন: Level-1 অনুযায়ী ন্যূনতম ₹18,000 (Group-D)। আবেদন পদ্ধতি: অফলাইন (ডাকযোগে বা হাতে হাতে নির্ধারিত ঠিকানায় 11-01-2027 বিকেল 5টার মধ্যে)।",
+              "নির্বাচন প্রক্রিয়া: সরাসরি ইন্টারভিউ (17.01.2027 থেকে 23.01.2027 পর্যন্ত নামের আদ্যক্ষর অনুযায়ী) ও মেধাতালিকা (Advt No. 5 OF 2026)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/district-and-sessions-judge-ludhiana-process-server-recruitment-2026-3094415",
+            "posted_date": "27/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "ab45a511d7b0",
+            "title_bn": "High Court of Madras (MHC)-এ Junior Transcriptor ও অন্যান্য পদে নিয়োগ 2026 (143টি পদ)",
+            "organization": "High Court of Madras (MHC)",
+            "qualification": "8th Pass থেকে Bachelor Degree (পদ অনুযায়ী), Typewriting/Driving Licence",
+            "vacancies": "143",
+            "last_date": "27-01-2027",
+            "location": "Tamil Nadu (Chennai, Madurai, Coimbatore)",
+            "key_points_bn": [
+              "বয়সসীমা (01.07.2026 অনুযায়ী): 18 থেকে 35 বছর (Unreserved) এবং সংরক্ষিত শ্রেণি ও DW-দের জন্য 40 বছর; বেতন: Pay Level 3–5 (₹21,700 – ₹92,300)।",
+              "আবেদন ফি: প্রতি পদের জন্য ₹500 (নির্দিষ্ট শ্রেণির জন্য ছাড়)। অনলাইন ফি জমা দেওয়ার শেষ তারিখ: 28-01-2027।",
+              "নির্বাচন প্রক্রিয়া: লিখিত পরীক্ষা (OMR 125 নম্বর; Bearer-এর জন্য 75 নম্বর), স্কিল/প্র্যাকটিক্যাল টেস্ট এবং Bearer-এর জন্য viva-voce (Notification No. 212/2026)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/mhc-recruitment-2026-photocopier-operator-junior-transcriptor-3094403",
+            "posted_date": "27/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "e27e2a2a9892",
+            "title_bn": "KPESRB-তে Skilled Worker - Fitter নিয়োগ 2026 (1টি পদ, SIFL)",
+            "organization": "KPESRB",
+            "qualification": "SSLC (10th), ITI Fitter (NCVT), NAC",
+            "vacancies": "1",
+            "last_date": "22-01-2027",
+            "location": "Kerala",
+            "key_points_bn": [
+              "শুধুমাত্র LC/AI (Latin Catholic/Anglo Indian) সম্প্রদায়ের প্রার্থীরা আবেদনযোগ্য। সর্বোচ্চ বয়সসীমা: 39 বছর (বয়সে ছাড়সহ)। আবেদন ফি: ₹300।",
+              "বেতন স্কেল: ₹18,750 – ₹24,825; প্রথম 1 বছর প্রশিক্ষণকালে মাসিক ₹9,000 স্টাইপেন্ড ও পরে 2 বছর প্রবেশন।",
+              "অনলাইন আবেদনের সময়সীমা: 22-12-2026 থেকে 22-01-2027। নির্বাচন: লিখিত পরীক্ষা/স্কিল টেস্ট/ইন্টারভিউয়ের মাধ্যমে র‍্যাঙ্কড লিস্ট (Category No. 047/2026)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/kpesrb-skilled-worker-fitter-recruitment-2027-3094382",
+            "posted_date": "26/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "feaee0b62bbb",
+            "title_bn": "KPESRB-তে Skilled Worker - Draughtsman (Mechanical) নিয়োগ 2026 (1টি পদ, SIFL)",
+            "organization": "KPESRB",
+            "qualification": "SSLC (10th), ITI Draughtsman (Mechanical) (NCVT), NAC",
+            "vacancies": "1",
+            "last_date": "22-01-2027",
+            "location": "Kerala",
+            "key_points_bn": [
+              "শুধুমাত্র E/T/B (Ezhava/Thiyya/Billava) সম্প্রদায়ের প্রার্থীদের জন্য সংরক্ষিত। সর্বোচ্চ বয়সসীমা: 39 বছর (বয়সে ছাড়সহ)। আবেদন ফি: ₹300।",
+              "বেতন স্কেল: ₹18,750 – ₹24,825; প্রথম 1 বছর প্রশিক্ষণকালে মাসিক ₹9,000 স্টাইপেন্ড ও পরে 2 বছর প্রবেশন।",
+              "আবেদন পদ্ধতি: শুধুমাত্র অনলাইন (শেষ তারিখ 22-01-2027)। নির্বাচন প্রক্রিয়া: লিখিত পরীক্ষা/স্কিল টেস্ট/ইন্টারভিউয়ের মাধ্যমে (Category No. 049/2026)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/kpesrb-skilled-worker-draughtsman-mechanical-recruitment-2026-3094381",
+            "posted_date": "26/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "b0fb31e5b5b4",
+            "title_bn": "Manipur Police-এ Constable, SI ও অন্যান্য পদে নিয়োগ 2026 (2,698টি পদ)",
+            "organization": "Manipur Police",
+            "qualification": "10th Pass (পদভিত্তিক বিস্তারিত যোগ্যতা বিজ্ঞপ্তিতে)",
+            "vacancies": "2,698",
+            "last_date": "31-12-2026",
+            "location": "Manipur",
+            "key_points_bn": [
+              "বয়সসীমা: উল্লেখ নেই (সকল পদের ঊর্ধ্ব বয়সসীমায় এককালীন 2 বছরের ছাড় দেওয়া হয়েছে)। বেতন: Pay Level A থেকে Level 8 (ROP 2019)।",
+              "আবেদন ফর্ম ফি: ₹400 (যোগ্য PwD প্রার্থীদের জন্য ছাড়)। আবেদন পদ্ধতি: অফলাইন (সংশ্লিষ্ট District SP অফিসে জমা দিতে হবে)।",
+              "নির্বাচন প্রক্রিয়া: Physical Efficiency Test ও Written Test। এমপ্লয়মেন্ট এক্সচেঞ্জের তালিকা PHQ-তে পৌঁছানোর শেষ তারিখ 10-01-2027।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/manipur-police-recruitment-2026-2698-constable-si-and-other-posts-3079176",
+            "posted_date": "26/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "331a02ace702",
+            "title_bn": "District Health Society Vellore-এ Health Inspector, Dispenser ও অন্যান্য নিয়োগ 2026 (24টি পদ)",
+            "organization": "District Health Society Vellore",
+            "qualification": "10th Pass (+2 yrs exp), D.Pharm, BNYS, MD/MS (Siddha), MPHW/Health Inspector, Nursing Therapist (Ayush)",
+            "vacancies": "24",
+            "last_date": "07-01-2027",
+            "location": "Vellore, Tamil Nadu",
+            "key_points_bn": [
+              "বয়সসীমা: সর্বোচ্চ 40 বছর; আবেদন ফি: উল্লেখ নেই। আবেদনকারীর তামিল ভাষা জানা বাধ্যতামূলক (Therapeutic Assistant পদটি শুধু মহিলাদের জন্য)।",
+              "মাসিক বেতন: পদ অনুযায়ী ₹15,000 থেকে ₹60,000 পর্যন্ত (চুক্তিভিত্তিক ও অস্থায়ী নিয়োগ)।",
+              "আবেদন পদ্ধতি: অফলাইন (ডাকযোগে বা হাতে হাতে Vellore District Health Office-এ 07-01-2027 তারিখের মধ্যে পাঠাতে হবে)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/district-health-society-vellore-recruitment-2026-dispenser-3094148",
+            "posted_date": "26/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "322aede2a8de",
+            "title_bn": "AIIMS Bilaspur-এ Project Research Scientist-II ও Project Technical Support-I নিয়োগ 2026 (2টি পদ)",
+            "organization": "AIIMS Bilaspur",
+            "qualification": "PG / PhD (3 yrs exp), 10th + Diploma (MLT/DMLT/IT/CA) বা ITI (COPA/IT/DE/Hardware) + 2 yrs exp",
+            "vacancies": "2",
+            "last_date": "22-01-2027",
+            "location": "Bilaspur, Himachal Pradesh",
+            "key_points_bn": [
+              "সর্বোচ্চ বয়সসীমা: Research Scientist-II পদে 40 বছর এবং Technical Support-I পদে 28 বছর; আবেদন ফি: উল্লেখ নেই।",
+              "বেতন (স্থির + HRA): Research Scientist-II পদে ₹67,000 এবং Technical Support-I পদে ₹18,000 (3 বছরের ICMR প্রকল্পভিত্তিক অস্থায়ী নিয়োগ)।",
+              "আবেদন পদ্ধতি: Annexure-I ও নথিপত্র একক PDF হিসেবে ইমেইলে পাঠাতে হবে (শেষ তারিখ 22-01-2027)। নির্বাচন প্রক্রিয়া: 02-02-2027 সকাল 09:00-এ AIIMS Bilaspur-এ।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/aiims-bilaspur-recruitment-2026-project-research-scientist-3094224",
+            "posted_date": "25/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "a80b86decee4",
+            "title_bn": "UOK-এ Assistant Engineer, Overseer ও অন্যান্য পদে নিয়োগ",
+            "organization": "UOK",
+            "qualification": "B.Tech/B.E, Diploma, SSLC/10th, KGTE/MGTE বা ITI (NTC) (পদভেদে অভিজ্ঞতা সহ/বাঞ্ছনীয়)",
+            "vacancies": "6টি",
+            "last_date": "18-01-2027",
+            "location": "কেরালা (Thiruvananthapuram)",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: Assistant Executive Engineer (Civil)-এর জন্য সর্বোচ্চ 60 বছর এবং অন্যান্য পদের জন্য 21 থেকে 40 বছর (OBC ও SC/ST প্রার্থীদের জন্য নিয়ম অনুযায়ী ছাড়); আবেদন ফি উল্লেখ নেই।",
+              "বেতন: পদভেদে প্রতি মাসে ₹25,360 থেকে ₹48,510 (চুক্তিভিত্তিক নিয়োগ)।",
+              "নির্বাচন প্রক্রিয়া: 06, 11, 13 ও 18 জানুয়ারি 2027 তারিখে সকাল 08:30-এ Senate Hall, Senate House Campus, University of Kerala, Palayam, Thiruvananthapuram-এ Walk-in Interview।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/uok-recruitment-2026-assistant-engineer-assistant-executive-engineer-3094202",
+            "posted_date": "25/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "a338487ab822",
+            "title_bn": "GHB-এ Manager (Marketing), LDC ও MTS পদে নিয়োগ",
+            "organization": "GHB",
+            "qualification": "10th/ITI, 12th/Diploma, B.Com/BBA/MBA (Marketing) এবং Konkani ভাষার জ্ঞান",
+            "vacancies": "4টি",
+            "last_date": "15-01-2027",
+            "location": "গোয়া (Porvorim)",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: সর্বোচ্চ 45 বছর (সরকারি কর্মী ও সংরক্ষিত শ্রেণির জন্য ছাড় প্রযোজ্য); আবেদন ফি ও নির্বাচন প্রক্রিয়া বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "বেতন কাঠামো: পদভেদে Pay Level-7, Level-2 এবং Level-1 (নির্দিষ্ট টাকার পরিমাণ উল্লেখ নেই)।",
+              "আবেদন পদ্ধতি: নির্ধারিত ফরমে স্ব-প্রত্যয়িত নথিপত্র সহ ডাকযোগে বা সরাসরি Porvorim-এ Managing Director-এর দপ্তরে 15 জানুয়ারি 2027-এর মধ্যে আবেদন পৌঁছাতে হবে।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/ghb-recruitment-2026-multi-tasking-staff-group-manager-group-3094076",
+            "posted_date": "24/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "bff2923809b1",
+            "title_bn": "NMDC-এ Maintenance Assistant (Electrical ও Mechanical) পদে নিয়োগ",
+            "organization": "NMDC",
+            "qualification": "Bastar Division-এর স্বীকৃত প্রতিষ্ঠান থেকে সংশ্লিষ্ট ট্রেডে ITI (Electrical, Motor/Diesel Mechanic, Fitter, Welding, Auto Electrician, Machinist)",
+            "vacancies": "200টি",
+            "last_date": "25-01-2027",
+            "location": "ছত্তিশগড় (Kirandul ও Bacheli, Dantewada)",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: বয়স 18 থেকে 30 বছর; আবেদন ফি ₹500 (শ্রেণিভেদে ছাড় প্রযোজ্য); অনলাইনে আবেদন শুরু 5 জানুয়ারি 2027 (সকাল 10:00টা)।",
+              "বেতন ও মেয়াদ: ₹27,850 থেকে ₹67,820 পে স্কেল ও প্রযোজ্য ভাতা (প্রাথমিকভাবে 5 বছরের Fixed Term Employment)।",
+              "নির্বাচন প্রক্রিয়া: CBT/TBT, ডকুমেন্ট ভেরিফিকেশন, ট্রেড টেস্ট ও মেডিকেল ফিটনেস; কেবল Bastar Division-এর 7টি জেলার প্রতিষ্ঠান থেকে ITI উত্তীর্ণরাই যোগ্য।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/nmdc-maintenance-assistant-recruitment-2026-3093947",
+            "posted_date": "24/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "de99b75d0000",
+            "title_bn": "ICMR NITHR-এ Medical Consultant, Technical Support ও MTS সহ বিভিন্ন পদে নিয়োগ",
+            "organization": "ICMR NITHR",
+            "qualification": "10th, 12th, ITI, Diploma (MLT/DMLT), Graduate, PG, Nursing, MBBS বা BDS (পদভেদে)",
+            "vacancies": "31টি (+1টি Medical Consultant পৃথকভাবে তালিকাভুক্ত)",
+            "last_date": "09-01-2027",
+            "location": "মধ্যপ্রদেশ (Jabalpur)",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: পদভেদে সর্বোচ্চ 25 থেকে 70 বছর; আবেদন ফি উল্লেখ নেই।",
+              "বেতন ও মেয়াদ: পদভেদে প্রতি মাসে ₹15,800 থেকে ₹80,000 এবং নির্দিষ্ট পদে প্রযোজ্য HRA (অস্থায়ী ও চুক্তিভিত্তিক)।",
+              "নির্বাচন প্রক্রিয়া: 9 জানুয়ারি 2027 তারিখে সকাল 09:00 থেকে 11:00টার মধ্যে রিপোর্টিং সহ Jabalpur-এ Walk-in Interview।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/icmr-nithr-recruitment-2026-deo-driver-semi-skilled-3093871",
+            "posted_date": "24/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "8b511fdb40ac",
+            "title_bn": "AIIMS Jodhpur-এ Project Nurse-II ও Project Technical Support-II পদে নিয়োগ",
+            "organization": "AIIMS Jodhpur",
+            "qualification": "3 বছরের GNM কোর্স অথবা সংশ্লিষ্ট বিষয়ে 3 বছরের Graduate ডিগ্রি",
+            "vacancies": "2টি",
+            "last_date": "12-01-2027",
+            "location": "রাজস্থান (Jodhpur)",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: সর্বোচ্চ 30 বছর (ICMR ও প্রতিষ্ঠানের নিয়ম অনুযায়ী ছাড় প্রযোজ্য); আবেদন ফি উল্লেখ নেই।",
+              "বেতন ও মেয়াদ: প্রতি মাসে ₹24,000 (₹20,000 + 20% HRA); প্রকল্পের মেয়াদ 25 মাস (প্রাথমিকভাবে 6 মাসের জন্য অস্থায়ী নিয়োগ)।",
+              "নির্বাচন প্রক্রিয়া: 12 জানুয়ারি 2027 তারিখে সকাল 09:00 থেকে 10:00টার মধ্যে রিপোর্টিং সহ Department of Anaesthesiology & Critical Care, AIIMS Jodhpur-এ Walk-in Interview।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/aiims-jodhpur-recruitment-2026-project-nurse-ii-3094397",
+            "posted_date": "26/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "4c5904035534",
+            "title_bn": "MDSU-এ Coach (Athletics) পদে ডেপুটেশনে নিয়োগ",
+            "organization": "MDSU",
+            "qualification": "Coaching (Athletics)-এ Diploma বা সমতুল্য (SAI NSNIS Patiala) অথবা প্রদত্ত আন্তর্জাতিক ক্রীড়া যোগ্যতা ও সরকারি চাকরির অভিজ্ঞতা",
+            "vacancies": "2টি",
+            "last_date": "10-01-2027",
+            "location": "উত্তরপ্রদেশ (Meerut)",
+            "key_points_bn": [
+              "বয়সসীমা ও মেয়াদ: সর্বোচ্চ 55 বছর; প্রাথমিকভাবে 3 বছরের ডেপুটেশন (নিয়ম অনুযায়ী 5 বছর বা 60 বছর বয়স পর্যন্ত বাড়ানো যেতে পারে)।",
+              "বেতন ও ফি: সরকারি প্রযোজ্য নিয়ম অনুযায়ী বেতন (নির্দিষ্ট পরিমাণ উল্লেখ নেই); আবেদন ফি উল্লেখ নেই।",
+              "আবেদন পদ্ধতি: যথাযথ কর্তৃপক্ষের মাধ্যমে (Through Proper Channel) অফলাইনে আবেদন 10 জানুয়ারি 2027 বিকেল 05:00টার মধ্যে Registrar, MDSU, Meerut-এ পৌঁছাতে হবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/mdsu-coach-athletics-recruitment-2026-3094387",
+            "posted_date": "26/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "06c9850b0f0b",
+            "title_bn": "ESIC-এ Junior Engineer (Civil ও Electrical) পদে অবসরপ্রাপ্তদের নিয়োগ",
+            "organization": "ESIC",
+            "qualification": "Civil/Electrical Engineering-এ Diploma বা Degree (কেবল অবসরপ্রাপ্ত JE/AE-দের জন্য)",
+            "vacancies": "4টি",
+            "last_date": "31-01-2027",
+            "location": "পশ্চিমবঙ্গ (Haldia ও Siliguri)",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: বয়স 65 বছরের নিচে; কেবল অবসরপ্রাপ্ত কেন্দ্রীয়/রাজ্য সরকারি বা PSU/আধা-সরকারি সংস্থার (নন-পেনশনেবল) প্রকৌশলীরা যোগ্য; আবেদন ফি উল্লেখ নেই।",
+              "বেতন ও মেয়াদ: অবসরপ্রাপ্ত PSU/আধা-সরকারি কর্মীদের মাসে ₹56,000 এবং সরকারি অবসরপ্রাপ্তদের সর্বশেষ Basic Pay বিয়োগ পেনশন; প্রাথমিক মেয়াদ সর্বোচ্চ 1 বছর (আরও 1 বছর বাড়ানো যেতে পারে)।",
+              "আবেদন পদ্ধতি: Annexure-A ফরমে Speed Post, Registered Post বা ই-মেইলে 31 জানুয়ারি 2027-এর মধ্যে আবেদন পাঠাতে হবে; কর্মস্থল ESIC Hospital Haldia ও Siliguri।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/esic-recruitment-2027-junior-engineer-je-3094385",
+            "posted_date": "26/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "f06c74423d10",
+            "title_bn": "District Basic Education Officer Deoria-এ Teacher, PGT, Cook ও Peon পদে নিয়োগ",
+            "organization": "District Basic Education Officer Deoria",
+            "qualification": "Class 8 Pass (Cook/Peon), Graduate + B.Ed/L.T. + Upper Primary TET (Full-time Teacher), M.A./M.Sc (PGT)",
+            "vacancies": "23টি",
+            "last_date": "08-01-2027",
+            "location": "উত্তরপ্রদেশ (Deoria)",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: 25 থেকে 45 বছর (1 এপ্রিল 2026 অনুযায়ী, KGBV শিক্ষিকাদের জন্য বিশেষ ছাড়); আবেদন ফি উল্লেখ নেই।",
+              "বেতন: পদভেদে প্রতি মাসে ₹6,755 থেকে ₹25,410 (কিছু পদে EPF সহ চুক্তিভিত্তিক নিয়োগ)।",
+              "নির্বাচন ও আবেদন: Teacher ও PGT পদে মেধাভিত্তিক কাউন্সেলিং এবং Cook/Peon পদে ইন্টারভিউ; 8 জানুয়ারি 2027-এর মধ্যে অফলাইনে আবেদন পাঠাতে হবে (13টি KGBV স্কুলের মহিলা পদের জন্য)।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/district-basic-education-officer-deoria-recruitment-2026-peon-3094356",
+            "posted_date": "26/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "5c47984eebe9",
+            "title_bn": "AIIMS Rishikesh নিয়োগ 2026 - Project Research Scientist-I ও Technical Support-II",
+            "organization": "AIIMS Rishikesh",
+            "qualification": "12th (Science), Diploma (MLT/DMLT/Engineering), Graduate, B.Tech/B.E, CS/IT, Post Graduate (Life Sciences/Biotech/etc.)",
+            "vacancies": "2টি",
+            "last_date": "07-01-2027",
+            "location": "উত্তরাখণ্ড (AIIMS Rishikesh)",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: Project Research Scientist-I পদের জন্য সর্বোচ্চ ৩৫ বছর এবং Project Technical Support-II পদের জন্য সর্বোচ্চ ৩০ বছর; আবেদন ফি উল্লেখ নেই।",
+              "বেতন: Scientist-I পদে মাসে ₹61,600 (₹56,000 + 10% HRA) এবং Technical Support-II পদে মাসে ₹22,000 (₹20,000 + 10% HRA)।",
+              "আবেদন ও সাক্ষাৎকার: ইমেইলের মাধ্যমে ০৭-০১-২০২৭ বিকেল ৫:০০টার মধ্যে আবেদন পাঠাতে হবে; সাক্ষাৎকার অনুষ্ঠিত হবে ১৩-০১-২০২৭ দুপুর ১২:০০টায় (ICMR-funded প্রকল্পে প্রাথমিকভাবে ১২ মাসের চুক্তিভিত্তিক)।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/aiims-rishikesh-recruitment-2026-project-research-scientist-3094320",
+            "posted_date": "26/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "a36a22ae8fce",
+            "title_bn": "IUST নিয়োগ 2026 - Assistant Professor ও Tutor (চুক্তিভিত্তিক)",
+            "organization": "IUST (Islamic University of Science & Technology)",
+            "qualification": "B.E./B.Tech, M.E./M.Tech, Master's Degree (55%), Ph.D., NET/SLET/SET, Diploma, MBA/PGDM, B.Com/M.Com, CS, ICWA, B.Arch",
+            "vacancies": "উল্লেখ নেই (৩৬টি বিভাগ/কেন্দ্র/কলেজ)",
+            "last_date": "30-12-2026",
+            "location": "জম্মু ও কাশ্মীর",
+            "key_points_bn": [
+              "বেতন ও মেয়াদ: যোগ্যতার ভিত্তিতে মাসে ₹45,000 থেকে ₹50,000; প্রাথমিকভাবে ১ বছরের চুক্তিভিত্তিক নিয়োগ, যা সর্বোচ্চ ৩ বছর পর্যন্ত বর্ধনযোগ্য।",
+              "আবেদন ফি ও বয়সসীমা: আবেদন ফি ₹500 (অফেরতযোগ্য); বিজ্ঞপ্তিতে বয়সসীমা উল্লেখ নেই।",
+              "আবেদনের সময়সূচি: www.iust.ac.in ওয়েবসাইটে ২৫ ডিসেম্বর ২০২৬ থেকে অনলাইন আবেদন শুরু, শেষ ৩০ ডিসেম্বর ২০২৬ (সন্ধ্যা ৬:০০টা) এবং হার্ড কপি জমার শেষ তারিখ ৩১ ডিসেম্বর ২০২৬।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/iust-recruitment-2026-assistant-professor-tutor-3094302",
+            "posted_date": "26/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "e6d88e0210f9",
+            "title_bn": "TRFDCL নিয়োগ 2026 - Clerk, Peon ও Assistant Engineer সহ অন্যান্য পদ",
+            "organization": "TRFDCL (Tapi Riverfront Development Corporation Limited)",
+            "qualification": "10th Pass, Diploma, Graduate, B.E./B.Tech, B.Arch/M.Arch, M.E., MBA, MSW, MHRM, B.Com/M.Com, Inter-CA",
+            "vacancies": "32টি",
+            "last_date": "05-01-2027",
+            "location": "সুরাট, গুজরাট",
+            "key_points_bn": [
+              "বয়সসীমা ও বেতন: পদ অনুযায়ী সর্বোচ্চ ৩৫ বা ৪৫ বছর; মাসিক বেতন ₹12,000 থেকে ₹1,20,000 (১১ মাসের চুক্তিভিত্তিক, পারফরম্যান্সের ভিত্তিতে বর্ধনযোগ্য)।",
+              "আবেদন পদ্ধতি: কেবলমাত্র ভারতীয় ডাক বিভাগের মাধ্যমে অফলাইনে আবেদনপত্র ০৫-০১-২০২৭ তারিখের মধ্যে অফিস সময়ের পূর্বে পৌঁছাতে হবে।",
+              "অন্যান্য তথ্য: আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই এবং সাক্ষাৎকারের তারিখ এখনো ঘোষিত হয়নি।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/trdcl-clerk-peon-technical-supervisor-recruitment-2026-3094280",
+            "posted_date": "26/12/2026",
+            "fetched_at_ist": "2026-12-28 01:57 IST",
+            "ai_summarized": true
+          }
+        ]
+      }
+    }
+  }
 }
