@@ -1,0 +1,82 @@
+{
+  "_comment": "Government Job & Recruitment Tracker configuration. Keep this file valid JSON — lines starting with '_' are notes and are ignored by the script.",
+  "_how_to_add_a_site": "Copy the disabled 'example_future_site' entry inside 'sites', give it a unique 'id', set 'name', 'tag', 'url', 'type': 'auto', and set 'enabled': true. No Python edits needed!",
+
+  "summary_language": "Bengali",
+  "timezone": "Asia/Kolkata",
+  "max_items_per_site": 8,
+  "retention_days": 30,
+  "dashboard_url": "",
+
+  "_comment_gemini": "Uses the current google-genai SDK Interactions API. Leave 'gemini_model' as 'gemini-helium' (fast default) or switch to 'gemini-3.5-flash-lite' for lowest-cost high-volume runs. Never put your API key here — store it in GitHub Secrets as GEMINI_API_KEY.",
+  "gemini_model": "gemini-helium",
+  "gemini_fallback_model": "gemini-3.5-flash-lite",
+
+  "_comment_extraction": "Customize these prompt rules anytime to change what Gemini extracts and highlights in Bengali.",
+  "extraction_instructions": [
+    "Summarize every recruitment notice clearly in natural, easy-to-read Bengali (বাংলা) using the exact JSON schema.",
+    "Preserve official acronyms, post codes, trade names (e.g., Fitter, Electrician, Technician, SSC, RRB, CSIR, ITI, Diploma), numbers, amounts (₹), and exact dates accurately.",
+    "Never invent missing facts: if vacancies, last date, fee, or age limit are not stated in the source text, write 'উল্লেখ নেই'.",
+    "For 'key_points_bn', write 2 to 3 crisp, high-value Bengali bullet points covering age limit, application fee, selection process, salary/stipend, or location/important dates when available.",
+    "For 'title_bn', write a short clear Bengali title including the organization or post name."
+  ],
+
+  "_comment_notification": "Quiet, standard-priority notification ONLY (never high/urgent/alarm). Sends at most ONE summary message per run when enabled is true and new_count > 0. Keep secrets (Telegram bot token / chat ID) in GitHub Secrets.",
+  "notification": {
+    "enabled": false,
+    "provider": "ntfy",
+    "ntfy_topic": "",
+    "ntfy_server": "https://ntfy.sh",
+    "telegram_enabled": false,
+    "telegram_silent": false
+  },
+
+  "_comment_site_types": "Supported 'type' values: 'wordpress_list' (WordPress category/blog listings + RSS fallback), 'job_table' (HTML recruitment tables like FreeJobAlert), 'auto' (tries RSS/Atom -> job table -> article cards -> smart recruitment link extraction). Set 'use_playwright': true only for JavaScript-rendered sites.",
+  "sites": [
+    {
+      "id": "anilsiriti",
+      "name": "Anil Sir ITI",
+      "tag": "ITI / Sarkari",
+      "url": "https://anilsiriti.in/category/sarkari-result-com/",
+      "type": "wordpress_list",
+      "use_playwright": false,
+      "enabled": true
+    },
+    {
+      "id": "fja_10th",
+      "name": "FreeJobAlert - 10th Pass",
+      "tag": "10th Pass",
+      "url": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
+      "type": "job_table",
+      "use_playwright": false,
+      "enabled": true
+    },
+    {
+      "id": "fja_iti",
+      "name": "FreeJobAlert - ITI",
+      "tag": "ITI",
+      "url": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
+      "type": "job_table",
+      "use_playwright": false,
+      "enabled": true
+    },
+    {
+      "id": "fja_diploma",
+      "name": "FreeJobAlert - Diploma",
+      "tag": "Diploma",
+      "url": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
+      "type": "job_table",
+      "use_playwright": false,
+      "enabled": true
+    },
+    {
+      "id": "example_future_site",
+      "name": "Example Site (Copy & Enable Me)",
+      "tag": "Railway / SSC",
+      "url": "https://example.com/latest-government-jobs/",
+      "type": "auto",
+      "use_playwright": false,
+      "enabled": false
+    }
+  ]
+}
