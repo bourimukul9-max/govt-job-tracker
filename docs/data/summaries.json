@@ -1,13 +1,34 @@
 {
   "schema_version": 1,
-  "last_updated_ist": "2026-12-28 01:57 IST",
+  "last_updated_ist": "2026-12-28 09:24 IST",
   "days": {
     "2026-12-28": {
       "Morning": {
-        "updated_at_ist": "2026-12-28 01:57 IST",
-        "session_overview": "আজ 28 ডিসেম্বর 2026-এর সকালের সেশনে মোট 27টি নিয়োগের বিজ্ঞপ্তি রয়েছে, যার মধ্যে সবচেয়ে বড় সুযোগগুলো হলো Manipur Police (2,698টি পদ), UPRVUNL Technician Grade-II (265টি পদ), NMDC Maintenance Assistant (200টি পদ) এবং High Court of Madras (143টি পদ)। পদভেদে 8th/10th Pass, ITI (NCVT/SCVT/NAC), Diploma থেকে শুরু করে Graduate ও PG প্রার্থীদের জন্য NPCIL, RCF, CSIR-NEIST, CSIR-CBRI এবং বিভিন্ন AIIMS-এ আবেদনের সুযোগ রয়েছে। নিকটতম শেষ তারিখগুলোর মধ্যে IUST (30-12-2026), Manipur Police (31-12-2026), TRFDCL (05-01-2027) ও RCF (06 জানুয়ারি 2027) অন্যতম, তাই আগ্রহী প্রার্থীদের সময়মতো মূল বিজ্ঞপ্তি যাচাই করে আবেদন করার পরামর্শ দেওয়া হচ্ছে।",
-        "new_count": 27,
+        "updated_at_ist": "2026-12-28 09:24 IST",
+        "session_overview": "2026-12-28 সকালের এই সংকলনে মোট 28টি নিয়োগ বিজ্ঞপ্তি রয়েছে, যার মধ্যে সবচেয়ে বড় সুযোগগুলো হলো Manipur Police-এ 2,698টি, UPRVUNL-এ 265টি (Technician Grade-II), NMDC-তে 200টি (Maintenance Assistant) এবং High Court of Madras-এ 143টি পদ। 10th Pass, সংশ্লিষ্ট ট্রেডে ITI ও Diploma থেকে শুরু করে Graduate/PG প্রার্থীদের জন্য NPCIL MAPS, RCF, CSIR-NEIST ও CSIR-CBRI-সহ বিভিন্ন সংস্থায় আবেদন করার সুযোগ আছে। আসন্ন শেষ তারিখের মধ্যে IIT Ropar-এর সময়সীমা আজই (28-12-2026), এরপর IUST-এ 30-12-2026 এবং Manipur Police-এ 31-12-2026 পর্যন্ত আবেদন করা যাবে।",
+        "new_count": 28,
         "jobs": [
+          {
+            "id": "171b42e945f3",
+            "title_bn": "IIT Ropar নিয়োগ 2026: Field Assistant, Office Attendant ও অন্যান্য 7 টি পদ",
+            "organization": "IIT Ropar",
+            "qualification": "10th, 12th, B.Com/BBA, M.Com/MBA, B.Tech/B.E, M.E/M.Tech, M.Phil/Ph.D (পদভেদে ভিন্ন)",
+            "vacancies": "7 টি",
+            "last_date": "28-12-2026",
+            "location": "IIT Ropar, Punjab",
+            "key_points_bn": [
+              "বয়সসীমা ও বেতন: PC-1 (Research Associate) ও PC-2 (Project Research Scientist) পদের জন্য বয়স 45 বছরের কম ও বেতন ₹67,000 + HRA; PC-3 থেকে PC-7 পদের জন্য বয়স 30 বছরের কম ও বেতন পদভেদে ₹13,000 থেকে ₹25,000 প্রতি মাসে।",
+              "আবেদন ফি ও পদ্ধতি: বিজ্ঞপ্তিতে কোনো আবেদন ফি উল্লেখ নেই; প্রার্থীদের Google Forms-এর মাধ্যমে অনলাইনে 28-12-2026 তারিখের মধ্যে প্রয়োজনীয় নথিসহ আবেদন করতে হবে (বিজ্ঞপ্তি নং R&D AD-01)।",
+              "নিয়োগের মেয়াদ ও প্রকল্প: MoES, CoE-SEnSRS এবং ICSSR প্রকল্পের অধীনে প্রতিটি পদের মেয়াদ 1 বছর, যা কর্মদক্ষতার ভিত্তিতে 2 বছর পর্যন্ত বাড়ানো যেতে পারে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/iit-ropar-recruitment-2026-field-assistant-field-investigator-3087321",
+            "posted_date": "28/12/2026",
+            "fetched_at_ist": "2026-12-28 09:24 IST",
+            "ai_summarized": true
+          },
           {
             "id": "c5616f7d9f21",
             "title_bn": "India Optel Limited (IOL) Project Technician (Fitter Electronics) নিয়োগ 2026",
