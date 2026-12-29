@@ -1,7 +1,478 @@
 {
   "schema_version": 1,
-  "last_updated_ist": "2026-12-28 09:24 IST",
+  "last_updated_ist": "2026-12-29 18:11 IST",
   "days": {
+    "2026-12-29": {
+      "Afternoon": {
+        "updated_at_ist": "2026-12-29 18:11 IST",
+        "session_overview": "আজকের (2026-12-29, দুপুর) ডাইজেস্টে মোট 22টি নিয়োগ বিজ্ঞপ্তি রয়েছে, যার মধ্যে সবচেয়ে বড় সুযোগ RRB Group D (Level-1) CEN 10/2026-এর প্রায় 35,600টি সম্ভাব্য পদ, Assam Rifles-এর 354টি, SoFED-এর 166টি, NEEPCO Apprentice-এর 140টি ও LSSSSB-এর 120টি পদ। পদভেদে 10th/12th Pass, সংশ্লিষ্ট Trade-এ ITI (Fitter, Electrician, Machinist ইত্যাদি), Diploma ও স্নাতক/স্নাতকোত্তর যোগ্যতাসম্পন্ন প্রার্থীরা আবেদন করতে পারবেন। দ্রুততম আসন্ন শেষ তারিখগুলোর মধ্যে রয়েছে NEEPCO (02-01-2027), CCI Consultant ওয়াক-ইন (04-01-2027), AIIMS Nagpur (06-01-2027) এবং CSIR NML ও CCI Operator (08-01-2027)।",
+        "new_count": 22,
+        "jobs": [
+          {
+            "id": "f2ab003db1cd",
+            "title_bn": "Assam Rifles Technical ও Tradesman (354 পদ) নিয়োগ 2026",
+            "organization": "Directorate General Assam Rifles",
+            "qualification": "10th / 12th Pass, সংশ্লিষ্ট Trade-এ ITI / Diploma / Bachelor's Degree (পদ অনুযায়ী ও বিষয়ভিত্তিক শর্তসহ কিছু পদে শুধুমাত্র 10th Pass প্রযোজ্য)।",
+            "vacancies": "354",
+            "last_date": "18 জানুয়ারি 2027",
+            "location": "Jorhat বা Diphu (অসম) / All India",
+            "key_points_bn": [
+              "Memo No. 1975 অনুযায়ী 29 ডিসেম্বর 2026 থেকে 18 জানুয়ারি 2027 পর্যন্ত পুনরায় Online আবেদন চলছে; শুধুমাত্র পুরুষ প্রার্থীরা আবেদন করতে পারবেন।",
+              "বয়সসীমা 01 জুলাই 2026 অনুযায়ী 18-23 বা 18-25 বছর (পদ অনুযায়ী), SC/ST-দের 5 বছর ও OBC-দের 3 বছর ছাড়; আবেদন ফি UR/OBC/EWS ₹100, SC/ST/Ex-Servicemen-দের জন্য বিনামূল্যে।",
+              "নির্বাচন প্রক্রিয়ায় RFID ভিত্তিক PST/PET, 100 নম্বরের CBT, Skill Trade Test (Qualifying), Document Verification ও Medical Examination (DME/RME) অন্তর্ভুক্ত।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/assam-rifles-technical-and-tradesman-recruitment-2026-out/",
+            "posted_date": "2026-12-29",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "9fa7316e8e1a",
+            "title_bn": "Maruti Suzuki CW (Contractual Workman) নিয়োগ 2027",
+            "organization": "Maruti Suzuki India Limited (MSIL) / ZappyHire",
+            "qualification": "ITI Pass (NCVT বা SCVT) - Fitter, Welder, Turner, Machinist, Tool and Die, Diesel Mechanic, MMV, Automobile Manufacturing, Painter General, Sheet Metal Worker ইত্যাদি।",
+            "vacancies": "উল্লেখ নেই",
+            "last_date": "উল্লেখ নেই",
+            "location": "Gurugram / Manesar (শুধুমাত্র মধ্য প্রদেশের পুরুষ প্রার্থীরা যোগ্য)।",
+            "key_points_bn": [
+              "12 মাসের কন্ট্রাক্টচুয়াল পদ; বয়সসীমা 18 থেকে 25 বছর (Joining-এর তারিখে), কোনো আবেদন ফি নেই এবং Color Blind প্রার্থীরা যোগ্য নন।",
+              "মাসিক CTC ₹43,795 এবং অ্যাকাউন্টে প্রাপ্ত আনুমানিক In-Hand বেতন ₹31,158।",
+              "নির্বাচন প্রক্রিয়ায় Online Test, Personal Interview (HR ও Technical), Antecedent Verification এবং Pre-Employment Medical Check-up রয়েছে।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/maruti-suzuki-cw-recruitment-2027/",
+            "posted_date": "2026-12-29",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "8f84ea717191",
+            "title_bn": "IIT Bombay Jr. Mechanic ও Jr. Lab Assistant নিয়োগ 2026",
+            "organization": "IIT Bombay",
+            "qualification": "সংশ্লিষ্ট বিষয়ে Diploma (+ 2 বছরের অভিজ্ঞতা), বা ITI (+ 5 বছরের অভিজ্ঞতা), বা Bachelor's Degree / B.Sc. (B.Tech/B.E. ছাড়া, পদ অনুযায়ী)।",
+            "vacancies": "15",
+            "last_date": "28-01-2027",
+            "location": "Powai, Mumbai",
+            "key_points_bn": [
+              "স্থায়ী পদ (Advt. No. RECT/ADMIN0004/2026); বেতন Level 3 (₹21,700 থেকে ₹69,100) এবং বয়সসীমা 28-01-2027 অনুযায়ী সর্বোচ্চ 27 বছর (সংরক্ষিত শ্রেণির জন্য ছাড়)।",
+              "আবেদন ফি General ₹500, OBC (NCL)/EWS ₹250 এবং SC/ST/PwD/মহিলা প্রার্থীদের জন্য কোনো ফি নেই।",
+              "অনলাইন আবেদন 29-12-2026 থেকে 28-01-2027 পর্যন্ত; স্ক্রুটিনি, লিখিত পরীক্ষা (ন্যূনতম 60%, SC/ST 55%) ও Skill/Trade Test-এর মাধ্যমে নির্বাচন হবে।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/iit-bombay-junior-mechanic-recruitment-2026-out/",
+            "posted_date": "2026-12-29",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "9fcc07de7b84",
+            "title_bn": "OPTCL JMOT (Electrical) শর্ট নোটিস 2026-27",
+            "organization": "OPTCL (Odisha Power Transmission Corporation Limited), Bhubaneswar",
+            "qualification": "পূর্ববর্তী বিজ্ঞপ্তি অনুযায়ী: 10th (HSC) Pass ও NCVT/SCTE&VT স্বীকৃত ITI Electrician (ন্যূনতম 60%, SC/ST/PwBD 50%) এবং Odia ভাষা জানা আবশ্যিক।",
+            "vacancies": "100",
+            "last_date": "উল্লেখ নেই",
+            "location": "ওড়িশা (OPTCL-এর যেকোনো ইউনিট)।",
+            "key_points_bn": [
+              "28-12-2026 তারিখে প্রকাশিত Advt. MPP&R-05/2026-27 একটি শর্ট নোটিস (মহিলাদের জন্য 33টি পদ সংরক্ষিত); বিস্তারিত বিজ্ঞপ্তি ও আবেদনের তারিখ এখনো ঘোষিত হয়নি।",
+              "পূর্ববর্তী 2025-26 বিজ্ঞপ্তি অনুযায়ী বয়সসীমা 18-32 বছর, আবেদন ফি UR/SEBC ₹797 ও SC/ST/PwBD ₹443 (GST সহ), এবং 1 বছরের প্রশিক্ষণে ₹17,000/মাস স্টাইপেন্ড (পরে Pay Matrix ₹25,600 - ₹81,200)।",
+              "পূর্ববর্তী নিয়ম অনুযায়ী CBT (80% ওয়েটেজ), Skill Test (20% ওয়েটেজ), Document Verification ও Medical পরীক্ষার মাধ্যমে নির্বাচন করা হবে।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/optcl-jmot-recruitment-2027-out/",
+            "posted_date": "2026-12-28",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "1d944fb6d065",
+            "title_bn": "RRB Group D (Level-1) CEN 10/2026 শর্ট নোটিস",
+            "organization": "Railway Recruitment Boards (RRB), Ministry of Railways",
+            "qualification": "উল্লেখ নেই (বিস্তারিত CEN-এ প্রকাশিত হবে)।",
+            "vacancies": "প্রায় 35,600 (সম্ভাব্য)।",
+            "last_date": "03-02-2027 (সম্ভাব্য)।",
+            "location": "All India",
+            "key_points_bn": [
+              "CEN 10/2026 অনুযায়ী সম্ভাব্য অনলাইন আবেদন শুরু 05-01-2027 এবং শেষ 03-02-2027 (রাত 23:59 পর্যন্ত), পোর্টাল: rrbapply.gov.in।",
+              "প্রারম্ভিক বেতন ₹18,000 (Level 1, 7th CPC); বয়সসীমা 01-01-2027 অনুযায়ী বিস্তারিত CEN-এ জানানো হবে।",
+              "আবেদনের আগে 10ম শ্রেণির সার্টিফিকেটের সাথে Aadhaar-এর নাম ও জন্মতারিখ 100% মিলিয়ে এবং সাম্প্রতিক ছবি ও বায়োমেট্রিক আপডেট করার নির্দেশ দেওয়া হয়েছে।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/rrb-group-d-10-2026-short-notice-out/",
+            "posted_date": "2026-12-28",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "dcde00bacaab",
+            "title_bn": "CSIR NML Technician (1) নিয়োগ 2026",
+            "organization": "CSIR-National Metallurgical Laboratory (NML), Jamshedpur",
+            "qualification": "বিজ্ঞান বিষয়সহ 10th/SSC-তে ন্যূনতম 55% নম্বর এবং সংশ্লিষ্ট Trade-এ ITI সার্টিফিকেট, বা 2 বছরের Apprentice অভিজ্ঞতা, বা সরকারি/PSU প্রতিষ্ঠানে 3 বছরের কাজের অভিজ্ঞতা।",
+            "vacancies": "28",
+            "last_date": "08-01-2027",
+            "location": "জামশেদপুর, ঝাড়খণ্ড (T-04 পদের মধ্যে Digha ও Madras কেন্দ্রের 2টি করে পদ রয়েছে)।",
+            "key_points_bn": [
+              "Advt. No. 01/2026 অনুযায়ী 12টি Trade (Fitter, Turner, Electrician, Welder, COPA ইত্যাদি) মিলে Group C নিয়োগ; পে লেভেল-2 (₹19,900-₹63,200, মোট আনুমানিক ₹37,000/মাস)।",
+              "বয়সসীমা 18 থেকে 28 বছর (আবেদনের শেষ তারিখ অনুযায়ী, সংরক্ষিত শ্রেণির জন্য ছাড় প্রযোজ্য); অনলাইন আবেদন 15-12-2026 থেকে 08-01-2027 (বিকেল 5:00) পর্যন্ত।",
+              "আবেদন ফি ₹500 (SBI Collect-এর মাধ্যমে); SC/ST/PwBD/মহিলা/CSIR কর্মী/সংরক্ষণযোগ্য প্রাক্তন সেনাকর্মীদের কোনো ফি লাগবে না।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/csir-nml-technician-recruitment-2026-out/",
+            "posted_date": "2026-12-28",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "bccf21814f0f",
+            "title_bn": "SoFED বিভিন্ন পদে (166 পদ) নিয়োগ 2026",
+            "organization": "SoFED (Society for Entrepreneurship Development), Agartala",
+            "qualification": "পদ অনুযায়ী 10th/12th, Diploma, B.Tech/B.E., Graduate, B.Com, M.Com, BBA, MBA, MCA, LLB, CS ইত্যাদি।",
+            "vacancies": "166",
+            "last_date": "20-01-2027",
+            "location": "Tripura",
+            "key_points_bn": [
+              "Advt. No. 09/2026-27 অনুযায়ী 16টি কন্ট্রাক্টচুয়াল পদে নিয়োগ; অনলাইন আবেদন 1 জানুয়ারি 2027 থেকে 20 জানুয়ারি 2027 পর্যন্ত।",
+              "পদ অনুযায়ী বয়সসীমা সর্বোচ্চ 40 থেকে 50 বছর (GIS/RS Officer 21-50 বছর) এবং মাসিক বেতন ₹10,703 থেকে ₹50,000।",
+              "সকল প্রার্থীর জন্য আবেদন প্রসেসিং ফি ₹200; লিখিত পরীক্ষা, ইন্টারভিউ ও প্র্যাকটিক্যাল টেস্টের মাধ্যমে মেধাভিত্তিক নির্বাচন হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/sofed-recruitment-2026-accountant-assistant-resort-manager-3094946",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "89def3d2648d",
+            "title_bn": "AIIMS New Delhi Project Technical Support-I নিয়োগ 2026",
+            "organization": "AIIMS New Delhi (Centre for Advance Research, Neuropathology Laboratory )",
+            "qualification": "10th + Diploma (MLT/DMLT/ITI) ও 2 বছরের অভিজ্ঞতা, অথবা 3 বছরের Graduate Degree ও 1 বছরের সংশ্লিষ্ট অভিজ্ঞতা।",
+            "vacancies": "1",
+            "last_date": "12-01-2027",
+            "location": "New Delhi",
+            "key_points_bn": [
+              "ICMR অর্থায়িত 3 বছরের রিসার্চ প্রজেক্টে (Project Code - 1764) নিয়োগ; মাসিক বেতন ₹18,000 + HRA (30%)।",
+              "সর্বোচ্চ বয়সসীমা 28 বছর (ICMR নিয়ম অনুযায়ী ছাড় প্রযোজ্য); আবেদন ফি ও নির্বাচন প্রক্রিয়া বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "আগ্রহী প্রার্থীদের 12 জানুয়ারি 2027-এর মধ্যে ইমেইলের ([email protected]) মাধ্যমে তাদের আবেদনপত্র (CV) পাঠাতে হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/aiims-new-delhi-project-technical-support-i-recruitment-2026-3094944",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "a8a9f4d008b2",
+            "title_bn": "APS Ahmednagar নিয়োগ ২০২৬ - শিক্ষক, LDC, DEO ও Driver সহ ১৪টি পদ",
+            "organization": "Army Public School (APS), Ahmednagar",
+            "qualification": "10th Pass, 10+2, Graduate, B.Ed/D.El.Ed/NTT, B.P.Ed/M.P.Ed, BE/B.Tech (পদভেদে)",
+            "vacancies": "14",
+            "last_date": "20-01-2027",
+            "location": "Ahilyanagar (Ahmednagar), Maharashtra",
+            "key_points_bn": [
+              "বয়সসীমা: PGT/TGT/PRT/Pre-Primary শিক্ষকদের জন্য ৪০ বছরের নিচে এবং Driver পদের জন্য সর্বোচ্চ ৫০ বছর; অন্যান্য পদের বয়সসীমা উল্লেখ নেই।",
+              "আবেদন ফি: অফেরতযোগ্য ₹250 (অনলাইনে প্রদেয়) এবং বেতন AWES নিয়ম অনুযায়ী (নির্দিষ্ট অঙ্ক উল্লেখ নেই)।",
+              "আবেদন পদ্ধতি: www.apsahmednagar.com থেকে ফর্ম ডাউনলোড করে হার্ড কপি ডাকযোগে বা হাতে হাতে ২০ জানুয়ারি ২০২৭-এর মধ্যে স্কুলে জমা দিতে হবে (Term based ও Ad hoc ভিত্তিক)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/aps-ahmednagar-recruitment-2026-apply-offline-for-ldc-deo-and-more-posts-3094919",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "c5dae2c10d67",
+            "title_bn": "MSSIDC নিয়োগ ২০২৬ - Trainee, Trainer ও Co-Trainer পদে ৩২টি শূন্যপদ",
+            "organization": "Marhati Paithani Kendra (MSSIDC), Maharashtra",
+            "qualification": "Trainee: পড়তে ও লিখতে সক্ষম; Trainer ও Co-Trainer: বিজ্ঞপ্তিতে উল্লেখ নেই",
+            "vacancies": "32",
+            "last_date": "20-01-2027",
+            "location": "Paithan, Maharashtra",
+            "key_points_bn": [
+              "বয়সসীমা: Trainee পদের জন্য ১৮ থেকে ৩৫ বছর (অন্যান্য পদের ক্ষেত্রে উল্লেখ নেই); আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "মাসিক ভাতা (৬ মাসের প্রশিক্ষণ): Trainee ₹6,200, Co-Trainer ₹10,000 এবং Trainer ₹15,000।",
+              "নির্বাচন ও আবেদন: সিলেকশন কমিটির মাধ্যমে বাছাই ও ইন্টারভিউ (Trainee); অনলাইনে Google Form-এর মাধ্যমে বা সরাসরি Paithan কেন্দ্রে আবেদন করা যাবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/mssidc-recruitment-2026-trainee-trainer-3094895",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "09e9eae0b241",
+            "title_bn": "CCI নিয়োগ ২০২৬ - Consultant (Marketing) পদে ওয়াক-ইন ইন্টারভিউ",
+            "organization": "Cement Corporation of India Limited (CCI)",
+            "qualification": "SSC (10th Pass) এবং মার্কেটিংয়ে ন্যূনতম ২০ বছরের অভিজ্ঞতা (W-4 বা সমতুল্য অবসরপ্রাপ্ত/কর্মরত)",
+            "vacancies": "1",
+            "last_date": "04-01-2027",
+            "location": "Hyderabad / Tandur, Telangana",
+            "key_points_bn": [
+              "বয়সসীমা: ওয়াক-ইন ইন্টারভিউ-এর দিনে সর্বোচ্চ ৬৪ বছর; আবেদন ফি উল্লেখ নেই; মাসিক বেতন আলোচনা সাপেক্ষে (Negotiable)।",
+              "নির্বাচন প্রক্রিয়া: ৪ জানুয়ারি ২০২৭ সকাল ১০টায় Tandur Cement Factory-তে ওয়াক-ইন ইন্টারভিউ (পূর্বানুমতি সাপেক্ষে ভার্চুয়াল সুযোগ আছে) এবং মেডিকেল রিপোর্টসহ ডকুমেন্ট ভেরিফিকেশন।",
+              "চুক্তির মেয়াদ: প্রাথমিকভাবে ১ বছর (সর্বোচ্চ ৬৫ বছর বয়স পর্যন্ত বাড়তে পারে); বিজ্ঞপ্তি নং TCF/HR/FTC/ADVT-19/2026।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/cci-consultant-marketing-recruitment-2026-3094890",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "5dcd62d6da00",
+            "title_bn": "LSSSSB নিয়োগ ২০২৬ - Driver, Electrician, Fitter ও Orderly সহ ১২০টি পদ",
+            "organization": "Ladakh Subordinate Services Staff Selection Board (LSSSSB)",
+            "qualification": "10th Pass, ITI (NTC/NAC/STC), Diploma (পদভেদে)",
+            "vacancies": "120",
+            "last_date": "28-01-2027",
+            "location": "Ladakh (UT)",
+            "key_points_bn": [
+              "বয়সসীমা (০১-০১-২০২৬ অনুযায়ী): সাধারণ/EWS ১৮-৪০ বছর, SC/ST/ALC ৪৫ বছর ও PwBD ৫০ বছর; কেবল Ladakh-এর স্থায়ী বাসিন্দারা (Domicile) আবেদনযোগ্য।",
+              "আবেদন ফি: প্রতি পদের জন্য ₹200 (অনলাইন), PwBD প্রার্থীদের জন্য ফি নেই; বেতন Level-4, Level-2 ও SL-1 স্কেলে (₹14,800 - ₹81,100)।",
+              "নির্বাচন ও আবেদন: Tablet-Based Test (TBT)-এর মাধ্যমে বাছাই; ২৯ ডিসেম্বর ২০২৬ থেকে ২৮ জানুয়ারি ২০২৭ সন্ধ্যা ৬টা পর্যন্ত অনলাইনে আবেদন করা যাবে (Advt. No. LSSSSB/2026/03)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/lssssb-matriculation-level-recruitment-2026-3094884",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "96e9f7405edf",
+            "title_bn": "Assam Rifles নিয়োগ ২০২৬ - Rifleman, Warrant Officer ও Havildar পদে ৩৫৪টি শূন্যপদ",
+            "organization": "Assam Rifles",
+            "qualification": "10th, 12th, ITI, Diploma বা সংশ্লিষ্ট Degree (ট্রেডভেদে)",
+            "vacancies": "354",
+            "last_date": "18-01-2027",
+            "location": "Across India (র‍্যালি: Jorhat/Diphu, Assam)",
+            "key_points_bn": [
+              "বয়সসীমা (০১-০৭-২০২৬ অনুযায়ী): ট্রেডভেদে ১৮-২৩ বছর বা ১৮-২৫ বছর (সংরক্ষিত ছাড় প্রযোজ্য); কেবল ভারতীয় পুরুষ প্রার্থীরা আবেদন করতে পারবেন (শারীরিক প্রতিবন্ধীরা নন)।",
+              "আবেদন ফি: ₹100 / ছাড়প্রাপ্ত; পুনরায় অনলাইন আবেদন চালু ২৯ ডিসেম্বর ২০২৬ থেকে ১৮ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত (১৭টি ট্রেডে মোট ৩৫৪টি শূন্যপদ)।",
+              "নির্বাচন প্রক্রিয়া: PST, PET, CBT, Trade Skill Test, ডকুমেন্ট ভেরিফিকেশন ও মেডিকেল পরীক্ষা; প্রবেশন পিরিয়ড ২ বছর এবং বেতন ₹21,700 - ₹92,300।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/assam-riffles-technical-and-tradesman-recruitment-rally-notification-2026-3068597",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "8034b5ab0933",
+            "title_bn": "IICA নিয়োগ ২০২৬ - Project Associate ও Multi Tasking Staff (MTS) পদে ৩টি শূন্যপদ",
+            "organization": "Indian Institute of Corporate Affairs (IICA)",
+            "qualification": "Project Associate: সংশ্লিষ্ট বিষয়ে Graduate ও ২ বছরের অভিজ্ঞতা; MTS: 10th Pass ও ২ বছরের অভিজ্ঞতা",
+            "vacancies": "3",
+            "last_date": "17-01-2027",
+            "location": "Shillong (Meghalaya) ও Manesar (Haryana)",
+            "key_points_bn": [
+              "বয়সসীমা: Project Associate সর্বোচ্চ ৪০ বছর এবং MTS সর্বোচ্চ ৩০ বছর; আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "মাসিক বেতন (চুক্তিভিত্তিক): Project Associate ₹50,000 - ₹60,000 এবং MTS ₹30,000 (নির্দিষ্ট)।",
+              "নির্বাচন প্রক্রিয়া: আবেদনের স্ক্রিনিং, শর্টলিস্টিং এবং ইন্টারভিউ ও/অথবা লিখিত পরীক্ষা; অনলাইনে আবেদনের শেষ তারিখ ১৭ জানুয়ারি ২০২৭ (Advt No. I-12032/10/2026-HR)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/iica-recruitment-2026-mts-project-associate-3094807",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "9aa747197cb0",
+            "title_bn": "RLDA নিয়োগ ২০২৬ - Executive Director, GM, Manager ও Assistant Manager পদে ৬টি শূন্যপদ",
+            "organization": "Rail Land Development Authority (RLDA)",
+            "qualification": "কর্মরত সরকারি/রেল/PSU অফিসার; Engineering Degree বা Diploma (সংশ্লিষ্ট পদের জন্য)",
+            "vacancies": "6",
+            "last_date": "28-01-2027",
+            "location": "Delhi (4টি পদ), Ahmedabad (2টি পদ)",
+            "key_points_bn": [
+              "বয়সসীমা ও আবেদন ফি: বিজ্ঞপ্তিতে উল্লেখ নেই; কেবল ভারতীয় রেল, কেন্দ্র/রাজ্য সরকার, PSU বা স্ট্যাটুটরি অথরিটির কর্মরত অফিসাররা ডেপুটেশনে আবেদনযোগ্য।",
+              "বেতন ও মেয়াদ: 7th CPC অনুযায়ী Pay Level-9 থেকে Level-14 (₹53,100 - ₹2,18,200); ডেপুটেশনের মেয়াদ ৩+২ বছর বা ৫ বছর।",
+              "আবেদন পদ্ধতি: Proper channel-এর মাধ্যমে RLDA প্রোফর্মায় ২৮ জানুয়ারি ২০২৭ বিকাল ৫টার মধ্যে আবেদন পাঠাতে হবে (অ্যাডভান্স কপি ডাক বা ইমেইলে); Notice No. 25/2026।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/rlda-recruitment-2026-general-manager-3094940",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "14ce1943e05a",
+            "title_bn": "CSL কলকাতা নিয়োগ ২০২৬ - Warehouse Assistant, Machinist, Electrician ও IT ইন্টার্নশিপ",
+            "organization": "Cochin Shipyard Limited (CSL)",
+            "qualification": "12th/ITI (Warehouse Assistant), 10th + ITI (Machinist, Electrician), Diploma in Engineering/IT (IT)",
+            "vacancies": "4",
+            "last_date": "21-01-2027",
+            "location": "Kolkata, West Bengal (CKSRU)",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: সকল পদের জন্য ১৮-২৫ বছর; আবেদন ফি নেই (Nil); Prime Minister Internship Scheme (PMIS)-এর অধীনে মেয়াদ ৯ মাস।",
+              "মাসিক স্টাইপেন্ড: Warehouse Assistant, Machinist ও Electrician পদের জন্য ₹11,000 এবং IT (Diploma) পদের জন্য ₹13,000 (DBT সহ)।",
+              "আবেদন ও শর্ত: pminternship.mca.gov.in পোর্টালে ২৯ ডিসেম্বর ২০২৬ থেকে ২১ জানুয়ারি ২০২৭ পর্যন্ত অনলাইন আবেদন; পরিবারের বার্ষিক আয় ₹12 লক্ষের বেশি হলে বা স্থায়ী সরকারি কর্মী থাকলে অযোগ্য।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/csl-recruitment-2026-intern-warehouse-assistant-electrician-3094564",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "63d0e248e1ec",
+            "title_bn": "NEEPCO-তে Graduate, Technician ও Trade Apprentice নিয়োগ ২০২৬",
+            "organization": "NEEPCO",
+            "qualification": "B.E/B.Tech, Diploma, B.A/B.Sc/B.Com, ITI (Electrician, Fitter, Lineman, Plumber)",
+            "vacancies": "140",
+            "last_date": "02-01-2027",
+            "location": "Meghalaya ও উত্তর-পূর্ব ভারতের বিভিন্ন প্ল্যান্ট",
+            "key_points_bn": [
+              "বয়সসীমা ১৮ থেকে ২৮ বছর (01-09-2025 অনুযায়ী); কেবলমাত্র উত্তর-পূর্ব ভারতের বাসিন্দারা আবেদন করতে পারবেন এবং প্রশিক্ষণের মেয়াদ ১ বছর।",
+              "মাসিক স্টাইপেন্ড: Graduate Apprentice ₹18,000, Technician ও General Graduate ₹15,000 এবং Trade Apprentice ₹14,877।",
+              "NATS 2.0 অথবা NAPS পোর্টালের মাধ্যমে অনলাইনে আবেদন করা যাবে; আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/neepco-recruitment-2026-graduate-apprentice-trade-apprentice-3094723",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "bd02441c31e8",
+            "title_bn": "CSIR-NEIST-এ Technician (Group-II) পদে নিয়োগ ২০২৬",
+            "organization": "CSIR-NEIST",
+            "qualification": "10th (Science সহ 55%) ও সংশ্লিষ্ট ট্রেডে ITI (বা 2 বছরের Apprentice / 3 বছরের অভিজ্ঞতা)",
+            "vacancies": "43",
+            "last_date": "26-01-2027",
+            "location": "Assam",
+            "key_points_bn": [
+              "বয়সসীমা সর্বোচ্চ ২৮ বছর (26-01-2027 অনুযায়ী); SC/ST ৫ বছর, OBC(NCL) ৩ বছর এবং PwBD প্রার্থীরা ১০ বছর ছাড় পাবেন।",
+              "বেতন Level-2 অনুযায়ী আনুমানিক ₹36,710 প্রতি মাসে; Post Code TE-01 থেকে TE-17 পর্যন্ত COPA, Electrician, Fitter, Welder-সহ ১৭টি ট্রেডে নিয়োগ হবে।",
+              "আবেদন ফি General/OBC/EWS প্রার্থীদের ₹500 (SC/ST/PwBD/ESM/মহিলা/স্থায়ী CSIR কর্মীদের জন্য মকুব); neist.res.in-এ অনলাইনে 26 জানুয়ারি 2027 বিকাল 5টা পর্যন্ত আবেদন চলবে।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/csir-neist-recruitment-2026-technician-technical-group-ii-1-3094607",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "387b82ee592f",
+            "title_bn": "MPIGR-এ Steno Typist ও Assistant Grade-3 পদে নিয়োগ ২০২৬",
+            "organization": "MPIGR",
+            "qualification": "বিজ্ঞপ্তিতে স্পষ্ট নয় (GAD নির্দেশ অনুযায়ী CPCT ও COPA সার্টিফিকেট উল্লেখ রয়েছে)",
+            "vacancies": "8",
+            "last_date": "23-01-2027",
+            "location": "Madhya Pradesh",
+            "key_points_bn": [
+              "চুক্তিভিত্তিক এই পদগুলোতে বয়সসীমা ১৮ থেকে ৪৫ বছর (01-01-2027 অনুযায়ী, ৫ বছরের ছাড়সহ) এবং কেবলমাত্র Madhya Pradesh-এর স্থায়ী বাসিন্দারা আবেদন করতে পারবেন।",
+              "সকল আবেদনকারীর জন্য অনলাইন পোর্টাল চার্জ ₹250 + 18% GST; বেতনের পরিমাণ বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "CPCT স্কোর ও নথি যাচাইকরণের (Document Verification) মাধ্যমে নির্বাচন করা হবে; অনলাইনে আবেদনের শেষ তারিখ 23 জানুয়ারি 2027 (রাত ১২টা পর্যন্ত)।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/mpigr-recruitment-2026-steno-typist-assistant-3094676",
+            "posted_date": "28/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "bb9cf30ba703",
+            "title_bn": "NMEDT-তে (BECIL-এর মাধ্যমে) Social Media Manager ও Graphic Designer নিয়োগ ২০২৬",
+            "organization": "BECIL / NMEDT",
+            "qualification": "Post Graduate (Journalism/Mass Comm/English/PR) বা Graphic Design/Multimedia-এ Degree/Diploma ও 5 বছরের অভিজ্ঞতা",
+            "vacancies": "2",
+            "last_date": "12-01-2027",
+            "location": "উল্লেখ নেই",
+            "key_points_bn": [
+              "উভয় চুক্তিভিত্তিক পদেই বয়সসীমা সর্বোচ্চ ৪০ বছর (বিজ্ঞপ্তি প্রকাশের তারিখ অনুযায়ী) এবং মাসিক বেতন ₹85,000।",
+              "আবেদন ফি: SC/ST ও PWD প্রার্থীদের জন্য বিনামূল্যে (NIL) এবং অন্যান্য সকল শ্রেণির জন্য ₹295।",
+              "BECIL Advertisement No. 574-এর অধীনে becilregistration.in-এ অনলাইনে 12 জানুয়ারি 2027 (রাত 11:59 PM) পর্যন্ত আবেদন করা যাবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/nmedt-recruitment-2026-social-media-manager-content-writer-3094930",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "54436e58a0bb",
+            "title_bn": "AIIMS Nagpur-এ Project Nurse-II ও Project Technical Support-II নিয়োগ ২০২৬",
+            "organization": "AIIMS Nagpur",
+            "qualification": "GNM (৩ বছরের) অথবা সংশ্লিষ্ট বিষয়ে স্নাতক + ৩ বছরের অভিজ্ঞতা / স্নাতকোত্তর",
+            "vacancies": "2",
+            "last_date": "06-01-2027",
+            "location": "Maharashtra",
+            "key_points_bn": [
+              "উভয় পদেই বয়সসীমা সর্বোচ্চ ৩০ বছর (ICMR ও প্রতিষ্ঠানের নিয়ম অনুযায়ী ছাড় প্রযোজ্য) এবং মাসিক বেতন ₹24,000 (₹20,000 + 20% HRA)।",
+              "আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই; প্রথম পর্যায়ে মেয়াদ ৯ মাস (SMRITI প্রকল্পের অধীনে যা বাড়তে পারে)।",
+              "পোস্ট অনুযায়ী আলাদা অনলাইন লিংকে 06 জানুয়ারি 2027 বিকাল 5টার আগে আবেদন করতে হবে; সাক্ষাৎকার হবে 11 জানুয়ারি 2027 (রিপোর্টিং সকাল 8টা)।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/aiims-nagpur-recruitment-2026-project-nurse-and-project-technical-3094888",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "d18c8df3c9c7",
+            "title_bn": "CCI-তে Mill Operator ও Kiln Operator পদে Walk-in নিয়োগ ২০২৬",
+            "organization": "CCI",
+            "qualification": "যেকোনো Graduate বা Diploma ও ন্যূনতম ২-৩ বছরের অভিজ্ঞতা",
+            "vacancies": "3",
+            "last_date": "08-01-2027",
+            "location": "Telangana",
+            "key_points_bn": [
+              "সর্বোচ্চ বয়সসীমা ৬২ বছর (অবসরপ্রাপ্ত যোগ্য পেশাদারদের জন্য ফিক্সড টার্ম চুক্তি); প্রাথমিক মেয়াদ ১ বছর (সর্বোচ্চ ৩ বছর বা ৬৫ বছর বয়স পর্যন্ত বাড়তে পারে)।",
+              "মাসিক বেতন: Mill Operator ₹30,000 এবং Kiln Operator ₹40,000 (উভয় ক্ষেত্রেই 5% বার্ষিক ইনক্রিমেন্টসহ); আবেদন ফি উল্লেখ নেই।",
+              "নির্বাচন হবে সরাসরি Walk-in Interview-এর মাধ্যমে 08 জানুয়ারি 2027 (শুক্রবার), রেজিস্ট্রেশন সকাল 10টা; স্থান: Tandur Cement Factory, Vikarabad, Telangana।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/cci-recruitment-2026-kiln-operator-mill-operator-3094878",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-29 18:11 IST",
+            "ai_summarized": true
+          }
+        ]
+      }
+    },
     "2026-12-28": {
       "Morning": {
         "updated_at_ist": "2026-12-28 09:24 IST",
