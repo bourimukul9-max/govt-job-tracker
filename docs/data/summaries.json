@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_ist": "2026-12-30 09:20 IST",
+  "last_updated_ist": "2026-12-30 18:06 IST",
   "days": {
     "2026-12-30": {
       "Morning": {
@@ -279,6 +279,328 @@
             "url": "https://www.freejobalert.com/articles/csir-cmeri-coefm-project-assistant-ii-recruitment-2026-3094993",
             "posted_date": "29/12/2026",
             "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          }
+        ]
+      },
+      "Afternoon": {
+        "updated_at_ist": "2026-12-30 18:06 IST",
+        "session_overview": "৩০ ডিসেম্বর ২০২৬-এর দুপুরের সেশনে মোট ১৫টি নিয়োগ বিজ্ঞপ্তি রয়েছে, যার মধ্যে সবচেয়ে বড় সুযোগগুলো হলো CGSSB Group 4 (৫,৬৫৯টি পদ), SER অ্যাক্ট অ্যাপ্রেন্টিস (৩,৫৬৫টি পদ), DSSSB (১,৯৯৪টি পদ), PSTCL (৬৩৭টি পদ), UKPSC AE/JE (৪৮৭টি পদ) এবং বারাবাঁকি Anganwadi Sahayika (৪৩৯টি পদ)। এই তালিকায় 8th/10th/12th পাস, ITI (Fitter, Electrician ইত্যাদি), Diploma এবং স্নাতক/ইঞ্জিনিয়ারিং ডিগ্রিধারী প্রার্থীদের জন্য বিভিন্ন সরকারি ও সংস্থায় আবেদনের সুযোগ রয়েছে। সবচেয়ে কাছাকাছি শেষ তারিখ ০৫-০১-২০২৭ (বারাবাঁকি ও SVIMS তিরুপতি), এবং এর পরপরই ০৭-০১-২০২৭ (Dr. PDKV) ও ০৮-০১-২০২৭ (ITI Limited ওয়াক-ইন ও NPC) নির্ধারিত আছে।",
+        "new_count": 15,
+        "jobs": [
+          {
+            "id": "a23fa4b45615",
+            "title_bn": "DSSSB নিয়োগ ২০২৬: Assistant Teacher, Nursing Officer সহ ১,৯৯৪টি পদ",
+            "organization": "DSSSB",
+            "qualification": "পদভেদে 10th, 12th, ITI, Diploma, Graduation, Post Graduation, B.Sc Nursing, GNM",
+            "vacancies": "1,994",
+            "last_date": "05-02-2027",
+            "location": "Delhi",
+            "key_points_bn": [
+              "বিজ্ঞপ্তি নং 07/2026-এর অধীনে ২৫টি পোস্ট কোডে (48/26 থেকে 72/26) নিয়োগ হবে; প্রধান পদ Nursing Officer (1,355), Statistical Assistant (140), Librarian (96) ও Assistant Teacher Nursery (93)।",
+              "অনলাইন আবেদন 7 January 2027 (দুপুর 12:00টা) থেকে 5 February 2027 (রাত 11:59টা) পর্যন্ত dsssbonline.nic.in ওয়েবসাইটে; বয়সসীমা 18 থেকে 30 বছর (পদভেদে ঊর্ধ্বসীমা ভিন্ন) এবং বেতন ₹4,200 থেকে ₹151,100।",
+              "নির্বাচন প্রক্রিয়া: One Tier / Two Tier পরীক্ষা এবং প্রযোজ্য ক্ষেত্রে Skill Test বা Physical Test; আবেদন ফি নোটিশে উল্লেখ নেই।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/dsssb-advt-07-2026-recruitment-2026-3095305",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "d7b2bf88de3c",
+            "title_bn": "বারাবাঁকি জেলা প্রোগ্রাম অফিসার: Anganwadi Sahayika পদে ৪৩৯টি শূন্যপদ",
+            "organization": "District Programme Officer, Barabanki",
+            "qualification": "উল্লেখ নেই (অফিসিয়াল পোর্টালে যাচাই করতে হবে; জন্মতারিখের প্রমাণে High School সার্টিফিকেট প্রয়োজন; হেডারে 10TH উল্লেখ আছে)।",
+            "vacancies": "439",
+            "last_date": "05-01-2027",
+            "location": "Uttar Pradesh",
+            "key_points_bn": [
+              "শুধুমাত্র সংশ্লিষ্ট গ্রামসভা বা ওয়ার্ডের স্থায়ী বাসিন্দা মহিলারা upanganwadibharti.in পোর্টালের মাধ্যমে অনলাইনে আবেদন করতে পারবেন।",
+              "বয়সসীমা 01.07.2026 তারিখ অনুযায়ী 18 থেকে 35 বছর; বেতন ও আবেদন ফি বিজ্ঞপ্তির পঠনযোগ্য অংশে উল্লেখ নেই।",
+              "নির্বাচন প্রক্রিয়া অগ্রাধিকারের ভিত্তিতে: প্রথমে BPL বিধবা, এরপর বিবাহবিচ্ছিন্না/পরিত্যক্তা ও অন্যান্য BPL মহিলা এবং প্রার্থী না মিললে APL পরিবারের মহিলারা সুযোগ পাবেন।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/up-anganwadi-barabanki-anganwadi-sahayika-recruitment-2026-3095275",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "79d90d5c9305",
+            "title_bn": "IIT Gandhinagar নিয়োগ ২০২৬: Project Associate - I পদে ১টি শূন্যপদ",
+            "organization": "IIT Gandhinagar",
+            "qualification": "B.Tech/B.E, MBBS, BVSc, B.Pharma বা Natural/Agricultural Sciences-এ স্নাতক (4 বছর)/স্নাতকোত্তর (স্নাতকে 60% এবং 10th ও 12th-এ 55%)",
+            "vacancies": "1",
+            "last_date": "10-01-2027",
+            "location": "Gujarat",
+            "key_points_bn": [
+              "বিজ্ঞপ্তি নং SPON/10388/Advt0406 অনুযায়ী Computer Science & Engg. বিভাগে 12 মাসের চুক্তিভিত্তিক নিয়োগ; আবেদন করতে হবে অনলাইনে recruitment.iitgn.ac.in/projectstaff/ লিঙ্কে।",
+              "বেতন: CSIR-UGC NET/GATE বা নির্ধারিত জাতীয় পরীক্ষায় উত্তীর্ণদের জন্য ₹37,000/- + 30% HRA এবং অন্যদের জন্য ₹30,000/- + 30% HRA প্রতি মাসে।",
+              "বয়সসীমা, আবেদন ফি ও নির্বাচন প্রক্রিয়া বিজ্ঞপ্তিতে উল্লেখ নেই।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/iit-gandhinagar-project-associate-i-recruitment-2026-3095290",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "d60ab08c3231",
+            "title_bn": "HPPWD নিয়োগ ২০২৬: Multi Task Worker (Lok Nirman) পদে ৫টি শূন্যপদ",
+            "organization": "HPPWD",
+            "qualification": "হিমাচল প্রদেশের স্কুল থেকে 8th (Middle) Pass (Bonafide Himachali-দের ক্ষেত্রে এই শর্ত শিথিলযোগ্য)।",
+            "vacancies": "5",
+            "last_date": "11-01-2027",
+            "location": "Himachal Pradesh",
+            "key_points_bn": [
+              "বিজ্ঞপ্তি নং SE-IX/EA-I/E-5/MTW/2026-27/2601-2700; Jawali, Indora ও Badukhar সাব-ডিভিশনে অস্থায়ী নিয়োগ। বয়সসীমা 18 থেকে 45 বছর এবং মাসিক সম্মানী ₹6,000; আবেদন ফি উল্লেখ নেই।",
+              "নির্বাচন প্রক্রিয়া 10 নম্বরের মেধা তালিকার ভিত্তিতে (শিক্ষাগত যোগ্যতা 5, SC/ST/OBC 1, BPL/EWS 2, ফিজিক্যাল টেস্ট 2) এবং মেডিকেল ফিটনেস পরীক্ষা।",
+              "অফলাইনে (ডাকযোগে বা সরাসরি) Executive Engineer (Jawali বা Indora Division), HP PWD অফিসে 11 January 2027-এর মধ্যে আবেদন পাঠাতে হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/hppwd-multi-task-worker-lok-nirman-recruitment-2026-3095288",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "cc087afc271b",
+            "title_bn": "SVIMS তিরুপতি নিয়োগ ২০২৬: Drivers, DEO, Electrician সহ ৮টি পদ",
+            "organization": "SVIMS",
+            "qualification": "পদভেদে 10th/SSC (Drivers, Electrician), Graduation ও কম্পিউটার/টাইপিং (DEO), PG Diploma (PRO), B.Sc/Inter ও Radiography Diploma (Technician), PG in Social Work",
+            "vacancies": "8",
+            "last_date": "05-01-2027",
+            "location": "Andhra Pradesh",
+            "key_points_bn": [
+              "এক বছরের চুক্তিভিত্তিক নিয়োগ; বয়সসীমা সর্বোচ্চ 42 বছর; পদভেদে বেতন ₹27,500 থেকে ₹45,800 প্রতি মাসে (আবেদন ফি উল্লেখ নেই)।",
+              "কেবল হিন্দু ধর্মাবলম্বী প্রার্থীরা আবেদনযোগ্য; Drivers (2), PRO (2) ও Electrician (1) পুরুষদের জন্য এবং DEO (1), Mammography Technician (1) ও Medico Social Worker (1) মহিলাদের জন্য।",
+              "ওয়াক-ইন ইন্টারভিউ 04.01.2027 ও 05.01.2027 তারিখে (রেজিস্ট্রেশন সকাল 10:00টা থেকে 12:00টা), স্থান: O/o the Principal, Council Hall, Sri Padmavathi Medical College (Women) - SVIMS, Tirupati।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/svims-recruitment-2026-drivers-deo-mammography-technician-3095233",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "7030301b9377",
+            "title_bn": "Dr. PDKV আকোলা নিয়োগ ২০২৬: SRA, Laboratory Attendant ও Beldar পদে ৩টি শূন্যপদ",
+            "organization": "Dr. PDKV",
+            "qualification": "SRA: M.Sc. (Agri./Agronomy/Horticulture); Lab Attendant: 12th Science/Diploma in Agriculture; Beldar: 8th/10th Pass ও অভিজ্ঞতা",
+            "vacancies": "3",
+            "last_date": "07-01-2027",
+            "location": "Maharashtra",
+            "key_points_bn": [
+              "বিজ্ঞপ্তি নং AICRP/NMPB/Recruit/ 609/2026 অনুযায়ী 11 মাসের অস্থায়ী চুক্তিভিত্তিক নিয়োগ; বয়সসীমা সর্বোচ্চ 38 বছর (29/12/2026 অনুযায়ী, সংরক্ষিত শ্রেণির ছাড় প্রযোজ্য); আবেদন ফি উল্লেখ নেই।",
+              "বেতন: SRA বেসিক পে ₹41,800 (Pay Level S-15); Laboratory Attendant ও Beldar বেসিক পে ₹15,000 (+ DA, HRA ও TA, মোট বেতনের 10% কর্তন)।",
+              "নির্ধারিত ফর্মে আবেদন জমার শেষ তারিখ 07/01/2027 এবং ওয়াক-ইন ইন্টারভিউ 14 January 2027 সকাল 11:00টায় Office of the Head, AICRP on MAPB, Akola-তে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/dr-pdkv-recruitment-2026-laboratory-attendant-beldar-3095057",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "ed179f4f60f3",
+            "title_bn": "CGSSB Group 4 নিয়োগ ২০২৬: Constable, Excise Constable ও Jail Prahari সহ ৫,৬৫৯টি পদ",
+            "organization": "CGSSB",
+            "qualification": "পদভিত্তিক বিভাগীয় নিয়োগ বিধি অনুযায়ী (বিজ্ঞপ্তিতে বিস্তারিত উল্লেখ নেই; হেডারে 10TH, 12TH)।",
+            "vacancies": "5,659",
+            "last_date": "18-01-2027",
+            "location": "Chhattisgarh",
+            "key_points_bn": [
+              "পরীক্ষার কোড G40027; প্রধান পদ: Constable (GD) - District Police (4,000), Armed Force (1,417), Excise Constable (100) ও Jail Prahari (100)।",
+              "অনলাইন আবেদন 29-12-2026 থেকে 18-01-2027 (সংশোধন: 19-01-2027 থেকে 21-01-2027), সম্ভাব্য অ্যাডমিট কার্ড 23-03-2027 এবং লিখিত পরীক্ষা 04-04-2027 (সকাল 10:00টা - 12:15টা)।",
+              "বয়সসীমা ও বেতন বিজ্ঞপ্তিতে উল্লেখ নেই; অনলাইন আবেদন ফি পোর্টাল অনুযায়ী প্রযোজ্য (ছত্তিশগড়ের যোগ্য স্থানীয় বাসিন্দারা পরীক্ষায় বসলে ফি ফেরত পাবেন)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/cgssb-recruitment-2026-constable-excise-constable-3094965",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "3c9d2efff48c",
+            "title_bn": "PSTCL নিয়োগ ২০২৬: ASSA, Junior Engineer ও LDC সহ ৬৩৭টি পদ",
+            "organization": "PSTCL",
+            "qualification": "পদভেদে ITI, Diploma, Degree (CRA 14/2026, 15/2026 ও 16/2026 বিজ্ঞপ্তি অনুযায়ী নির্ধারিত)।",
+            "vacancies": "637",
+            "last_date": "04-02-2027",
+            "location": "Punjab",
+            "key_points_bn": [
+              "CRA 14/2026 (12টি), 15/2026 (115টি) ও 16/2026 (510টি)-এর অধীনে নিয়োগ; প্রধান পদ: ASSA (400), JE Electrical (100), LDC Typist (60), LDC Accounts (40) ও Electrician Grade-II (10)।",
+              "অনলাইন আবেদন ও ফি প্রদান 05-01-2027 (দুপুর 02:00টা) থেকে 04-02-2027 (রাত 11:55টা) পর্যন্ত pstcl.org ওয়েবসাইটে।",
+              "নির্বাচন প্রক্রিয়া: অনলাইন Computer Based Test (CBT) ও নির্ধারিত অন্যান্য ধাপ; বয়সসীমা, বেতন ও আবেদন ফির বিস্তারিত এই নোটিশে উল্লেখ নেই।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/pstcl-recruitment-2026-27-apply-online-for-637-assa-je-and-ldc-posts-3095066",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "d854e070eb2d",
+            "title_bn": "IIT Guwahati প্রজেক্ট টেকনিশিয়ান নিয়োগ 2026",
+            "organization": "IIT Guwahati",
+            "qualification": "ITI pass (Electrician বা সমতুল্য ট্রেড) ও ড্রোন/IoT অভিজ্ঞতা",
+            "vacancies": "1",
+            "last_date": "17-01-2027 (5:00 PM)",
+            "location": "Guwahati, Assam",
+            "key_points_bn": [
+              "মাসিক বেতন ₹16,600 এবং 18% HRA সহ মোট ₹18,880; নিয়োগের মেয়াদ 6 মাস (বিজ্ঞপ্তি নং: IITG/II&SI/Project Staff Rectt-2026/174)।",
+              "বয়সসীমা ও আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই; অনলাইনে আবেদন করতে হবে 17 January 2027 বিকেল 5:00টার মধ্যে।",
+              "নির্বাচন প্রক্রিয়া: 20 January 2027 সকাল 10:00টায় EEE Conference room, IIT Guwahati-এ অফলাইন ইন্টারভিউ।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/iit-guwahati-project-technician-electronics-recruitment-2026-3095231",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "7ec6c39c8255",
+            "title_bn": "ITI Limited অ্যাপ্রেন্টিস নিয়োগ 2026 (ওয়াক-ইন ড্রাইভ)",
+            "organization": "ITI Limited",
+            "qualification": "ITI (Electronic Mechanic, Electronics, Fitter, Electrical, COPA) বা Diploma (ECE, EEE, Civil, Mechanical)",
+            "vacancies": "10",
+            "last_date": "08-01-2027 (Walk-in)",
+            "location": "Bengaluru, Karnataka",
+            "key_points_bn": [
+              "মাসিক স্টাইপেন্ড: ITI ট্রেড সার্টিফিকেটধারীদের ₹9,600 এবং Diploma ধারীদের ₹10,900; প্রশিক্ষণের মেয়াদ 1 বছর।",
+              "বয়সসীমা ও আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই; 08 January 2027 সকাল 10:00টায় Bengaluru Plant-এ ওয়াক-ইন ড্রাইভ হবে।",
+              "নির্বাচন প্রক্রিয়া: মূল নথিপত্র যাচাই (ডকুমেন্ট ভেরিফিকেশন) ও যোগ্যতা পরীক্ষা; কোনো লিখিত পরীক্ষার উল্লেখ নেই।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/iti-limited-apprentice-recruitment-2026-walkin-for-10-posts-3095150",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "19725845acf8",
+            "title_bn": "SER অ্যাক্ট অ্যাপ্রেন্টিস নিয়োগ 2026 (3,565 শূন্যপদ)",
+            "organization": "RRC, South Eastern Railway (SER)",
+            "qualification": "10th Pass (ন্যূনতম 50% নম্বর) + ITI (NCVT/SCVT)",
+            "vacancies": "3,565",
+            "last_date": "29-01-2027 (11:59 PM)",
+            "location": "West Bengal (Adra, Chakradharpur, Kharagpur, Ranchi Division ও Kharagpur, Sini Workshop)",
+            "key_points_bn": [
+              "বয়সসীমা: 01-01-2027 অনুযায়ী 15 থেকে 24 বছর (SC/ST 5 বছর, OBC 3 বছর ও PwD 10 বছর ছাড়)।",
+              "আবেদন ফি: ₹100 (SC/ST/PwD ও মহিলা প্রার্থীদের ফি নেই); অনলাইনে আবেদন চলবে 30-12-2026 থেকে 29-01-2027 পর্যন্ত।",
+              "নির্বাচন প্রক্রিয়া: দশম শ্রেণির নম্বরের মেধা তালিকা, ডকুমেন্ট ভেরিফিকেশন ও মেডিকেল পরীক্ষা; Kharagpur Division-এ সর্বাধিক 1,156টি শূন্যপদ।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/rrc-ser-apprentice-recruitment-2027-3095059",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "b554714c4638",
+            "title_bn": "NPC সিনিয়র কনসালট্যান্ট ও প্রজেক্ট এক্সিকিউটিভ নিয়োগ 2026",
+            "organization": "National Productivity Council (NPC)",
+            "qualification": "Graduate/Postgraduate ডিগ্রি বা Diploma (PG/L&DC/01) ও Graduate (PG/L&DC/02)",
+            "vacancies": "2",
+            "last_date": "08-01-2027 (3:00 PM)",
+            "location": "New Delhi",
+            "key_points_bn": [
+              "মাসিক বেতন: Senior Consultant/Consultant পদে ₹1,10,000–₹1,50,000 এবং Project Executive পদে ₹28,000–₹55,000 (1 বছরের চুক্তি)।",
+              "প্রথম পদে ন্যূনতম 15 বছর ও দ্বিতীয় পদে 4 বছর পর্যন্ত সরকারি প্রশিক্ষণ বা প্রকল্প ব্যবস্থাপনার অভিজ্ঞতা আবশ্যক।",
+              "বয়সসীমা, আবেদন ফি ও বাছাই প্রক্রিয়া উল্লেখ নেই; 08/01/2027 বিকেল 3:00টার মধ্যে ইমেইলে (Annex-AF ফর্মসহ) আবেদন পাঠাতে হবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/npc-recruitment-2026-senior-consultant-3095309",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "fa72beec489f",
+            "title_bn": "HCSL চিফ এক্সিকিউটিভ অফিসার (CEO) নিয়োগ 2026",
+            "organization": "Hooghly Cochin Shipyard Limited (HCSL)",
+            "qualification": "B.Tech/B.E (Naval Architecture/Marine/Mechanical Engineering) বা সমতুল্য; MBA/PGDM বা Diploma কাম্য",
+            "vacancies": "1",
+            "last_date": "16-01-2027",
+            "location": "Howrah, West Bengal",
+            "key_points_bn": [
+              "বয়সসীমা: 16 January 2027 অনুযায়ী 50 থেকে 65 বছর; জাহাজ নির্মাণ বা মেরামত শিল্পে 15–20 বছরের ম্যানেজেরিয়াল অভিজ্ঞতা প্রয়োজন।",
+              "বেতনের নির্দিষ্ট পরিমাণ ও আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই; প্রাথমিকভাবে 2 বছরের চুক্তিভিত্তিক নিয়োগ (মেয়াদ বৃদ্ধিযোগ্য)।",
+              "আবেদন অনলাইনে 30 December 2026 থেকে 16 January 2027 পর্যন্ত www.cochinshipyard.in-এ; বাছাই হবে Personal Interview-এর মাধ্যমে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/hcsl-chief-executive-officer-recruitment-2026-3095292",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "cb3a796f4ccb",
+            "title_bn": "UKPSC অ্যাসিস্ট্যান্ট ইঞ্জিনিয়ার (AE) ও জুনিয়র ইঞ্জিনিয়ার (JE) নিয়োগ 2026",
+            "organization": "UKPSC",
+            "qualification": "AE: Engineering Bachelor's degree; JE: Engineering Diploma (পোস্টভেদে অভিজ্ঞতা প্রয়োজন)",
+            "vacancies": "487 (AE: 198, JE: 289)",
+            "last_date": "19-01-2027",
+            "location": "Uttarakhand",
+            "key_points_bn": [
+              "বয়সসীমা (01 July 2026 অনুযায়ী): AE পদে সাধারণত 21–42 বছর এবং JE পদে 18–42 বা 21–42 বছর (সরকারি নিয়মে ছাড় প্রযোজ্য)।",
+              "আবেদন ফি (প্রসেসিং ফি সহ): UR ও Uttarakhand OBC ₹316.36; SC/ST/EWS ও PwD ₹166.36; যোগ্য অনাথ শিশুদের ফি নেই; AE ইন্টারভিউ ফি ₹150/₹60।",
+              "অনলাইনে আবেদন ও ফি জমার শেষ তারিখ 19 January 2027 এবং সংশোধনের উইন্ডো খোলা থাকবে 24 January থেকে 2 February 2027 পর্যন্ত।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/ukpsc-ae-je-recruitment-2027-3095209",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "ee8d58c5e308",
+            "title_bn": "IIM Kozhikode সাপোর্ট ইঞ্জিনিয়ার (IT) নিয়োগ 2026",
+            "organization": "IIM Kozhikode",
+            "qualification": "B.Tech/BE/MCA/M.Sc (55%, 1 বছর অভিজ্ঞতা) বা BCA/B.Sc/3-বছরের Diploma (55%, 2 বছর অভিজ্ঞতা)",
+            "vacancies": "3",
+            "last_date": "19-01-2027 (5:00 PM)",
+            "location": "Kozhikode, Kerala",
+            "key_points_bn": [
+              "মাসিক বেতন: ₹24,300 (₹300 টেলিফোন ভাতা সহ); প্রাথমিকভাবে 6 মাসের চুক্তিভিত্তিক নিয়োগ।",
+              "বয়সসীমা: বিজ্ঞপ্তির তারিখ (30 December 2026) অনুযায়ী সর্বোচ্চ 40 বছর; আবেদন ফিয়ের উল্লেখ নেই।",
+              "নির্বাচন প্রক্রিয়া: স্ক্রিনিংয়ের পর শর্টলিস্টেড প্রার্থীদের ইন্টারভিউ নেওয়া হবে (তারিখ পরে জানানো হবে); অনলাইনে আবেদনের শেষ সময় 19.01.2027 বিকেল 5:00টা।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/iim-kozhikode-support-engineer-it-recruitment-2026-3095197",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-30 18:06 IST",
             "ai_summarized": true
           }
         ]
