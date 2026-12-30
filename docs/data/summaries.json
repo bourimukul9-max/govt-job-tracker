@@ -1,7 +1,289 @@
 {
   "schema_version": 1,
-  "last_updated_ist": "2026-12-29 18:11 IST",
+  "last_updated_ist": "2026-12-30 09:20 IST",
   "days": {
+    "2026-12-30": {
+      "Morning": {
+        "updated_at_ist": "2026-12-30 09:20 IST",
+        "session_overview": "আজ ৩০ ডিসেম্বর ২০২৬ সকালের পর্বে মোট ১৩টি নিয়োগ বিজ্ঞপ্তি প্রকাশিত হয়েছে, যার মধ্যে সবচেয়ে বড় সুযোগ রয়েছে PSTCL-এ 637টি (ASSA ও অন্যান্য), MPPGCL-এ 375টি (Plant Assistant, AE, JE ও অন্যান্য) এবং IIT Kharagpur-এ 78টি শূন্যপদে। পদ অনুযায়ী 10th Pass, সংশ্লিষ্ট ট্রেডে ITI ও Diploma থেকে শুরু করে Graduate এবং ইঞ্জিনিয়ারিং ডিগ্রিধারী প্রার্থীরা এই নিয়োগগুলিতে আবেদন করতে পারবেন। দ্রুততম শেষ তারিখের মধ্যে রয়েছে SJU (31 ডিসেম্বর 2026; Attender পদের জন্য 27 ডিসেম্বর 2026), CMO গাজিপুর ASHA (5 জানুয়ারি 2027) এবং TMC (06-01-2027), পাশাপাশি TMH (08-01-2027) ও CSIR-CMERI CoEFM-এ (11-01-2027) ওয়াক-ইন নিয়োগের সুযোগ রয়েছে।",
+        "new_count": 13,
+        "jobs": [
+          {
+            "id": "8cbc359c0358",
+            "title_bn": "PSTCL ASSA ও অন্যান্য পদে নিয়োগ ২০২৭",
+            "organization": "Punjab State Transmission Corporation Limited (PSTCL)",
+            "qualification": "উল্লেখ নেই (পূর্ববর্তী CRA 13/2025 অনুযায়ী ASSA ও Electrician পদের জন্য ITI Electrician/Wireman, Diploma এবং 10th স্তরে পাঞ্জাবি ভাষা)",
+            "vacancies": "637টি (ASSA: 400টি, Electrician Grade-II: 10টি)",
+            "last_date": "4 ফেব্রুয়ারি 2027 (রাত 11:55 পর্যন্ত)",
+            "location": "পাঞ্জাব (Patiala)",
+            "key_points_bn": [
+              "অনলাইন আবেদন 5 জানুয়ারি 2027 (দুপুর 2:00) থেকে 4 ফেব্রুয়ারি 2027 পর্যন্ত pstcl.org ওয়েবসাইটে চলবে।",
+              "পূর্ববর্তী নিয়োগ অনুযায়ী বয়সসীমা 18 থেকে 37 বছর এবং আবেদন ফি সাধারণ ₹1416 ও SC/দিব্যাঙ্গ ₹885 (সঠিক তথ্য বিস্তারিত CRA নোটিশে প্রকাশিত হবে)।",
+              "অনলাইন Computer Based Test (CBT)-এর মাধ্যমে প্রার্থী নির্বাচন করা হবে।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/pstcl-recruitment-2027-out/",
+            "posted_date": "2026-12-30",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "e97ec107e781",
+            "title_bn": "MPPGCL প্ল্যান্ট অ্যাসিস্ট্যান্ট ও অন্যান্য পদে নিয়োগ ২০২৭",
+            "organization": "Madhya Pradesh Power Generating Company Limited (MPPGCL)",
+            "qualification": "10th Pass ও সংশ্লিষ্ট ট্রেডে Regular ITI (NCVT/SCVT) (P14/P15); অন্যান্য পদের জন্য BE/B.Tech, Diploma, 12th+COPA ইত্যাদি",
+            "vacancies": "375টি (Plant Assistant: 124টি - Mechanical 74, Electrical 50)",
+            "last_date": "উল্লেখ নেই",
+            "location": "মধ্যপ্রদেশ (জবলপুর)",
+            "key_points_bn": [
+              "P14 ও P15 পদের জন্য 01/01/2026 অনুযায়ী বয়সসীমা 18 থেকে 40 বছর (সংরক্ষিত শ্রেণির জন্য ছাড় আছে) এবং বেতন স্কেল ₹25,300 – ₹80,500 (Level 6)।",
+              "আবেদন ফি UR ₹1200 এবং মধ্যপ্রদেশের SC/ST/OBC (Non-Creamy)/EWS/দিব্যাঙ্গ ₹600; অনলাইন আবেদন শুরু 11 জানুয়ারি 2027।",
+              "100 নম্বরের Computer Based Test (কোনো নেগেটিভ মার্কিং নেই)-এর মাধ্যমে নির্বাচন হবে; ট্রেনিংয়ে স্টাইপেন্ড ₹17,710–₹22,770 এবং 3 বছরের সার্ভিস বন্ড প্রযোজ্য।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/mppgcl-plant-assistant-recruitment-2026-out/",
+            "posted_date": "2026-12-29",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "6f64045d1419",
+            "title_bn": "KEA মোটর ভেহিক্যাল ইন্সপেক্টর পদে নিয়োগ ২০২৬",
+            "organization": "Karnataka Examinations Authority (KEA)",
+            "qualification": "SSLC (10th) এবং Automobile বা Mechanical Engineering-এ 3 বছরের Diploma বা Degree ও ড্রাইভিং লাইসেন্স",
+            "vacancies": "14টি",
+            "last_date": "25 জানুয়ারি 2027",
+            "location": "কর্ণাটক (Kalyana-Karnataka cadre)",
+            "key_points_bn": [
+              "বয়সসীমা ন্যূনতম 18 বছর ও সর্বোচ্চ 40 বছর (Category 2A/2B/3A/3B: 43 বছর, SC/ST/Category-1: 45 বছর) এবং বেতন স্কেল ₹54,175–₹99,400।",
+              "আবেদন ফি General ও 2A/2B/3A/3B: ₹750; SC/ST/Cat-1/প্রাক্তন সৈনিক/তৃতীয় লিঙ্গ: ₹500 এবং দিব্যাঙ্গ: ₹250।",
+              "অনলাইন আবেদন 29 ডিসেম্বর 2026 থেকে শুরু; বাধ্যতামূলক কন্নড় ভাষা পরীক্ষা, Paper-1 ও Paper-2 (Offline OMR) এবং শারীরিক ও মেডিকেল পরীক্ষার মাধ্যমে নির্বাচন হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/kea-motor-vehicle-inspector-recruitment-2026-3095037",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "7b2bfefbd912",
+            "title_bn": "CMO গাজিপুর ASHA পদে নিয়োগ ২০২৬",
+            "organization": "CMO Ghazipur",
+            "qualification": "অন্তত 10th (High School) Pass এবং সংশ্লিষ্ট ওয়ার্ড বা মহল্লার স্থায়ী বাসিন্দা",
+            "vacancies": "57টি (Rajdepur: 37টি, Hathikhana: 20টি)",
+            "last_date": "5 জানুয়ারি 2027 (বিকেল 5:00 পর্যন্ত)",
+            "location": "উত্তরপ্রদেশ (Ghazipur)",
+            "key_points_bn": [
+              "30 নভেম্বর 2026 অনুযায়ী বয়সসীমা 20 থেকে 45 বছর; আবেদন ফি নেই (বিনামূল্যে আবেদন) এবং বেতনের পরিমাণ উল্লেখ নেই।",
+              "রেজিস্টার্ড ডাকযোগে অফলাইনে আবেদনপত্র CMO Ghazipur-এর অফিসে পাঠাতে হবে।",
+              "আবেদনপত্র যাচাই (screening) এবং যোগ্য প্রার্থীদের ওয়াক-ইন ইন্টারভিউয়ের মাধ্যমে নির্বাচন করা হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/cmo-ghazipur-recruitment-2026-asha-and-urban-asha-3095007",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "244fc94d4913",
+            "title_bn": "SJU অফিস অ্যাসিস্ট্যান্ট, ফিজিক্স ল্যাব অ্যাসিস্ট্যান্ট ও অ্যাটেন্ডার নিয়োগ ২০২৬",
+            "organization": "St Joseph's University (SJU)",
+            "qualification": "Office Assistant: Graduate/Postgraduate; Physics Lab Assistant: ITI (Electrical/Mechanical); Attender: 10th Pass (II PUC/Diploma অগ্রাধিকার)",
+            "vacancies": "3টি",
+            "last_date": "31 ডিসেম্বর 2026 (Attender পদের শেষ তারিখ 27 ডিসেম্বর 2026)",
+            "location": "কর্ণাটক (Bengaluru)",
+            "key_points_bn": [
+              "অফিসিয়াল নোটিশে বয়সসীমা, আবেদন ফি, বেতন এবং নির্বাচন প্রক্রিয়ার উল্লেখ নেই।",
+              "Office Assistant ও Physics Lab Assistant পদে Google Form-এ CV ও Cover Letter আপলোড করতে হবে; Attender পদে ইমেইল বা রিসেপশনে CV জমা দিতে হবে।",
+              "জুন 2026 থেকে নতুন নিযুক্ত কর্মীরা মে 2027 পর্যন্ত চুক্তিভিত্তিক কাজ করবেন এবং পারফরম্যান্স অনুযায়ী পরে 2 বছরের প্রবেশন হতে পারে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/sju-recruitment-2026-office-assistant-physics-lab-assistant-3094991",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "bbacf11ee902",
+            "title_bn": "পঞ্চায়েত সমিতি বৌধ যোগানা সহায়ক নিয়োগ ২০২৬",
+            "organization": "Panchayat Samiti Boudh",
+            "qualification": "অন্তত 10th (Matric) Pass এবং সংশ্লিষ্ট গ্রাম পঞ্চায়েতের স্থায়ী বাসিন্দা",
+            "vacancies": "2টি",
+            "last_date": "20 জানুয়ারি 2027 (বিকেল 4:00 পর্যন্ত)",
+            "location": "ওড়িশা (Boudh)",
+            "key_points_bn": [
+              "1 ডিসেম্বর 2026 অনুযায়ী বয়সসীমা 21 থেকে 35 বছর; মাসিক বেতন সর্বোচ্চ ₹8,000 এবং আবেদন ফি উল্লেখ নেই।",
+              "Matric (30%), +2 (30%) এবং +3 (40%) নম্বরের ভিত্তিতে মেধাতালিকা তৈরি করে কালেক্টরের অনুমোদনে নিয়োগ হবে।",
+              "রেজিস্টার্ড বা স্পিড পোস্টের মাধ্যমে Block Development Officer, Boudh-এর অফিসে অফলাইন আবেদন পাঠাতে হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/panchayat-samiti-boudh-jogana-sahayaka-supply-recruitment-2026-3094989",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "a53b38f6e7ee",
+            "title_bn": "নাগারকুরনুল জেলা গ্রুপ-৪ ও ক্লাস-৪ ব্যাকলগ নিয়োগ ২০২৬",
+            "organization": "Nagarkurnool District (Government of Telangana)",
+            "qualification": "পদ অনুযায়ী তেলুগু বা উর্দু পড়া-লেখা থেকে Bachelor's Degree পর্যন্ত (5th, 7th, 10th, Graduate)",
+            "vacancies": "21টি (Group-IV: 4টি, Class-IV: 17টি)",
+            "last_date": "16 জানুয়ারি 2027 (বিকেল 5:00 পর্যন্ত)",
+            "location": "তেলেঙ্গানা (Nagarkurnool)",
+            "key_points_bn": [
+              "শুধুমাত্র নাগারকুরনুল জেলার স্থানীয় বিশেষভাবে সক্ষম (benchmark disabilities) প্রার্থীরা আবেদনযোগ্য; 01.07.2026 অনুযায়ী বয়স 18 থেকে 54 বছর।",
+              "PRC 2020 স্কেল অনুযায়ী বেতন প্রযোজ্য (টাকার অঙ্ক উল্লেখ নেই) এবং আবেদন ফি উল্লেখ নেই।",
+              "নির্ধারিত ফর্মে অফলাইনে সরাসরি বা অনুমোদিত ব্যক্তির মাধ্যমে District Welfare Officer, IDOC Building, Nagarkurnool অফিসে আবেদন জমা দিতে হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/nagarkurnool-district-recruitment-2026-typist-sweeper-cook-3094985",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "a871bafffa35",
+            "title_bn": "MPPGCL AE, JE ও অন্যান্য 28টি পদে নিয়োগ ২০২৬",
+            "organization": "Madhya Pradesh Power Generating Company Limited (MPPGCL)",
+            "qualification": "পদ অনুযায়ী BE/B.Tech/AMIE, Diploma, M.Sc Chemistry, CA/CMA/MBA (Finance), MBBS, Graduate, 10th Pass ইত্যাদি",
+            "vacancies": "375টি",
+            "last_date": "31 জানুয়ারি 2027",
+            "location": "মধ্যপ্রদেশ",
+            "key_points_bn": [
+              "অনলাইন আবেদন 11 জানুয়ারি 2027 থেকে 31 জানুয়ারি 2027 পর্যন্ত চলবে; 1 জানুয়ারি 2026 অনুযায়ী বয়সসীমা ন্যূনতম 18/21 বছর ও সর্বোচ্চ 33/40 বছর।",
+              "আবেদন ফি UR প্রার্থীদের ₹1200 এবং মধ্যপ্রদেশের SC/ST/OBC (Non Creamy Layer)/PwD/EWS প্রার্থীদের ₹600।",
+              "Computer Based Test (CBT), প্রযোজ্য ক্ষেত্রে শারীরিক পরীক্ষা এবং ডকুমেন্ট ভেরিফিকেশনের মাধ্যমে নির্বাচন হবে; বেতন কোম্পানির নিয়ম অনুযায়ী।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/mppgcl-recruitment-2026-office-assistant-junior-stenographer-3094981",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "825e890277d0",
+            "title_bn": "TMC-তে Project Technical Support-II পদে নিয়োগ 2026",
+            "organization": "TMC",
+            "qualification": "Life Science-এ স্নাতক (2 বছরের ক্লিনিক্যাল রিসার্চ অভিজ্ঞতা বাধ্যতামূলক; PGDCR অগ্রাধিকারযোগ্য) / Graduate, Diploma",
+            "vacancies": "1টি",
+            "last_date": "06-01-2027",
+            "location": "মহারাষ্ট্র",
+            "key_points_bn": [
+              "বয়সসীমা সর্বোচ্চ 35 বছর; মাসিক বেতন ₹26,000 (30% HRA সহ) এবং প্রাথমিকভাবে 6 মাসের চুক্তিভিত্তিক নিয়োগ (বিজ্ঞপ্তি নং TMC/AD/208/2026)।",
+              "আবেদন ফি: উল্লেখ নেই; অনলাইনে আবেদনের শেষ সময় 06-01-2027 বিকাল 05:30 (IST) পর্যন্ত।",
+              "বাছাই প্রক্রিয়া: অনলাইন আবেদনের স্ক্রিনিং ও ইন্টারভিউ (প্রার্থী বেশি হলে লিখিত বা MCQ পরীক্ষা নেওয়া হতে পারে)।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/tmc-project-technical-support-ii-recruitment-2026-3095031",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "2b25eb57698d",
+            "title_bn": "IIT Kharagpur-এ Junior Executive, Accounts Officer সহ 78টি পদে নিয়োগ 2026",
+            "organization": "IIT Kharagpur",
+            "qualification": "স্নাতক, B.Com/BBA/MBA (Finance), 3 বছরের Engineering Diploma/B.Sc অথবা Library Science-এ স্নাতক (প্রতিটি পদে 3 বছরের অভিজ্ঞতা আবশ্যক) / Diploma, MBA/PGDM, B.Sc, B.Com, B.B.A",
+            "vacancies": "78টি",
+            "last_date": "29-01-2027",
+            "location": "পশ্চিমবঙ্গ (IIT Kharagpur / Kharagpur, West Bengal / খড়গপুর, পশ্চিমবঙ্গ / খড়গপুর, পশ্চিমবঙ্গ / পশ্চিমবঙ্গ (খড়গপুর) / পশ্চিমবঙ্গ (খড়গপুর))",
+            "key_points_bn": [
+              "বয়সসীমা সর্বোচ্চ 30 বছর (সরকারি নিয়মে ছাড় প্রযোজ্য); বেতন Level 6 অনুযায়ী ₹35,400–₹1,12,400 এবং অন্যান্য ভাতা।",
+              "আবেদন ফি: SC/ST/PwD/মহিলা প্রার্থীদের ₹250 এবং অন্যান্যদের ₹500; অনলাইনে আবেদনের শেষ তারিখ 29-01-2027।",
+              "বাছাই প্রক্রিয়া: শর্টলিস্টিং, লিখিত/ট্রেড টেস্ট বা ইন্টারভিউ এবং ডকুমেন্ট ভেরিফিকেশন (বিজ্ঞপ্তি নং R/19/2026)।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/iit-kharagpur-recruitment-2026-junior-executive-3095029",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "11cd9ecd7438",
+            "title_bn": "TMH-এ IT Technical Engineer পদে ওয়াক-ইন নিয়োগ 2026",
+            "organization": "TMH",
+            "qualification": "Computer/Electronic/IT-তে Diploma বা ইঞ্জিনিয়ারিং স্নাতক (50% নম্বর ও 1 বছরের অভিজ্ঞতা) অথবা যেকোনো শাখায় স্নাতক ও 6 মাসের হার্ডওয়্যার-নেটওয়ার্কিং সার্টিফিকেট (2 বছরের অভিজ্ঞতা) / Diploma, Graduate",
+            "vacancies": "1টি",
+            "last_date": "08-01-2027",
+            "location": "মুম্বাই, মহারাষ্ট্র",
+            "key_points_bn": [
+              "বয়সসীমা সর্বোচ্চ 40 বছর (ইন্টারভিউয়ের দিন অনুযায়ী); মাসিক বেতন ₹30,000 এবং আউটসোর্সিং সংস্থার মাধ্যমে চুক্তিভিত্তিক নিয়োগ (বিজ্ঞপ্তি নং OS/TMH/68/2026)।",
+              "আবেদন ফি: উল্লেখ নেই; ওয়াক-ইন ইন্টারভিউ 08-01-2027 তারিখে সকাল 10:30 থেকে 11:30-এর মধ্যে Tata Memorial Hospital, Parel, Mumbai-এ অনুষ্ঠিত হবে।",
+              "বাছাই প্রক্রিয়া: সরাসরি ওয়াক-ইন ইন্টারভিউ (প্রার্থী বেশি হলে MCQ পরীক্ষা হতে পারে); রেজুমে, ছবি ও প্রয়োজনীয় নথিপত্রের জেরক্স সঙ্গে আনতে হবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/tmh-it-technical-engineer-recruitment-2026-3095025",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "ff1a7614d4d1",
+            "title_bn": "JIPMER-এ Project Technical Support III (MSW/Research Assistant, Dietician) পদে নিয়োগ 2026",
+            "organization": "JIPMER",
+            "qualification": "MSW/সংশ্লিষ্ট বিষয়ে স্নাতক (3 বছরের অভিজ্ঞতা সহ) বা PG, অথবা Food & Nutrition/Dietetics-এ PG/PG Diploma (অভিজ্ঞতা সহ) / Diploma, PG Diploma, MSW, Graduate",
+            "vacancies": "2টি",
+            "last_date": "12-01-2027",
+            "location": "পুদুচেরি",
+            "key_points_bn": [
+              "বয়সসীমা সর্বোচ্চ 35 বছর; মাসিক বেতন ₹33,600 (মূল বেতন ₹28,000 + 20% HRA বা ₹5,600)।",
+              "আবেদন ফি: উল্লেখ নেই; ইমেইলের মাধ্যমে আবেদনের শেষ সময় 12-01-2027 রাত 11:30 পর্যন্ত।",
+              "ICMR-এর অর্থানুকূল্যে পরিচালিত প্রকল্পে প্রাথমিকভাবে 6 মাসের চুক্তিভিত্তিক নিয়োগ, যা কাজের মান অনুযায়ী বাড়ানো যেতে পারে (বিজ্ঞপ্তি নং JIP/MEDONCO/ICMR/2026/04)।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-technical-support-and-dietician-3095015",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "b8e1dab6ae53",
+            "title_bn": "CSIR-CMERI CoEFM-এ Project Assistant – II পদে ওয়াক-ইন নিয়োগ 2026",
+            "organization": "CSIR-CMERI CoEFM",
+            "qualification": "Agricultural Engineering বা Mechanical Engineering-এ 3 বছরের Diploma (CAD জানা অগ্রাধিকারযোগ্য) / Diploma",
+            "vacancies": "1টি",
+            "last_date": "11-01-2027",
+            "location": "লুধিয়ানা, পাঞ্জাব",
+            "key_points_bn": [
+              "বয়সসীমা সর্বোচ্চ 35 বছর (SC/ST/OBC/PWBD ও মহিলাদের সরকারি/CSIR নিয়মে ছাড় প্রযোজ্য); মাসিক এককালীন বেতন ₹20,000 (Post Code: P801, মেয়াদ 31/03/2027 পর্যন্ত)।",
+              "আবেদন ফি: উল্লেখ নেই; ওয়াক-ইন ইন্টারভিউ 11-01-2027 তারিখে সকাল 10:00 টায় পাঞ্জাবের লুধিয়ানায় (CSIR-CMERI CoEFM) অনুষ্ঠিত হবে।",
+              "বাছাই প্রক্রিয়া: ওয়াক-ইন ইন্টারভিউ (কোনো TA/DA দেওয়া হবে না); আসল নথিপত্র, স্বপ্রত্যয়িত ফটোকপি, ছবি ও পূরণ করা আবেদনপত্র সঙ্গে আনতে হবে (বিজ্ঞপ্তি নং CMERI/CoEFM/2026/05)।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/csir-cmeri-coefm-project-assistant-ii-recruitment-2026-3094993",
+            "posted_date": "29/12/2026",
+            "fetched_at_ist": "2026-12-30 09:20 IST",
+            "ai_summarized": true
+          }
+        ]
+      }
+    },
     "2026-12-29": {
       "Afternoon": {
         "updated_at_ist": "2026-12-29 18:11 IST",
