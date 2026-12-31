@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_ist": "2026-12-31 09:18 IST",
+  "last_updated_ist": "2026-12-31 18:09 IST",
   "days": {
     "2026-12-31": {
       "Morning": {
@@ -342,6 +342,349 @@
             "url": "https://www.freejobalert.com/articles/nabfid-recruitment-2026-senior-analyst-3095390",
             "posted_date": "30/12/2026",
             "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          }
+        ]
+      },
+      "Afternoon": {
+        "updated_at_ist": "2026-12-31 18:09 IST",
+        "session_overview": "31-12-2026 তারিখের দুপুরের এই পর্বে মোট ১৬টি নিয়োগ বিজ্ঞপ্তি রয়েছে, যার মধ্যে সবচেয়ে বড় সুযোগগুলো হলো SIHFW রাজস্থান (২৫২টি পদ), ECIL Hyderabad (১০৮টি ITI Trade Apprentice পদ), NaBFID (১৯টি পদ) এবং AIIMS Rishikesh (১০টি পদ)। পদভেদে 10th Pass, ITI (Fitter, Electrician, Electronic Mechanic), Diploma (GNM, Radiography), Nursing এবং স্নাতক/স্নাতকোত্তর/CA/MBA/B.Tech-সহ বিভিন্ন যোগ্যতার প্রার্থীরা আবেদন করতে পারবেন। আবেদনের নিকটতম শেষ তারিখ 31-12-2026 (SIHFW রাজস্থান), এবং এরপরই রয়েছে 06-01-2027 (MANUU ও Ranipet Forest Division) ও 07-01-2027 (Kannur University)।",
+        "new_count": 16,
+        "jobs": [
+          {
+            "id": "8e86863132fe",
+            "title_bn": "AIIMS Rishikesh-এ DEO, MTS ও অন্যান্য ১০টি পদে নিয়োগ",
+            "organization": "AIIMS Rishikesh",
+            "qualification": "10th Pass, Graduate, B.Sc (MLT/Micro), M.Sc, PG Degree, Ph.D (পদভেদে ভিন্নযোগ্যতা প্রযোজ্য)।",
+            "vacancies": "10টি পদ",
+            "last_date": "15-01-2027",
+            "location": "উত্তরাখণ্ড (IRDL, AIIMS Rishikesh)।",
+            "key_points_bn": [
+              "বয়সসীমা: সকল পদের জন্য সর্বোচ্চ ৪০ বছর (আবেদনের সময় পর্যন্ত)। আবেদন ফি এবং নির্বাচন প্রক্রিয়া বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "বেতন ও মেয়াদ: মাসিক ₹১৮,০০০ থেকে ₹৫৬,০০০ + HRA (পদভেদে ভিন্ন); প্রাথমিকভাবে ১১ মাসের চুক্তিভিত্তিক নিয়োগ।",
+              "আবেদনের নিয়ম: ডাকযোগে (অফলাইন) অথবা ইমেইলের মাধ্যমে ১৫-০১-২০২৭ তারিখ বিকেল ৫:০০টার মধ্যে আবেদন পাঠাতে হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/aiims-rishikesh-recruitment-2026-deo-mts-research-assistant-3095655",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "a86813b2ca0d",
+            "title_bn": "ITI Bemetara-তে Guest Lecturer (Welder) পদে নিয়োগ",
+            "organization": "ITI Bemetara",
+            "qualification": "10th Pass ও NCVT/SCVT Trade Certificate ও NAC, অথবা Mechanical/Production & Manufacturing Engineering-এ Degree/Diploma.",
+            "vacancies": "2টি পদ",
+            "last_date": "15-01-2027",
+            "location": "ছত্তিশগড় (Government ITI Parpodi, Bemetara)।",
+            "key_points_bn": [
+              "বয়সসীমা ও শর্ত: ন্যূনতম ১৮ বছর (সর্বোচ্চ বয়সসীমা ও আবেদন ফি উল্লেখ নেই); কেবল ছত্তিশগড়ের স্থায়ী বাসিন্দারা আবেদন করতে পারবেন।",
+              "সম্মানী ভাতা: প্রশিক্ষণের জন্য ঘণ্টাপ্রতি ₹১৪০ (দৈনিক সর্বোচ্চ ৫ ঘণ্টা) হারে মাসে সর্বোচ্চ ₹১৫,০০০।",
+              "আবেদনের সময়: ১৫-০১-২০২৭ তারিখ বিকেল ৫:০০টার মধ্যে কেবল স্পিড পোস্ট বা রেজিস্টার্ড পোস্টে আবেদন পৌঁছাতে হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/iti-bemetara-guest-lecturer-recruitment-2026-3095622",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "c5fd56c715b4",
+            "title_bn": "Ranipet Forest Division-এ Nature Conservation Practitioner নিয়োগ",
+            "organization": "Ranipet Forest Division",
+            "qualification": "M.Sc (Wildlife Biology/Botany/Zoology/Ecology/Forestry/Environmental Sciences/Biodiversity) ন্যূনতম ৬০% নম্বরসহ ও ১০ম শ্রেণি পর্যন্ত তামিল ভাষা।",
+            "vacancies": "1টি পদ",
+            "last_date": "06-01-2027",
+            "location": "তামিলনাড়ু (Ranipet District)।",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: সর্বোচ্চ ৩০ বছর (SC/ST/Women/BC/MBC ও PWD প্রার্থীদের জন্য ৫ বছর পর্যন্ত ছাড়); আবেদন ফি উল্লেখ নেই।",
+              "বেতন ও মেয়াদ: মাসিক ₹৩১,১০০ (এককালীন ফেলোশিপ); ২৪ মাসের (২ বছর) অস্থায়ী চুক্তিভিত্তিক নিয়োগ।",
+              "নির্বাচন ও আবেদন: আবেদন যাচাই, সরাসরি ইন্টারভিউ ও নথি যাচাইকরণের মাধ্যমে নির্বাচন; ০৬-০১-২০২৭ সন্ধ্যা ৬:০০টার মধ্যে ইমেইলে আবেদন করতে হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/ranipet-forest-division-nature-conservation-recruitment-2026-3095616",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "98328087b0b4",
+            "title_bn": "Kannur University-তে Lady Hostel Matron পদে ওয়াক-ইন নিয়োগ",
+            "organization": "Kannur University",
+            "qualification": "SSLC (10th Pass) বা সমতুল্য (শুধুমাত্র মহিলা প্রার্থীদের জন্য)।",
+            "vacancies": "2টি পদ",
+            "last_date": "07-01-2027",
+            "location": "কেরালা (Payyannur Campus, Kannur University)।",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: ০১-০১-২০২৬ অনুযায়ী ১৮ থেকে ৪০ বছর (সরকারি নিয়মে ছাড় প্রযোজ্য); আবেদন ফি উল্লেখ নেই।",
+              "বেতন ও মেয়াদ: দৈনিক মজুরি ₹৬৫০; অস্থায়ীভাবে সর্বোচ্চ ১৭৯ দিন বা Employment Exchange থেকে প্রার্থী যোগ দেওয়া পর্যন্ত।",
+              "নির্বাচন প্রক্রিয়া: ০৭-০১-২০২৭ তারিখে সকাল ৯:৩০টায় রিপোর্টিং ও সকাল ১১:০০টায় ওয়াক-ইন ইন্টারভিউ (Thavakkara Headquarters, Kannur)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/kannur-university-lady-hostel-matron-recruitment-2026-3095598",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "690582de7338",
+            "title_bn": "MANUU-তে Driver-cum-MTS পদে ওয়াক-ইন নিয়োগ",
+            "organization": "MANUU",
+            "qualification": "SSC (10th Pass) / ITI ও বৈধ LMV Driving License সহ ন্যূনতম ৩ বছরের গাড়ি চালানোর অভিজ্ঞতা।",
+            "vacancies": "2টি পদ",
+            "last_date": "06-01-2027",
+            "location": "তেলেঙ্গানা (MANUU Campus, Gachibowli, Hyderabad)।",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: অগ্রাধিকার ভিত্তিতে ৩২ বছরের নিচে (নির্দিষ্ট কাট-অফ তারিখ ও আবেদন ফি উল্লেখ নেই)।",
+              "বেতন ও মেয়াদ: মাসিক ₹২৫,২০০ (Consolidated); প্রাথমিকভাবে ৮৯ দিনের চুক্তিভিত্তিক নিয়োগ।",
+              "নির্বাচন প্রক্রিয়া: ০৬-০১-২০২৭ তারিখে সকাল ৯:৩০টার মধ্যে রেজিস্ট্রেশন ও ওয়াক-ইন ইন্টারভিউয়ের মাধ্যমে নির্বাচন।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/manuu-driver-cum-multi-tasking-staff-recruitment-2026-3095548",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "5503151e56ac",
+            "title_bn": "IIT Gandhinagar-এ Junior Research Fellow (JRF) নিয়োগ",
+            "organization": "IIT Gandhinagar",
+            "qualification": "Chemistry/Physics/Materials Science-এ BS ও MS ডিগ্রি (স্নাতক থেকে ৬০%, ১০ম ও ১২শ-এ ৫৫% নম্বরসহ)।",
+            "vacancies": "1টি পদ",
+            "last_date": "14-01-2027",
+            "location": "গুজরাট (IIT Gandhinagar)।",
+            "key_points_bn": [
+              "বয়সসীমা, ফি ও নির্বাচন: বিজ্ঞপ্তিতে বয়সসীমা, আবেদন ফি এবং নির্বাচন প্রক্রিয়া উল্লেখ নেই।",
+              "বেতন ও মেয়াদ: মাসিক ₹৩৭,০০০ (Consolidated, HRA সহ); ১ বছরের মেয়াদ (Advt No. SPON/70113/Advt0408)।",
+              "আবেদনের পদ্ধতি: recruitment.iitgn.ac.in/projectstaff ওয়েবসাইটের মাধ্যমে অনলাইনে ১৪-০১-২০২৭ তারিখের মধ্যে আবেদন করতে হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/iit-gandhinagar-junior-research-fellow-chemistry-recruitment-2026-3095544",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "f59dbae80aa7",
+            "title_bn": "ECIL Hyderabad-এ ১০৮টি ITI Trade Apprentice পদে নিয়োগ",
+            "organization": "ECIL",
+            "qualification": "সংশ্লিষ্ট ১২টি ট্রেডে ITI Pass (NCVT Certificate), তেলেঙ্গানা ও অন্ধ্রপ্রদেশের বাসিন্দাদের জন্য।",
+            "vacancies": "108টি পদ",
+            "last_date": "17-01-2027",
+            "location": "অন্ধ্রপ্রদেশ ও তেলেঙ্গানা (ECIL Hyderabad)।",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: ৩১-১২-২০২৬ অনুযায়ী ১৮-২৫ বছর (OBC ২৮, SC/ST ৩০, PWD অতিরিক্ত ১০ বছর); স্টাইপেন্ড ও আবেদন ফি উল্লেখ নেই।",
+              "নির্বাচন ও নথি যাচাই: ITI নম্বরের মেধাতালিকার ভিত্তিতে নির্বাচন; ওয়াক-ইন ডকুমেন্ট ভেরিফিকেশন ১৯ ও ২০ জানুয়ারি ২০২৭।",
+              "আবেদন ও ট্রেড: Fitter, Electrician, EM, COPA, Turner, Welder সহ ১২টি ট্রেডে অনলাইন আবেদন ৩১-১২-২০২৬ থেকে ১৭-০১-২০২৭ পর্যন্ত।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/ecil-trade-apprentice-recruitment-2026-27-3095618",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "d4b933c29517",
+            "title_bn": "IIT Kharagpur-এ Project Research Assistant নিয়োগ",
+            "organization": "IIT Kharagpur",
+            "qualification": "BE/B.Tech/MA/M.Sc/MCA/MBA অথবা অভিজ্ঞতাসহ B.Sc/BA/B.Com, ৩ বছরের Diploma বা ২ বছরের ITI.",
+            "vacancies": "3টি পদ",
+            "last_date": "14-01-2027",
+            "location": "পশ্চিমবঙ্গ (IIT Kharagpur)।",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: আবেদনের শেষ তারিখ অনুযায়ী সর্বোচ্চ ৩৫ বছর; আবেদন ফি উল্লেখ নেই (Advt No. IIT/SRIC/R/PLN/2026/105)।",
+              "বেতন ও মেয়াদ: যোগ্যতা ও অভিজ্ঞতা অনুযায়ী মাসিক সর্বোচ্চ ₹৭০,০০০ (Consolidated); মেয়াদ ১২ মাস বা প্রজেক্ট শেষ হওয়া পর্যন্ত।",
+              "নির্বাচন ও আবেদন: অনলাইনে আবেদন শেষ ১৪-০১-২০২৭; বিশেষ ক্ষেত্রে ITI প্রার্থীদের Skill Test নেওয়া হবে, ইন্টারভিউয়ের তারিখ উল্লেখ নেই।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/iit-kharagpur-project-research-assistant-recruitment-2026-3095558",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "c648e5d27d83",
+            "title_bn": "KPESRB অপারেটর (Fitter) নিয়োগ ২০২৬ - ১টি পদ",
+            "organization": "KPESRB",
+            "qualification": "ITI (Fitter) (60% নম্বরসহ) এবং ন্যূনতম ২ বছরের অভিজ্ঞতা",
+            "vacancies": "1 (শুধুমাত্র SC)",
+            "last_date": "30-01-2027",
+            "location": "কেরল (KCCL)",
+            "key_points_bn": [
+              "বয়সসীমা: সর্বোচ্চ ৪১ বছর (বয়সের ছাড়সহ); শুধুমাত্র SC প্রার্থীরাই আবেদনযোগ্য (Category No. 051/2026)।",
+              "আবেদন ফি: ₹75/-; অনলাইন আবেদন চলবে ৩০-১২-২০২৬ থেকে ৩০-০১-২০২৭ পর্যন্ত।",
+              "বেতনক্রম: ₹20,550 - 40,500 (স্থায়ী পদ, Keltron Component Complex Limited)।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/kpesrb-operator-fitter-recruitment-2026-3095528",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "15566b989402",
+            "title_bn": "KPESRB অপারেটর (Electrician) নিয়োগ ২০২৬ - ১টি পদ",
+            "organization": "KPESRB",
+            "qualification": "ITI (Electrician) (60% নম্বরসহ) এবং ন্যূনতম ২ বছরের অভিজ্ঞতা",
+            "vacancies": "1 (শুধুমাত্র SC)",
+            "last_date": "30-01-2027",
+            "location": "কেরল (KCCL)",
+            "key_points_bn": [
+              "বয়সসীমা: সর্বোচ্চ ৪১ বছর (বয়সের ছাড়সহ); শুধুমাত্র SC প্রার্থীদের জন্য সংরক্ষিত (Category No. 052/2026)।",
+              "আবেদন ফি: ₹75/-; অনলাইন আবেদন চলবে ৩০-১২-২০২৬ থেকে ৩০-০১-২০২৭ পর্যন্ত।",
+              "বেতনক্রম: ₹20,550 - 40,500 (স্থায়ী পদ; HT ইনস্টলেশন, সাব-স্টেশন ও DG সেট চালনার দক্ষতা প্রয়োজন)।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/kpesrb-operator-electrician-recruitment-2026-3095526",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "73bf8d7b4ff1",
+            "title_bn": "KPESRB অপারেটর (Electronic Mechanic) নিয়োগ ২০২৬ - ২টি পদ",
+            "organization": "KPESRB",
+            "qualification": "ITI (Electronic Mechanic) (60% নম্বরসহ) এবং ন্যূনতম ২ বছরের অভিজ্ঞতা",
+            "vacancies": "2 (শুধুমাত্র SC)",
+            "last_date": "30-01-2027",
+            "location": "কেরল (KCCL)",
+            "key_points_bn": [
+              "বয়সসীমা: সর্বোচ্চ ৪১ বছর (বয়সের ছাড়সহ); শুধুমাত্র SC প্রার্থীরাই আবেদনযোগ্য (Category No. 053/2026)।",
+              "আবেদন ফি: ₹75/-; অনলাইন আবেদন চলবে ৩০-১২-২০২৬ থেকে ৩০-০১-২০২৭ পর্যন্ত।",
+              "বেতনক্রম: ₹20,550 - 40,500 (স্থায়ী পদ, Keltron Component Complex Limited)।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/kpesrb-operator-electronic-mechanic-recruitment-2026-3095524",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "f72529daf19b",
+            "title_bn": "KPESRB অপারেটর ট্রেনি (Fitter) নিয়োগ ২০২৬ - ১টি পদ",
+            "organization": "KPESRB",
+            "qualification": "ITI/ITC (Fitter ট্রেডে 60% নম্বরসহ)",
+            "vacancies": "1 (শুধুমাত্র মুসলিম সম্প্রদায়)",
+            "last_date": "30-01-2027",
+            "location": "কেরল (KCCL)",
+            "key_points_bn": [
+              "বয়সসীমা: সর্বোচ্চ ৩৮ বছর (বয়সের ছাড়সহ); শুধুমাত্র মুসলিম সম্প্রদায়ের প্রার্থীরাই আবেদনযোগ্য (Category No. 056/2026)।",
+              "আবেদন ফি: ₹300/-; অনলাইন আবেদন চলবে ৩০-১২-২০২৬ থেকে ৩০-০১-২০২৭ পর্যন্ত।",
+              "বেতনক্রম: ₹20,550 - 40,500 (স্থায়ী পদ; ক্যাপাসিটর ম্যানুফ্যাকচারিং শিল্পে অভিজ্ঞতা অগ্রাধিকারযোগ্য)।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/kpesrb-operator-trainee-fitter-recruitment-2026-3095522",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "b7c2c0d72433",
+            "title_bn": "SIHFW রাজস্থান মিডওয়াইফারি এডুকেটর ও NPM নিয়োগ ২০২৬ - ২৫২টি পদ",
+            "organization": "SIHFW",
+            "qualification": "ME: M.Sc./B.Sc. Nursing (অভিজ্ঞতাসহ); NPM: GNM/B.Sc. Nursing (২ বছরের অভিজ্ঞতা ও RNC নিবন্ধনসহ)",
+            "vacancies": "252 (ME: 12, NPM: 240)",
+            "last_date": "31-12-2026",
+            "location": "জয়পুর, রাজস্থান",
+            "key_points_bn": [
+              "বয়সসীমা: সর্বোচ্চ ৪৫ বছর (৩১-১২-২০২৬ অনুযায়ী); শুধুমাত্র রাজস্থান মেডিক্যাল ও হেলথ ডিপার্টমেন্টের নিয়মিত সরকারি কর্মচারীরা আবেদনযোগ্য।",
+              "আবেদন ফি: ₹1,500/- (ডিমান্ড ড্রাফটের মাধ্যমে অফলাইনে স্পিড বা রেজিস্টার্ড পোস্টে ৩১-১২-২০২৬ বিকাল ৫:০০টার মধ্যে পাঠাতে হবে)।",
+              "নির্বাচন প্রক্রিয়া: লিখিত পরীক্ষা, OSCE ও ইন্টারভিউ; বেতনের পরিমাণ বিজ্ঞপ্তিতে উল্লেখ নেই।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/sihfw-nurse-practitioner-midwifery-npm-recruitment-2026-3089556",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "02de0a4fbcb4",
+            "title_bn": "IOCL হলদিয়া রিফাইনারি কনসালট্যান্ট ও X-Ray টেকনিশিয়ান নিয়োগ ২০২৬ - ২টি পদ",
+            "organization": "IOCL",
+            "qualification": "Cardiology: MD সহ DM/DNB (১ বছরের অভিজ্ঞতা); X-Ray Technician: Diploma in Radiography (৩ বছরের অভিজ্ঞতা)",
+            "vacancies": "2 (Cardiology: 1, X-Ray Technician: 1)",
+            "last_date": "15-01-2027",
+            "location": "হলদিয়া / কলকাতা, পশ্চিমবঙ্গ",
+            "key_points_bn": [
+              "ওয়াক-ইন ইন্টারভিউ: ১৫-০১-২০২৭ (শুক্রবার), সকাল ১০টা থেকে দুপুর ৩টা; স্থান: IMCL, ১৭ গলফ ক্লাব রোড, টালিগঞ্জ, কলকাতা-৭০০০৩৩।",
+              "Advt. No. HR/MED/138/2026-27 অনুযায়ী হলদিয়া রিফাইনারি হাসপাতালে চুক্তিভিত্তিক নিয়োগ।",
+              "বয়সসীমা, বেতন ও আবেদন ফি সম্পর্কে বিজ্ঞপ্তিতে উল্লেখ নেই; বায়ো-ডেটা, নথির কপি ও ২টি পাসপোর্ট ছবি সঙ্গে আনতে হবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/iocl-recruitment-2026-x-ray-technician-part-time-visiting-consultant-3095605",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "dd65dc4622f1",
+            "title_bn": "MANUU নার্স (চুক্তিভিত্তিক) নিয়োগ ২০২৬ - ৩টি পদ",
+            "organization": "MANUU",
+            "qualification": "B.Sc. Nursing অথবা 10+2 সহ GNM Diploma (নার্সিং কাউন্সিল নিবন্ধন ও ২ বছরের অভিজ্ঞতা)",
+            "vacancies": "3 (পুরুষ: 1, মহিলা: 2)",
+            "last_date": "06-01-2027",
+            "location": "হায়দরাবাদ, তেলেঙ্গানা",
+            "key_points_bn": [
+              "বেতন: মাসিক ₹25,000 - ₹35,000 (সাকুল্যে); প্রাথমিকভাবে ৮৯ দিনের চুক্তিভিত্তিক নিয়োগ।",
+              "বয়সসীমা: অগ্রাধিকার ভিত্তিতে ৩২ বছরের নিচে; আবেদন ফি-র উল্লেখ নেই এবং কোনো TA/DA দেওয়া হবে না।",
+              "ওয়াক-ইন ইন্টারভিউ: ০৬-০১-২০২৭ (বুধবার), সকাল ৯:৩০টা, University Guest House, MANUU ক্যাম্পাস, হায়দরাবাদ।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/manuu-nurse-recruitment-2026-3095550",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "43ce6b07ac89",
+            "title_bn": "NaBFID সিনিয়র অ্যানালিস্ট নিয়োগ ২০২৬ - ১৯টি পদ",
+            "organization": "NaBFID",
+            "qualification": "বিভাগ অনুযায়ী CA/CFA/CMA/MBA/PGDM/M.Sc./B.E./B.Tech বা সমতুল্য ডিগ্রি ও ন্যূনতম ৪ বছরের অভিজ্ঞতা",
+            "vacancies": "19 (PwBD-র জন্য ৪টি অনুভূমিক সংরক্ষণসহ)",
+            "last_date": "21-01-2027",
+            "location": "মুম্বই / নয়াদিল্লি / ভারতের যেকোনো স্থান",
+            "key_points_bn": [
+              "বয়সসীমা: ২১ থেকে ৪০ বছর (৩০-১১-২০২৬ অনুযায়ী); ৮টি বিভাগে স্থায়ী নিয়োগ (Advt. No. NaBFID/REC/SNA/2026-27/01)।",
+              "আবেদন ফি: General/EWS/OBC-র জন্য ₹800/- + কর এবং SC/ST/PwBD-র জন্য ₹100/- + কর (অনলাইন আবেদন nabfid.org/careers)।",
+              "বেতন: বার্ষিক আনুমানিক ₹27.00 লক্ষ (ফিক্সড) এবং ২০% পর্যন্ত ভ্যারিয়েবল পে; আবেদন সময়সীমা ৩১-১২-২০২৬ থেকে ২১-০১-২০২৭।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/nabfid-senior-analyst-recruitment-2026-apply-online-for-19-posts-3095443",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 18:09 IST",
             "ai_summarized": true
           }
         ]
