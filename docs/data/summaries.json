@@ -1,7 +1,352 @@
 {
   "schema_version": 1,
-  "last_updated_ist": "2026-12-30 18:06 IST",
+  "last_updated_ist": "2026-12-31 09:18 IST",
   "days": {
+    "2026-12-31": {
+      "Morning": {
+        "updated_at_ist": "2026-12-31 09:18 IST",
+        "session_overview": "আজকের সকালের পর্বে মোট 16টি নিয়োগ বিজ্ঞপ্তি রয়েছে, যার মধ্যে সবচেয়ে বড় সুযোগগুলো হলো DSSSB-র 1994টি পদ, WBPRB রাইফেলম্যান (EFR)-এর 985টি পদ, APHC প্রসেস সার্ভারের 213টি পদ এবং WAPCOS-এর 195টি ও 33টি পদ (পাশাপাশি WBPRB কনস্টেবল নিয়োগও যুক্ত আছে)। এতে মাধ্যমিক (10th Pass), 12th, ITI (Electrician, Fitter, Carpenter ইত্যাদি), Diploma, B.Sc Nursing/GNM, স্নাতক ও উচ্চতর যোগ্যতাসম্পন্ন প্রার্থীরা পদ অনুযায়ী আবেদন করতে পারবেন। সবার আগে শেষ হচ্ছে CDPO বারনটি অঙ্গনওয়াড়ি পদের আবেদন (31-12-2026), এরপর HBCH&RC Technician - IT ওয়াক-ইন (01-01-2027) এবং KGMU লখনউ ও HBCH&RC-র 62টি পদের শেষ তারিখ 09-01-2027।",
+        "new_count": 16,
+        "jobs": [
+          {
+            "id": "1f7085f9e05c",
+            "title_bn": "DSSSB নিয়োগ ২০২৭: নার্সিং অফিসার, ITI ইলেকট্রিশিয়ান ও অন্যান্য ১৯৯৪টি পদ",
+            "organization": "DSSSB",
+            "qualification": "Matric/12th, ITI Electrician (NTC), Diploma, Degree, B.Sc Nursing/GNM, PG (পদ অনুযায়ী নির্দিষ্ট অভিজ্ঞতাসহ)।",
+            "vacancies": "1994",
+            "last_date": "05-02-2027",
+            "location": "দিল্লি",
+            "key_points_bn": [
+              "বয়সসীমা পদ অনুযায়ী 18–27 বছর, 18–30 বছর বা 21–30 বছর (05 ফেব্রুয়ারি 2027 অনুযায়ী); Nursing Officer পদে 1355টি এবং ITI প্রার্থীদের জন্য Sub Station Attendant Gr. II (87টি) ও Assistant Electric Fitter (47টি) পদ রয়েছে।",
+              "আবেদন ফি ₹100 (SBI e-Pay); মহিলা, SC, ST, PwBD ও যোগ্য Ex-Servicemen প্রার্থীদের জন্য কোনো ফি লাগবে না।",
+              "অনলাইন আবেদন চলবে 7 জানুয়ারি 2027 থেকে 5 ফেব্রুয়ারি 2027 পর্যন্ত (Advt. No. 07/2026); বেতন কাঠামো পদ অনুযায়ী Level 2 থেকে Level 8 (ITI পদগুলোতে ₹31,900–₹92,300)।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/dsssb-recruitment-2027-out/",
+            "posted_date": "2026-12-30",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "1189faabc72b",
+            "title_bn": "WAPCOS নিয়োগ ২০২৬: ইঞ্জিনিয়ার, কম্পিউটার অপারেটর ও অফিস বয় ১৯৫টি পদ",
+            "organization": "WAPCOS Limited",
+            "qualification": "10th Pass, ITI, Diploma, B.E/B.Tech, B.A/B.Com/BCA, CA, MBA/PGDM, M.E/M.Tech (পদ অনুযায়ী)।",
+            "vacancies": "195",
+            "last_date": "19-01-2027",
+            "location": "রাজস্থান",
+            "key_points_bn": [
+              "34টি চুক্তিভিত্তিক কনসালটেন্ট পদে মোট 195 জন নিয়োগ করা হবে (Advt. No. WAPCOS/HR/WR&WS/TECH/2026/2); বয়সসীমা, আবেদন ফি ও নির্দিষ্ট বেতন বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "অনলাইন আবেদন শুরু 30 ডিসেম্বর 2026 থেকে এবং শেষ তারিখ বিজ্ঞপ্তি প্রকাশের 21 দিনের মধ্যে (প্রায় 19 জানুয়ারি 2027); বয়স ও অভিজ্ঞতা গণনা হবে 01.12.2026 অনুযায়ী।",
+              "আবেদনপত্র যাচাই, শিক্ষাগত যোগ্যতা, অভিজ্ঞতা এবং ইন্টারভিউ/মূল্যায়নের মাধ্যমে প্রার্থী নির্বাচন করা হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/wapcos-recruitment-2026-computer-operator-nontechnical-3095416",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "90a3906ff828",
+            "title_bn": "WBPRB পশ্চিমবঙ্গ পুলিশ কনস্টেবল নিয়োগ ২০২৬",
+            "organization": "WBPRB",
+            "qualification": "মাধ্যমিক (10th Pass) বা সমতুল্য ও বাংলা বলতে, পড়তে ও লিখতে জানা বাধ্যতামূলক (দার্জিলিং ও কালিম্পং পাহাড়ি মহকুমা ছাড়া)।",
+            "vacancies": "1 (বিজ্ঞপ্তিতে নির্দিষ্ট সংখ্যা উল্লেখ নেই।",
+            "last_date": "15-02-2027",
+            "location": "পশ্চিমবঙ্গ",
+            "key_points_bn": [
+              "বয়সসীমা 18 থেকে 35 বছর (01.01.2026 অনুযায়ী); SC/ST/Home Guard/NVF প্রার্থীদের জন্য 5 বছর ও OBC/Transgender প্রার্থীদের জন্য 3 বছর ছাড় রয়েছে।",
+              "অনলাইন আবেদন চলবে 15 জানুয়ারি 2027 থেকে 15 ফেব্রুয়ারি 2027 (রাত 11:59) পর্যন্ত; পুরুষ, মহিলা ও ট্রান্সজেন্ডার সবাই আবেদন করতে পারবেন।",
+              "আবেদন ফি ও বেতন বিজ্ঞপ্তিতে উল্লেখ নেই; নির্বাচন প্রক্রিয়া স্বচ্ছ ও সম্পূর্ণ মেধাভিত্তিক (Notice No. WBPRB/NOTICE - 2026/38)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/wbprb-constable-recruitment-2026-3095396",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "48a9cbcf8087",
+            "title_bn": "WBPRB রাইফেলম্যান (EFR) নিয়োগ ২০২৬: ৯৮৫টি পদ",
+            "organization": "WBPRB",
+            "qualification": "মাধ্যমিক (10th Pass) বা সমতুল্য ও বাংলা জানা আবশ্যক (দার্জিলিং ও কালিম্পং পাহাড়ি মহকুমা ছাড়া)।",
+            "vacancies": "985",
+            "last_date": "31-01-2027",
+            "location": "পশ্চিমবঙ্গ",
+            "key_points_bn": [
+              "শুধুমাত্র গোর্খা ও ঝাড়ুয়া (মেচ, কাছারি ও রাভা) সম্প্রদায়ের ভারতীয় পুরুষ প্রার্থীরা Eastern Frontier Rifles ব্যাটালিয়নে এই পদের জন্য আবেদন করতে পারবেন।",
+              "বয়সসীমা 18 থেকে 35 বছর (01.01.2026 অনুযায়ী); SC/ST-দের জন্য 5 বছর, OBC-দের জন্য 3 বছর ও Ex-servicemen-দের সর্বোচ্চ 45 বছর পর্যন্ত বয়সছাড় রয়েছে।",
+              "অনলাইন আবেদন শুরু 10 জানুয়ারি 2027 থেকে এবং শেষ তারিখ 31 জানুয়ারি 2027 (prb.wb.gov.in); আবেদন ফি ও বেতন বিজ্ঞপ্তিতে উল্লেখ নেই এবং নির্বাচন হবে মেধাভিত্তিক।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/wbprb-rifleman-recruitment-2026-3095394",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "45f007ec220b",
+            "title_bn": "CDPO বারনটি অঙ্গনওয়াড়ি কর্মী ও সহায়িকা নিয়োগ ২০২৬: ১১টি পদ",
+            "organization": "CDPO (Poshan Project Barnoti",
+            "qualification": "AWW (Sangini): 10+2 (সর্বোচ্চ স্নাতক); AWH (Sahayika): 10th Pass (প্রার্থী না মিললে 8th Pass)।",
+            "vacancies": "11",
+            "last_date": "31-12-2026",
+            "location": "জম্মু ও কাশ্মীর (কাঠুয়া জেলা।",
+            "key_points_bn": [
+              "4টি Sangini (AWW) ও 7টি Sahayika (AWH) পদে শুধুমাত্র সংশ্লিষ্ট ওয়ার্ডের বাসিন্দা এবং J&K-এর ডোমিসাইল মহিলা প্রার্থীরা আবেদন করতে পারবেন।",
+              "বয়সসীমা 18 থেকে 37 বছর (01.01.2026 অনুযায়ী); সাম্মানিক (honorarium) ভিত্তিতে নিয়োগ হবে, তবে সাম্মানিকের পরিমাণ ও আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "নির্ধারিত Annexure A ফরমে আবেদনপত্র 31 ডিসেম্বর 2026 বিকেল 4:30টার মধ্যে জমা দিতে হবে (Advt. No. 24 of 2026)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/cdpo-recruitment-2026-anganwadi-helper-anganwadi-worker-3095388",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "288590a82754",
+            "title_bn": "APHC প্রসেস সার্ভার নিয়োগ ২০২৬: ২১৩টি পদ",
+            "organization": "APHC",
+            "qualification": "SSC (10th Pass) বা সমতুল্য ও নিয়োগপ্রাপ্ত জেলার ভাষায় পর্যাপ্ত দক্ষতা।",
+            "vacancies": "213",
+            "last_date": "08-02-2027",
+            "location": "অন্ধ্রপ্রদেশ",
+            "key_points_bn": [
+              "বয়সসীমা 18 থেকে 44 বছর (1 জুলাই 2026 অনুযায়ী), সংরক্ষিত শ্রেণির জন্য ছাড় রয়েছে; বেতন স্কেল ₹23,780–₹76,730।",
+              "আবেদন ফি OC/EWS/BC প্রার্থীদের জন্য ₹800 এবং SC/ST/PwBD প্রার্থীদের জন্য ₹400; অনলাইন আবেদন চলবে 18 জানুয়ারি 2027 থেকে 8 ফেব্রুয়ারি 2027 পর্যন্ত (Advt No. 9/2026-RC)।",
+              "নির্বাচন প্রক্রিয়া: কম্পিউটার বেসড পরীক্ষা (CBT: 80টি অবজেক্টিভ প্রশ্ন, 80 নম্বর, 90 মিনিট) ও মূল নথিপত্র যাচাইকরণ।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/aphc-process-server-recruitment-2026-3095380",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "c988133b0cc1",
+            "title_bn": "মহেন্দ্রগড় জেলা আয়ুষ সোসাইটি যোগ ইনস্ট্রাক্টর নিয়োগ ২০২৬: ৪টি পদ",
+            "organization": "District AYUSH Society Mahendergarh",
+            "qualification": "10+2 Pass ও Yoga Certification Board থেকে Yoga Wellness Instructor Certificate (বা সমতুল্য/উচ্চতর)।",
+            "vacancies": "4",
+            "last_date": "18-01-2027",
+            "location": "হরিয়ানা (নারনৌল, মহেন্দ্রগড়।",
+            "key_points_bn": [
+              "বয়সসীমা 18 থেকে 42 বছর (18/01/2027 অনুযায়ী); পার্ট-টাইম চুক্তিভিত্তিক এই পদে মাসিক এককালীন বেতন ₹8,000 এবং আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "ম্যাট্রিক পর্যন্ত হিন্দি বা সংস্কৃত ভাষা জানা বাধ্যতামূলক; 3টি General ও 1টি BCA পদে স্থানীয় প্রার্থীদের অগ্রাধিকার দেওয়া হবে।",
+              "আবেদনপত্র সরাসরি হাতে হাতে অথবা রেজিস্টার্ড/স্পিড পোস্টে নারনৌল অফিসে 18 জানুয়ারি 2027 বিকেল 5টার মধ্যে পৌঁছাতে হবে; নির্বাচন লিখিত পরীক্ষা/নথি যাচাই ও ইন্টারভিউয়ের মাধ্যমে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/district-ayush-society-mahendergarh-yoga-instructor-recruitment-2026-3095374",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "64e9b166958c",
+            "title_bn": "KGMU লখনউ ল্যাব টেকনিশিয়ান ও DEO নিয়োগ ২০২৬: ৩টি পদ",
+            "organization": "KGMU",
+            "qualification": "Lab Tech: 12th Science + DMLT বা সংশ্লিষ্ট অভিজ্ঞতা; Lab Asst/DEO: 10th/ITI/12th Science/DOEACC 'A' বা BCA + অভিজ্ঞতা ও MS Office দক্ষতা।",
+            "vacancies": "3",
+            "last_date": "09-01-2027",
+            "location": "উত্তরপ্রদেশ (লখনউ।",
+            "key_points_bn": [
+              "2টি Laboratory Technician ও 1টি Lab Assistant/DEO (Grade 'A') চুক্তিভিত্তিক পদের জন্য সর্বোচ্চ বয়সসীমা 30 বছর; আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "মাসিক বেতন: Laboratory Technician পদে ₹20,000 + HRA এবং Lab Assistant/DEO পদে ₹20,000।",
+              "ইমেইলে সিভি ও সমস্ত সার্টিফিকেট (একক PDF-এ) পাঠানোর শেষ তারিখ 9 জানুয়ারি 2027 বিকেল 4টা এবং ইন্টারভিউয়ের তারিখ 11 জানুয়ারি 2027 সকাল 10:30টা থেকে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/kgmu-recruitment-2026-lab-assistant-data-entry-operator-3095366",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "22f42e2071e6",
+            "title_bn": "WAPCOS নিয়োগ 2026 - Civil Engineer, GIS Expert ও অন্যান্য পদ",
+            "organization": "WAPCOS Limited",
+            "qualification": "ITI, Diploma (Civil Engineering), B.E/B.Tech, M.E/M.Tech, Graduation (পদ অনুযায়ী)",
+            "vacancies": "33টি",
+            "last_date": "19-01-2027",
+            "location": "Rajasthan ও Madhya Pradesh (বিজ্ঞপ্তির টেবিলে Gujarat / Jaipur)",
+            "key_points_bn": [
+              "সর্বোচ্চ বয়সসীমা 58 বছর (সকল পদের জন্য); পদ অনুযায়ী 3 থেকে 10 বছরের পোস্ট-কোয়ালিফিকেশন অভিজ্ঞতা প্রয়োজন।",
+              "30 ডিসেম্বর 2026 থেকে 19 জানুয়ারি 2027 পর্যন্ত অনলাইন পোর্টালে মোবাইল নম্বর ও OTP দিয়ে আবেদন করা যাবে (Advt. No. WAPCOS/HR/WR&WS/TECH/2026/1)।",
+              "আবেদন ফি, বেতন এবং নির্বাচন প্রক্রিয়ার তথ্য বিজ্ঞপ্তিতে উল্লেখ নেই; নিয়োগ ফিক্সড টার্ম (Fixed term) ভিত্তিতে।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/wapcos-recruitment-2026-civil-engineer-gis-expert-3095386",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "01546f568f08",
+            "title_bn": "IDEMI Mumbai Trade Apprentice নিয়োগ 2026 - Fitter, Carpenter ও অন্যান্য ট্রেড",
+            "organization": "IDEMI",
+            "qualification": "সংশ্লিষ্ট ট্রেডে ন্যূনতম 50% নম্বরসহ ITI (NCVT)",
+            "vacancies": "33টি",
+            "last_date": "15-01-2027",
+            "location": "Mumbai, Maharashtra",
+            "key_points_bn": [
+              "1 বছরের Trade Apprentice প্রশিক্ষণ; PASSA, Welder ও Carpenter ট্রেডে মাসিক স্টাইপেন্ড ₹9,600 এবং বাকি ট্রেডগুলিতে ₹10,560।",
+              "বিজ্ঞপ্তিতে বয়সসীমা ও আবেদন ফি উল্লেখ নেই; মহিলা প্রার্থীরা Fitter, Machinist, Machinist (Grinder), Tool & Die Making, MMTM, Electrician ও Turner ট্রেডে আবেদন করতে পারবেন না।",
+              "www.apprenticeshipindia.gov.in পোর্টালে রেজিস্ট্রেশন করে 15 জানুয়ারি 2027 বা তার আগে অনলাইনে আবেদন করতে হবে।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/idemi-recruitment-2026-fitter-carpenter-electrician-3095356",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "a516ae89b1e2",
+            "title_bn": "MPPSC Mining Inspector নিয়োগ 2026",
+            "organization": "MPPSC",
+            "qualification": "Geology-সহ B.Sc ডিগ্রি অথবা Mining Engineering-এ Diploma (18-04-2027 তারিখের মধ্যে সম্পন্ন)",
+            "vacancies": "72টি",
+            "last_date": "18-04-2027",
+            "location": "Madhya Pradesh",
+            "key_points_bn": [
+              "ন্যূনতম বয়স 21 বছর (01-01-2027 অনুযায়ী) এবং বেতন স্কেল ₹28,700 - ₹91,300 (Advt. No. 19/2026)।",
+              "আবেদন ফি MP ডোমিসাইল SC/ST/OBC (NCL)/EWS ও Divyangjan প্রার্থীদের ₹250 এবং অন্যদের ₹500; অনলাইন আবেদন চলবে 19 মার্চ 2027 থেকে 18 এপ্রিল 2027 পর্যন্ত (পরীক্ষার তারিখ 25 জুলাই 2027)।",
+              "নেগেটিভ মার্কিংসহ অফলাইন OMR-ভিত্তিক লিখিত পরীক্ষা এবং 100 নম্বরের ইন্টারভিউয়ের মাধ্যমে চূড়ান্ত নির্বাচন হবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/mppsc-mining-inspector-recruitment-2026-3095412",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "8e801dfe001d",
+            "title_bn": "HBCH&RC Muzaffarpur Technician - IT নিয়োগ 2026 (ওয়াক-ইন)",
+            "organization": "HBCH&RC",
+            "qualification": "Diploma (Electronics/Computer Engg.), B.Tech/স্নাতক (Computer Science) বা 1 বছরের কম্পিউটার কোর্স ও CCNA-সহ যেকোনো স্নাতক",
+            "vacancies": "1টি",
+            "last_date": "01-01-2027",
+            "location": "Muzaffarpur, Bihar",
+            "key_points_bn": [
+              "সর্বোচ্চ বয়স 30 বছর; মাসিক বেতন ₹20,644; M/s. SBC Exports Ltd.-এর মাধ্যমে প্রাথমিকভাবে 6 মাসের চুক্তিভিত্তিক নিয়োগ (Advt. No. OS/MUZ/2026/114)।",
+              "1 জানুয়ারি 2027 সকাল 9:00 থেকে 10:00-এর মধ্যে HBCH&RC, Muzaffarpur ক্যাম্পাসে ওয়াক-ইন ইন্টারভিউ (প্রার্থী বেশি হলে MCQ টেস্ট হবে); আবেদন ফি উল্লেখ নেই।",
+              "3 বছরের সংশ্লিষ্ট কাজের অভিজ্ঞতা (Desirable) ও Windows Server পরিচালনার দক্ষতা প্রয়োজন; ইন্টারভিউয়ের দিন বায়ো-ডাটা, ছবি, PAN, Aadhaar ও সকল সার্টিফিকেটের মূল ও স্ব-প্রত্যয়িত কপি আনতে হবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/hbch-rc-technician-it-recruitment-2026-3095404",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "fb7e722c2bbe",
+            "title_bn": "HBCH&RC Muzaffarpur নিয়োগ 2026 - Pharmacist, Medical Officer ও Consultant",
+            "organization": "HBCH&RC",
+            "qualification": "MBBS, D.Pharm/B.Pharm, DM/DNB/MD/MS/MDS (পদ অনুযায়ী)",
+            "vacancies": "62টি",
+            "last_date": "09-01-2027",
+            "location": "Muzaffarpur ও বিহারের 38টি জেলা, Bihar",
+            "key_points_bn": [
+              "Medical Officer (10টি, ₹84,000 - ₹1,00,000, সর্বোচ্চ বয়স 45 বছর), Pharmacist (26টি, ₹20,000 - ₹22,000, সর্বোচ্চ বয়স 30 বছর) এবং Consultant (26টি, ₹1,00,000 - ₹1,40,000, সর্বোচ্চ বয়স 45 বছর)।",
+              "সকাল 9:00 থেকে 10:00-এর মধ্যে HBCH&RC, Muzaffarpur-এ ওয়াক-ইন ইন্টারভিউ: Medical Officer (04.01.2027), Pharmacist (07.01.2027) এবং Consultant (09.01.2027)।",
+              "প্রাথমিকভাবে 6 মাসের প্রজেক্ট-ভিত্তিক নিয়োগ (Advt. No. HBCH&RC/PROJECT/2026/P37); আবেদন ফি উল্লেখ নেই; ডকুমেন্ট ভেরিফিকেশনের পর লিখিত পরীক্ষা ও/অথবা ইন্টারভিউ নেওয়া হতে পারে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/hbch-rc-recruitment-2026-pharmacist-medical-officer-3095402",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "64c2b68a8cf9",
+            "title_bn": "LUVAS Veterinary and Livestock Development Assistant (VLDA) নিয়োগ 2026",
+            "organization": "LUVAS",
+            "qualification": "Animal Husbandry and Dairying Department, Haryana-তে কর্মরত ও প্রবেশন পিরিয়ড সম্পন্ন VLDA",
+            "vacancies": "1টি",
+            "last_date": "25-01-2027",
+            "location": "Hisar, Haryana",
+            "key_points_bn": [
+              "ডেপুটেশন (Deputation) ভিত্তিতে প্রাথমিকভাবে 1 বছরের নিয়োগ; ডেপুটেশন অ্যালাউন্স ছাড়া মূল পদ অথবা ডেপুটেশন পদের বেতন ও DA বেছে নেওয়ার সুযোগ।",
+              "বিজ্ঞপ্তিতে বয়সসীমা ও আবেদন ফি উল্লেখ নেই।",
+              "রিজিউম, NOC, আন্ডারটেকিং ও গত 10 বছরের ACR-এর সারসংক্ষেপসহ অফলাইন আবেদনপত্র 25 জানুয়ারি 2027-এর মধ্যে The Dean, COVS, LUVAS, Hisar (Haryana) - 125004 ঠিকানায় পাঠাতে হবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/luvas-veterinary-and-livestock-development-assistant-recruitment-2026-3095400",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "446267bbf47a",
+            "title_bn": "NaBFID Analyst নিয়োগ 2026",
+            "organization": "NaBFID",
+            "qualification": "CA/CFA/CMA, MBA/PGDM, MCA, B.E/B.Tech/M.Tech/M.Sc, LLB (স্ট্রিম অনুযায়ী ফুল-টাইম)",
+            "vacancies": "21টি",
+            "last_date": "21-01-2027",
+            "location": "Mumbai / New Delhi / ভারতের যেকোনো স্থান",
+            "key_points_bn": [
+              "বয়সসীমা 21 থেকে 32 বছর (30.11.2026 অনুযায়ী); বার্ষিক ফিক্সড বেতন প্রায় ₹16.76 লাখ (মাসিক প্রায় ₹1,39,667) ও 20% পর্যন্ত ভেরিয়েবল পে (Advt. No. NaBFID/REC/ANA/2026-27/01)।",
+              "আবেদন ফি General/EWS/OBC প্রার্থীদের ₹800 + কর এবং SC/ST/PwBD প্রার্থীদের ₹100 + কর।",
+              "31 ডিসেম্বর 2026 থেকে 21 জানুয়ারি 2027 পর্যন্ত শুধুমাত্র অনলাইনে nabfid.org/careers ওয়েবসাইটে আবেদন করা যাবে; 1 বছরের অভিজ্ঞতা অগ্রাধিকার পাবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/nabfid-recruitment-2026-analyst-3095392",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "9b1d18dc74e0",
+            "title_bn": "NaBFID Senior Analyst নিয়োগ 2026",
+            "organization": "NaBFID",
+            "qualification": "CA, Economics/Management-এ PG ডিগ্রি/ডিপ্লোমা, B.E/B.Tech/PG (স্ট্রিম অনুযায়ী) এবং ন্যূনতম 4 বছরের অভিজ্ঞতা",
+            "vacancies": "10টি",
+            "last_date": "21-01-2027",
+            "location": "Mumbai / New Delhi / ভারতের যেকোনো স্থান",
+            "key_points_bn": [
+              "বয়সসীমা 21 থেকে 40 বছর (30.11.2026 অনুযায়ী); ন্যূনতম 5 বছরের ফিক্সড টার্ম চুক্তিভিত্তিক নিয়োগ (Advt. No. NaBFID/REC/SNA/2026-27/02)।",
+              "আবেদন ফি General/EWS/OBC প্রার্থীদের ₹800 + কর এবং SC/ST/PwBD প্রার্থীদের ₹100 + কর; নির্দিষ্ট বেতন বা পে-স্কেল বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "31 ডিসেম্বর 2026 থেকে 21 জানুয়ারি 2027 পর্যন্ত অনলাইনে nabfid.org/careers পোর্টালে আবেদন করা যাবে; একজন প্রার্থী কেবল একটি পদের জন্যই আবেদন করতে পারবেন।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/nabfid-recruitment-2026-senior-analyst-3095390",
+            "posted_date": "30/12/2026",
+            "fetched_at_ist": "2026-12-31 09:18 IST",
+            "ai_summarized": true
+          }
+        ]
+      }
+    },
     "2026-12-30": {
       "Morning": {
         "updated_at_ist": "2026-12-30 09:20 IST",
