@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_ist": "2027-01-01 09:22 IST",
+  "last_updated_ist": "2027-01-01 18:08 IST",
   "days": {
     "2027-01-01": {
       "Morning": {
@@ -195,6 +195,328 @@
             "url": "https://www.freejobalert.com/articles/gmrc-recruitment-2026-draughtsman-auto-cad-operator-3095681",
             "posted_date": "31/12/2026",
             "fetched_at_ist": "2027-01-01 09:22 IST",
+            "ai_summarized": true
+          }
+        ]
+      },
+      "Afternoon": {
+        "updated_at_ist": "2027-01-01 18:08 IST",
+        "session_overview": "১ জানুয়ারি ২০২৭-এর বিকেলের এই পর্বে মোট ১৫টি নিয়োগ বিজ্ঞপ্তির মাধ্যমে ২৪৮টি শূন্যপদ প্রকাশিত হয়েছে, যার মধ্যে সবচেয়ে বড় নিয়োগগুলো হলো Department of Ayush, Goa (৭২টি), DHS Goa (৬৮টি), BECIL (৪৬টি) এবং Jalandhar District Court (২৩টি)। 10th, 12th, ITI ও Diploma থেকে শুরু করে D.Pharm/B.Pharm, Graduate এবং Engineering বা Medical যোগ্যতাধারী প্রার্থীরা পদভেদে আবেদন করতে পারবেন। সবচেয়ে কাছের সময়সীমার মধ্যে রয়েছে ০৫-০১-২০২৭ (DHS Goa) এবং ০৬-০১-২০২৭ (Department of Ayush Goa, Kerala House ও HLL চেন্নাই ওয়াক-ইন); তাই আগ্রহীদের নির্ধারিত তারিখের আগে আবেদন প্রক্রিয়া সম্পন্ন করার পরামর্শ দেওয়া হচ্ছে।",
+        "new_count": 15,
+        "jobs": [
+          {
+            "id": "53d56bb2e2bb",
+            "title_bn": "BECIL ডেন্টাল টেকনিশিয়ান, মর্চুয়ারি অ্যাটেনডেন্ট সহ বিভিন্ন পদে ৪৬টি নিয়োগ ২০২৭",
+            "organization": "BECIL (Broadcast Engineering Consultants India Limited)",
+            "qualification": "10th, 12th, M.Sc, Diploma, DMLT, Graduate (পদভেদে অভিজ্ঞতা সহ)",
+            "vacancies": "46",
+            "last_date": "15-01-2027",
+            "location": "দিল্লি/NCR (Central Government Hospital)",
+            "key_points_bn": [
+              "বয়সসীমা পদভেদে ১৮ থেকে ৪০ বছর (কিছু পদে সর্বোচ্চ ৩০ বা ৩৫ বছর); বিজ্ঞপ্তিতে কোনো বয়স ছাড়ের উল্লেখ নেই।",
+              "আবেদন ফি সাধারণ/অন্যান্যদের জন্য ₹295/- এবং SC/ST ও PWD প্রার্থীদের জন্য বিনামূল্যে (NIL)।",
+              "চুক্তিভিত্তিক এই পদগুলিতে মাসিক এককালীন বেতন ₹21,502 থেকে ₹40,710; অনলাইন আবেদন becilregistration.in পোর্টালে ১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত করা যাবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/becil-recruitment-2027-dental-technician-mortuary-attendant-3095875",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "8e8725f5f817",
+            "title_bn": "Kerala House-এ ফটোগ্রাফার পদে নিয়োগ ২০২৭",
+            "organization": "Kerala House Information Office, New Delhi",
+            "qualification": "10th পাস, DSLR/Mirrorless ক্যামেরায় দক্ষতা, নিজস্ব Wi-Fi ক্যামেরা এবং মালায়ালাম, ইংরেজি ও হিন্দি ভাষায় জ্ঞান",
+            "vacancies": "1",
+            "last_date": "06-01-2027",
+            "location": "নয়াদিল্লি (Kerala House)",
+            "key_points_bn": [
+              "বয়সসীমা এবং আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "বেতন দৈনিক মজুরি ভিত্তিতে দেওয়া হবে (দৈনিক পরিমাণ উল্লেখ নেই)।",
+              "ব্যবহারিক পরীক্ষা (Practical test) ও ইন্টারভিউয়ের মাধ্যমে প্রার্থী নির্বাচন করা হবে; ছবি সহ বায়োডাটা অফলাইনে পাঠানোর বর্ধিত শেষ তারিখ ৬ জানুয়ারি ২০২৭।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/kerala-house-photographer-recruitment-2027-3095859",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "a9dc94784cd6",
+            "title_bn": "AIIMS Bhopal-এ অফিস হেল্পার পদে ওয়াক-ইন নিয়োগ ২০২৭",
+            "organization": "AIIMS Bhopal",
+            "qualification": "10th পাস এবং ২ বছরের অভিজ্ঞতা",
+            "vacancies": "1",
+            "last_date": "07-01-2027",
+            "location": "ভোপাল, মধ্যপ্রদেশ",
+            "key_points_bn": [
+              "বয়সসীমা সর্বোচ্চ ২৭ বছর (সংরক্ষিত শ্রেণির জন্য সরকারি নিয়ম অনুযায়ী ছাড়) এবং আবেদন ফি বিনামূল্যে (Nil)।",
+              "ICMR-এর অর্থায়নে ৯ মাসের অস্থায়ী চুক্তিভিত্তিক এই পদে মাসিক এককালীন বেতন ₹26,800/-।",
+              "৭ জানুয়ারি ২০২৭ সকাল ৯:৩০ টায় রিপোর্টিংয়ের মাধ্যমে ওয়াক-ইন লিখিত ও স্কিল টেস্ট অনুষ্ঠিত হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/aiims-bhopal-office-helper-recruitment-2027-3095847",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "6c15b290a6a7",
+            "title_bn": "CIET NCERT-তে টেকনিক্যাল পার্সোনেল (সাউন্ড) পদে নিয়োগ ২০২৭",
+            "organization": "CIET NCERT",
+            "qualification": "10th/12th পাস, সংশ্লিষ্ট বিষয়ে ৩ বছরের Diploma এবং ৩ বছরের মিডিয়া অভিজ্ঞতা",
+            "vacancies": "1",
+            "last_date": "28-01-2027",
+            "location": "নয়াদিল্লি (CIET, NCERT)",
+            "key_points_bn": [
+              "বয়সসীমা সর্বোচ্চ ৪০ বছর (OBC প্রার্থীদের ৩ বছর এবং SC/ST প্রার্থীদের ৫ বছর ছাড়); আবেদন ফি উল্লেখ নেই।",
+              "দৈনিক ₹2,500/- মজুরি ভিত্তিতে (মাসে সর্বোচ্চ ২৪ দিন) সম্পূর্ণ অস্থায়ী প্যানেল তৈরি করা হবে।",
+              "২৮ জানুয়ারি ২০২৭ সকাল ১১:০০ টায় রিপোর্টিং; নথি যাচাইকরণ, স্কিল টেস্ট ও ইন্টারভিউয়ের মাধ্যমে নির্বাচন করা হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/ciet-ncert-technical-personnel-sound-recruitment-2026-3095815",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "9c9c722a03a4",
+            "title_bn": "Jalandhar District Court-এ প্রসেস সার্ভার ও পিয়ন সহ ২৩টি পদে নিয়োগ ২০২৭",
+            "organization": "Jalandhar District Court (Office of the District & Sessions Judge, Jalandhar)",
+            "qualification": "Process Server: 10th পাস ও পাঞ্জাবি জ্ঞান; Peon/Orderly/Waterman etc: মিডল স্ট্যান্ডার্ড পর্যন্ত পাঞ্জাবি জ্ঞান",
+            "vacancies": "23",
+            "last_date": "12-01-2027",
+            "location": "জলন্ধর, পাঞ্জাব",
+            "key_points_bn": [
+              "সাধারণ শ্রেণির জন্য বয়সসীমা ১৮ থেকে ৩৫ বছর (০১.০১.২০২৭ অনুযায়ী); আবেদন ফি উল্লেখ নেই।",
+              "উভয় পদের বেতন Pay Matrix Level-1 অনুযায়ী বেসিক ₹18,000/-।",
+              "নির্ধারিত প্রোফর্মায় অফলাইনে আবেদন ১২ জানুয়ারি ২০২৭ বিকেল ৫:০০ টার মধ্যে পৌঁছাতে হবে; ইন্টারভিউ হবে ১৭ থেকে ২৩ জানুয়ারি ২০২৭ পর্যন্ত।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/jalandhar-district-court-recruitment-2027-process-server-3095789",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "fc324bd1f9da",
+            "title_bn": "DHS Goa-তে জুনিয়র সার্জন, MPHW ও ফিল্ড ওয়ার্কার সহ ৬৮টি পদে নিয়োগ ২০২৭",
+            "organization": "DHS Goa (Directorate of Health Services, Goa)",
+            "qualification": "পদভেদে 10th+ITI, 12th/Diploma+MPHW/ANM, MDS, Master in Clinical Psychology, PG Medical Degree (কোঙ্কণি ভাষা জ্ঞান আবশ্যক)",
+            "vacancies": "68",
+            "last_date": "05-01-2027",
+            "location": "পানাজি, বাম্বোলিম (গোয়া)",
+            "key_points_bn": [
+              "বয়সসীমা পদভেদে সর্বোচ্চ ৪৫ থেকে ৬০ বছর; আবেদন ফি উল্লেখ নেই।",
+              "মাসিক বেতন পদভেদে ₹25,830 থেকে ₹1,20,000/- (ভিজিটিং Prosthodontist প্রতি ভিজিট ₹5,000/-)।",
+              "নথি যাচাইকরণ ও ওয়াক-ইন ইন্টারভিউয়ের মাধ্যমে নির্বাচন করা হবে (ওয়াক-ইন তারিখ ৪ ও ৫ জানুয়ারি ২০২৭, রিপোর্টিং সকাল ৯:৩০ টায়)।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/dhs-goa-recruitment-2027-multi-purpose-health-worker-anm-3095749",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "8bd3471aa132",
+            "title_bn": "CSIR-NIDSA-তে প্রজেক্ট অ্যাসিস্ট্যান্ট ও অ্যাসোসিয়েট পদে ৭টি ওয়াক-ইন নিয়োগ ২০২৭",
+            "organization": "CSIR-NIDSA",
+            "qualification": "পদভেদে 10th+ITI, B.Sc/Diploma, B.E/B.Tech, M.Sc, M.E/M.Tech (কয়েকটি পদে কন্নড় ভাষা আবশ্যক)",
+            "vacancies": "7",
+            "last_date": "08-01-2027",
+            "location": "বেঙ্গালুরু, কর্ণাটক (NAL Belur Campus)",
+            "key_points_bn": [
+              "বয়সসীমা পদভেদে সর্বোচ্চ ৩৫ থেকে ৪০ বছর (SC/ST/PwBD/মহিলাদের ৫ বছর এবং OBC প্রার্থীদের ৩ বছর ছাড়); আবেদন ফি উল্লেখ নেই।",
+              "মাসিক বেতন পদ ও যোগ্যতা অনুযায়ী ₹18,000 থেকে ₹42,000/- এবং অতিরিক্ত HRA।",
+              "৮ জানুয়ারি ২০২৭ তারিখে ওয়াক-ইন ইন্টারভিউ অনুষ্ঠিত হবে; সকাল ৯:০০ টায় রিপোর্টিং এবং রেজিস্ট্রেশন কেবল সকাল ৯:৩০ পর্যন্ত চলবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/csir-nidsa-recruitment-2026-project-assistant-project-associate-3095745",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "9f1ffcb26721",
+            "title_bn": "West Bhanupratappur Minor Forest Produce Cooperative Union-এ ম্যানেজার পদে ৯টি নিয়োগ ২০২৭",
+            "organization": "District Minor Forest Produce Cooperative Union, West Bhanupratappur",
+            "qualification": "10+2 পাস, কম্পিউটার সার্টিফিকেট/ডিপ্লোমা/ডিগ্রি এবং তেন্দুপাতা সংগ্রাহক পরিবারের সদস্য (গত ৫ বছরের ৩ বছরে কমপক্ষে ৫০০ বান্ডিল)",
+            "vacancies": "9",
+            "last_date": "30-01-2027",
+            "location": "উত্তর বাস্তার কাঙ্কের, ছত্তিশগড়",
+            "key_points_bn": [
+              "বয়সসীমা ১৮ থেকে ৩৫ বছর (০১.০১.২০২৭ অনুযায়ী; নিয়ম অনুযায়ী সর্বোচ্চ ৪৫ বছর পর্যন্ত ছাড়); আবেদন ফি উল্লেখ নেই।",
+              "বেতন ছত্তিশগড় রাজ্য লঘু বনজ উৎপাদন সংঘ, রায়পুর দ্বারা নির্ধারিত (বিজ্ঞপ্তির তথ্য অনুযায়ী ₹10,000)।",
+              "১২৫ নম্বরের মেধাতালিকার ভিত্তিতে নির্বাচন করা হবে এবং অফলাইনে আবেদন পাঠানোর শেষ তারিখ ৩০ জানুয়ারি ২০২৭।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/district-minor-forest-produce-cooperative-union-west-recruitment-2026-3095803",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "ad74a327a3a0",
+            "title_bn": "CGEWHO-এ Senior Office Assistant ও Office Assistant নিয়োগ ২০২৭",
+            "organization": "CGEWHO",
+            "qualification": "Graduate, Diploma in Computer Application (Office Assistant-এর ক্ষেত্রে টাইপিং স্পিড প্রয়োজন: English 30 wpm বা Hindi 25 wpm) এবং অভিজ্ঞতা (৮ ও ৩ বছর)।",
+            "vacancies": "3",
+            "last_date": "15-02-2027",
+            "location": "নতুন দিল্লি (Delhi), ভারত",
+            "key_points_bn": [
+              "বেতন ও পদসংখ্যা: Senior Office Assistant (১টি, General) Level-05 অনুযায়ী ₹29,200 - ₹92,300 এবং Office Assistant (২টি, OBC) Level-04 অনুযায়ী ₹25,500 - ₹81,100।",
+              "বয়সসীমা: Senior Office Assistant পদের জন্য সর্বোচ্চ ৩৮ বছর এবং Office Assistant পদের জন্য সর্বোচ্চ ৩৫ বছর (বয়স ছাড়ের তথ্য উল্লেখ নেই)।",
+              "আবেদন ফি ও নির্বাচন প্রক্রিয়া: অফিসিয়াল নোটিশে উল্লেখ নেই; আবেদনপত্র www.cgewho.in ওয়েবসাইটে পাওয়া যাবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/cgewho-recruitment-2027-office-assistant-senior-office-assistant-3095885",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "3c6aebb622d4",
+            "title_bn": "HLL-এ Assistant Pharmacist ও Pharmacist নিয়োগ ২০২৭ (চেন্নাই, তামিলনাড়ু - ওয়াক-ইন ইন্টারভিউ ২০২৭",
+            "organization": "HLL (HLL Lifecare Limited - Chennai AMRIT Pharmacy, TN - Walk-in on 06/01/2027 - Advt: Not specified - FTC Basis - 5 Posts - D.Pharm/B.Pharm - Chennai, TN - Ref: Odisha Bhavan, Pallikaranai - Reg 10AM-12PM - Contact: 9188401559 - Total 5 Posts - Mini Ratna CPSE under MoHFW - Fixed Term Contract - HLL Lifecare Limited",
+            "qualification": "D.Pharm / B.Pharm (Assistant Pharmacist পদের জন্য ফ্রেশাররা আবেদন করতে পারবেন; Pharmacist Grade IV থেকে I পর্যন্ত ২ থেকে ৮ বছরের অভিজ্ঞতা ও Tamil Nadu State Pharmacy Council রেজিস্ট্রেশন আবশ্যিক)।",
+            "vacancies": "5",
+            "last_date": "06-01-2027",
+            "location": "চেন্নাই, তামিলনাড়ু",
+            "key_points_bn": [
+              "বয়সসীমা: ০১.০১.২০২৭ অনুযায়ী সর্বোচ্চ ৩৭ বছর (SC/ST/OBC/PwD প্রার্থীদের জন্য সরকারি নিয়মে ছাড় রয়েছে)।",
+              "নির্বাচন প্রক্রিয়া: লিখিত পরীক্ষা (৫০ নম্বরের MCQ, সময় ৩০ মিনিট, কোনো নেগেটিভ মার্কিং নেই) এবং ইন্টারভিউয়ের মাধ্যমে Fixed Term Contract (FTC) ভিত্তিতে নিয়োগ।",
+              "ওয়াক-ইন তারিখ ও ফি: ০৬/০১/২০২৭ (রেজিস্ট্রেশন সকাল ১০:০০টা থেকে দুপুর ১২:০০টা), স্থান: Odisha Bhavan, Velachery-Tambaram, Pallikaranai, Chennai - 600001; বেতন ও আবেদন ফি উল্লেখ নেই।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/hll-recruitment-2027-pharmacist-assistant-pharmacist-3095869",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "03c25daf3e77",
+            "title_bn": "HLL-এ Assistant Pharmacist ও Pharmacist নিয়োগ ২০২৭ (পুদুচেরি ওয়াক-ইন ইন্টারভিউ ২০২৭ - JIPMER Hospital",
+            "organization": "HLL (HLL Lifecare Limited - Puducherry AMRIT Pharmacy, JIPMER Hospital",
+            "qualification": "D.Pharm / B.Pharm (Assistant Pharmacist পদের জন্য ফ্রেশাররা যোগ্য; Pharmacist Grade IV থেকে I-এর জন্য ২ থেকে ৮ বছরের অভিজ্ঞতা ও Puducherry State Pharmacy Council রেজিস্ট্রেশন বাধ্যতামূলক)।",
+            "vacancies": "5",
+            "last_date": "08-01-2027",
+            "location": "পুদুচেরি (Puducherry), ভারত",
+            "key_points_bn": [
+              "বয়সসীমা: ০১.০১.২০২৭ অনুযায়ী সর্বোচ্চ ৩৭ বছর (SC/ST/OBC/PwD প্রার্থীদের জন্য সরকারি নিয়ম অনুযায়ী ছাড় প্রযোজ্য)।",
+              "নির্বাচন প্রক্রিয়া: ৫০ নম্বরের লিখিত MCQ পরীক্ষা (৩০ মিনিট, নেগেটিভ মার্কিং নেই) এবং ইন্টারভিউ; Fixed Term Contract (FTC) ভিত্তিতে নিয়োগ।",
+              "ওয়াক-ইন তারিখ ও ফি: ০৮/০১/২০২৭ (রেজিস্ট্রেশন সকাল ১০:০০টা থেকে দুপুর ১২:০০টা), স্থান: Hotel Tamizh Grand, Venkata Nagar, Puducherry - 605013; বেতন ও আবেদন ফি উল্লেখ নেই।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/hll-recruitment-2027-pharmacist-assistant-pharmacist-3095867",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "8c462b625b6a",
+            "title_bn": "Department of Ayush, Goa-তে Medical Officer, Accountant ও অন্যান্য পদে নিয়োগ ২০২৭",
+            "organization": "Department of Ayush, Goa",
+            "qualification": "12th, B.Sc, B.Com, B.A, Graduate, Post Graduate, MD/MS, Diploma (পদ অনুযায়ী ভিন্ন ভিন্ন যোগ্যতা ও অভিজ্ঞতা)।",
+            "vacancies": "72",
+            "last_date": "06-01-2027",
+            "location": "গোয়া (Goa), পানাজি",
+            "key_points_bn": [
+              "বয়সসীমা ও বেতন: সব পদের জন্য সর্বোচ্চ বয়সসীমা ৪৫ বছর (সরকারি নিয়মে ছাড়যোগ্য); পদ অনুযায়ী মাসিক বেতন ₹25,700 থেকে ₹80,370 (চুক্তিভিত্তিক)।",
+              "নির্বাচন প্রক্রিয়া ও তারিখ: ডকুমেন্ট ভেরিফিকেশন ও ওয়াক-ইন ইন্টারভিউয়ের মাধ্যমে নিয়োগ; ওয়াক-ইন তারিখ ৪, ৫ ও ৬ জানুয়ারি ২০২৭ (ওভারভিউতে ৫ জানুয়ারি ২০২৭ উল্লেখিত)।",
+              "আবেদন ফি: অফিসিয়াল নোটিশে কোনো আবেদন ফি উল্লেখ নেই।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/department-of-ayush-goa-recruitment-2027-accountant-3095865",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "47555175cbd4",
+            "title_bn": "SVNIT সুরাতে Site Engineer (Civil) নিয়োগ ২০২৭",
+            "organization": "SVNIT (Sardar Vallabhbhai National Institute of Technology, Surat",
+            "qualification": "B.E./B.Tech (Civil Engineering) ন্যূনতম ৬০% নম্বর বা ৬.০ CGPA সহ; অথবা Diploma (Civil Engineering) ৬০% নম্বরসহ ন্যূনতম ১ বছরের অভিজ্ঞতা।",
+            "vacancies": "1",
+            "last_date": "13-01-2027",
+            "location": "সুরাট, গুজরাট (Gujarat), ভারত",
+            "key_points_bn": [
+              "বেতন ও মেয়াদ: মাসিক ₹35,000 এককালীন (Consolidated) বেতন; সম্পূর্ণ চুক্তিভিত্তিক (প্রাথমিকভাবে ১ বছর, পারফরম্যান্সের ভিত্তিতে আরও ২ বছর বাড়ানো যেতে পারে)।",
+              "বয়সসীমা: ইন্টারভিউয়ের দিন অনুযায়ী সর্বোচ্চ ৩৫ বছর (কোনো বয়স ছাড় উল্লেখ নেই)।",
+              "নির্বাচন প্রক্রিয়া ও ফি: ১৩ জানুয়ারি ২০২৭ সকাল ১১:০০টায় Registrar office, Administrative Building, SVNIT, Surat-এ সরাসরি পার্সোনাল ইন্টারভিউ; আবেদন ফি উল্লেখ নেই।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/svnit-site-engineer-civil-recruitment-2026-3095863",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "34a29d5346eb",
+            "title_bn": "IICA-তে Senior Consultant (Estate Management) নিয়োগ ২০২৭",
+            "organization": "IICA (Indian Institute of Corporate Affairs",
+            "qualification": "B.E./B.Tech (Civil বা Electrical Engineering) ন্যূনতম ৫৫% নম্বর সহ অথবা AMIE এবং ন্যূনতম ১৫ বছরের ফিল্ড অভিজ্ঞতা।",
+            "vacancies": "1",
+            "last_date": "22-01-2027",
+            "location": "মানেসর, গুরুগ্রাম, হরিয়ানা (Haryana",
+            "key_points_bn": [
+              "বয়সসীমা ও বেতন: আবেদনের শেষ তারিখ অনুযায়ী সর্বোচ্চ ৬৩ বছর (বিশেষ ক্ষেত্রে ছাড়যোগ্য); মাসিক চুক্তিভিত্তিক বেতন ₹75,000 থেকে ₹1,00,000।",
+              "নির্বাচন প্রক্রিয়া: আবেদনপত্র স্ক্রিনিং, সিলেকশন কমিটির শর্টলিস্টিং এবং প্রেজেন্টেশন/ইন্টারভিউ।",
+              "আবেদন পদ্ধতি ও ফি: ২২ জানুয়ারি ২০২৭-এর মধ্যে অনলাইন ফর্ম (https://forms.gle/4HhM1GvjdbDYw4Q76) পূরণ করে আবেদন করতে হবে; আবেদন ফি উল্লেখ নেই।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/iica-senior-consultant-estate-management-recruitment-2026-3095855",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "3a2878e73a93",
+            "title_bn": "BHEL ত্রিচিতে PTMC Specialist (Part Time Medical Consultant) নিয়োগ ২০২৭",
+            "organization": "BHEL (Bharat Heavy Electricals Limited, HPBP, Tiruchirappalli",
+            "qualification": "PG Degree / Diploma / DNB (MCI/State Medical Council রেজিস্ট্রেশন আবশ্যিক)।",
+            "vacancies": "5",
+            "last_date": "18-01-2027",
+            "location": "তিরুচিরাপল্লী, তামিলনাড়ু (Tamil Nadu",
+            "key_points_bn": [
+              "বয়সসীমা ও সাম্মানিক: ০১.০১.২০২৭ অনুযায়ী সর্বোচ্চ ৬৪ বছর (ম্যানেজমেন্টের বিবেচনায় ৭০ বছর পর্যন্ত ছাড়যোগ্য); বেতন ₹640/ঘণ্টা (MD/MS/DNB) এবং ₹520/ঘণ্টা (PG Diploma), এছাড়া যাতায়াত ভাতা ₹4,500 থেকে ₹6,000/মাস।",
+              "গুরুত্বপূর্ণ তারিখ ও নির্বাচন: ১৬.০১.২০২৭ তারিখের মধ্যে ইমেইলে অংশগ্রহণ নিশ্চিত করে ওয়াক-ইন পার্সোনাল ইন্টারভিউয়ে উপস্থিত হতে হবে (নোটিশের টেবিল ও ভেন্যু অংশে ইন্টারভিউয়ের তারিখ ১৮.০১.২০২৭ এবং অন্যত্র ১৬.০১.২০২৭ সকাল ১০:০০টা উল্লেখ আছে)।",
+              "আবেদন ফি ও মেয়াদ: আবেদন ফি উল্লেখ নেই; প্রাথমিকভাবে ১ বছরের চুক্তি (সর্বোচ্চ ৩ বছর পর্যন্ত নবায়নযোগ্য)।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/bhel-recruitment-2027-ptmc-specialist-3095837",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 18:08 IST",
             "ai_summarized": true
           }
         ]

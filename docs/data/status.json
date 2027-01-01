@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated_ist": "2027-01-01 09:22 IST",
-  "last_run_iso": "2027-01-01T09:22:34+05:30",
+  "last_updated_ist": "2027-01-01 18:08 IST",
+  "last_run_iso": "2027-01-01T18:08:52+05:30",
   "date": "2027-01-01",
-  "session": "Morning",
-  "new_count": 9,
-  "discovered_new_count": 9,
+  "session": "Afternoon",
+  "new_count": 15,
+  "discovered_new_count": 15,
   "summary_language": "Bengali",
   "dashboard_url": "https://bourimukul9-max.github.io/govt-job-tracker/",
   "tags": [
@@ -26,9 +26,9 @@
       "status": "ok",
       "parser": "http:wordpress_list",
       "fetched_count": 8,
-      "new_count": 1,
+      "new_count": 0,
       "error": null,
-      "checked_at_ist": "2027-01-01 09:22 IST"
+      "checked_at_ist": "2027-01-01 18:08 IST"
     },
     {
       "id": "fja_10th",
@@ -39,9 +39,9 @@
       "status": "ok",
       "parser": "http:job_table",
       "fetched_count": 8,
-      "new_count": 3,
+      "new_count": 7,
       "error": null,
-      "checked_at_ist": "2027-01-01 09:22 IST"
+      "checked_at_ist": "2027-01-01 18:08 IST"
     },
     {
       "id": "fja_iti",
@@ -54,7 +54,7 @@
       "fetched_count": 8,
       "new_count": 1,
       "error": null,
-      "checked_at_ist": "2027-01-01 09:22 IST"
+      "checked_at_ist": "2027-01-01 18:08 IST"
     },
     {
       "id": "fja_diploma",
@@ -65,9 +65,9 @@
       "status": "ok",
       "parser": "http:job_table",
       "fetched_count": 8,
-      "new_count": 4,
+      "new_count": 7,
       "error": null,
-      "checked_at_ist": "2027-01-01 09:22 IST"
+      "checked_at_ist": "2027-01-01 18:08 IST"
     }
   ],
   "notification_sent": false,
