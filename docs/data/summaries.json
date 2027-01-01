@@ -1,7 +1,205 @@
 {
   "schema_version": 1,
-  "last_updated_ist": "2026-12-31 18:09 IST",
+  "last_updated_ist": "2027-01-01 09:22 IST",
   "days": {
+    "2027-01-01": {
+      "Morning": {
+        "updated_at_ist": "2027-01-01 09:22 IST",
+        "session_overview": "1 জানুয়ারি 2027 সকালের পর্বে মোট 9টি নিয়োগ আপডেট রয়েছে, যার মধ্যে RRB বার্ষিক নিয়োগ ক্যালেন্ডার 2027 প্রকাশের পাশাপাশি সবচেয়ে বড় শূন্যপদ হলো UKSSSC Instructor (Electrician, Fitter ও অন্যান্য) পদে 297টি এবং Ananthapuramu অঙ্গনওয়াড়ি কর্মী ও হেল্পার পদে 160টি। RGNAU (32টি), District Health Society, Tiruvannamalai (31টি), UKSSSC Deputy Librarian ও Library Clerk (20টি) এবং GMRC (7টি) সহ এই বিজ্ঞপ্তিগুলোতে 10th Pass, ITI, Diploma ও Graduate/Post Graduate যোগ্যতার প্রার্থীরা সুযোগ পাবেন। আসন্ন দ্রুততম শেষ তারিখগুলোর মধ্যে AIIMS Raipur-এ 07-01-2027, Ananthapuramu অঙ্গনওয়াড়িতে 08-01-2027 এবং Tiruvannamalai স্বাস্থ্য দপ্তরে 13 জানুয়ারি 2027 উল্লেখযোগ্য।",
+        "new_count": 9,
+        "jobs": [
+          {
+            "id": "573df375be79",
+            "title_bn": "RRB রেলওয়ে বার্ষিক নিয়োগ ক্যালেন্ডার 2027 প্রকাশিত",
+            "organization": "Ministry of Railways / Railway Board (RRB)",
+            "qualification": "10th, ITI, Undergraduate, Graduate (পদ অনুযায়ী; বিস্তারিত CEN-এ)",
+            "vacancies": "উল্লেখ নেই",
+            "last_date": "উল্লেখ নেই",
+            "location": "উল্লেখ নেই",
+            "key_points_bn": [
+              "Draft CEN proposal সূচি: Q1 (মার্চ 2027)-এ ALP ও JE/DMS/CMA; Q2 (এপ্রিল–জুন 2027)-এ Section Controller, Senior Section Engineer, Technicians ও Station Master; Q3 (জুলাই–আগস্ট 2027)-এ NTPC (Graduate ও Undergraduate) ও Paramedical; Q4 (সেপ্টেম্বর 2027)-এ Isolated ও Level-1।",
+              "Railway Board চিঠি নং 2026/E(RRB)/25/32 (তারিখ 31 ডিসেম্বর 2026) অনুযায়ী উল্লিখিত মাসগুলো কেবল Zonal Railways এবং RRB-এর অভ্যন্তরীণ কাজের সময়সূচি, আবেদন বা পরীক্ষার তারিখ নয়; শূন্যপদ ও মূল তারিখ প্রতিটি CEN প্রকাশের পর জানা যাবে।",
+              "বয়সসীমা, আবেদন ফি ও বেতন সম্পর্কিত তথ্য বিজ্ঞপ্তিতে উল্লেখ নেই; ITI প্রার্থীদের 10th ও ITI সার্টিফিকেট, Aadhaar-এ নাম ও জন্মতারিখের মিল এবং ক্যাটাগরি সার্টিফিকেট প্রস্তুত রাখার পরামর্শ দেওয়া হয়েছে।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/railway-annual-recruitment-calendar-2027-out/",
+            "posted_date": "2026-12-31",
+            "fetched_at_ist": "2027-01-01 09:22 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "5c3c8841a583",
+            "title_bn": "HSSC Group-C পদ (CET Phase-II) নিয়োগ 2027 (Advt. No. 05/2027)",
+            "organization": "Haryana Staff Selection Commission (HSSC)",
+            "qualification": "10TH / পদের আবশ্যিক যোগ্যতা এবং CET Advt. No. 01/2025 Group-C উত্তীর্ণ (অসংরক্ষিত 50%, সংরক্ষিত 40% নম্বর)",
+            "vacancies": "1টি পদ (বিস্তারিত বিজ্ঞপ্তির Appendix-A অনুযায়ী)",
+            "last_date": "23-01-2027",
+            "location": "হরিয়ানা (Haryana)",
+            "key_points_bn": [
+              "আবেদন ফি: কোনো প্রার্থীর জন্যই কোনো আবেদন ফি লাগবে না। বয়সসীমা ও বেতনক্রম এই অংশে উল্লেখ নেই (Appendix-A অনুযায়ী)।",
+              "নির্বাচন প্রক্রিয়া: অফলাইন OMR ভিত্তিক স্কিল ও/অথবা লিখিত পরীক্ষা (100টি MCQ, 100 নম্বর, সময় 1 ঘণ্টা 45 মিনিট, দ্বিভাষিক), এরপর মেধা তালিকা ও নথি যাচাইকরণ।",
+              "গুরুত্বপূর্ণ তারিখ ও আবেদন: https://adv052027.hryssc.com পোর্টালে 11-01-2027 থেকে 23-01-2027 (রাত 11:59 পর্যন্ত) আবেদন করা যাবে; আবেদনপত্র সংশোধনের সময় 24-01-2027 থেকে 26-01-2027।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/hssc-group-c-posts-cet-phase-ii-recruitment-2027-3095731",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 09:22 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "680689444a4c",
+            "title_bn": "District Health Society, Tiruvannamalai-তে ডাক্তার, থেরাপিস্ট ও বিভিন্ন পদে নিয়োগ ২০২৭",
+            "organization": "National Health Mission, District Health Society, Tiruvannamalai",
+            "qualification": "10th Pass/Fail, Diploma (Integrated Pharmacy AYUSH / Nursing Therapist AYUSH / Lab Technician), MD (Siddha), BNYS",
+            "vacancies": "31টি (11 ধরনের পদ)",
+            "last_date": "13 জানুয়ারি 2027",
+            "location": "তিরুভান্নামালাই, Tamil Nadu",
+            "key_points_bn": [
+              "মাসিক বেতন পদভেদে ₹10,000 থেকে ₹60,000 (সম্পূর্ণ অস্থায়ী ও চুক্তিভিত্তিক নিয়োগ)।",
+              "নির্বাচন প্রক্রিয়া: ইন্টারভিউয়ের মাধ্যমে; বয়সসীমা এবং আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "আবেদন পদ্ধতি: বিজ্ঞপ্তি নং 1927/ஆ5/2025 অনুযায়ী অফলাইনে (ডাকযোগে বা সরাসরি) 13 জানুয়ারি 2027 বিকাল 5.00 PM-এর মধ্যে নির্ধারিত ঠিকানায় আবেদনপত্র পাঠাতে হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/district-health-society-tiruvannamalai-recruitment-2027-nursing-3095729",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-01 09:22 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "432a8bebc10d",
+            "title_bn": "DW & CW & EO, Ananthapuramu অঙ্গনওয়াড়ি কর্মী ও হেল্পার নিয়োগ 2026",
+            "organization": "DW & CW & EO, Ananthapuramu",
+            "qualification": "10th Pass (স্থানীয় বিবাহিত মহিলা)",
+            "vacancies": "160 টি (Anganwadi Worker: 12, Anganwadi Helper: 148)",
+            "last_date": "08-01-2027",
+            "location": "Andhra Pradesh (Ananthapuramu জেলা)",
+            "key_points_bn": [
+              "বয়সসীমা 21 থেকে 35 বছর (1 জুলাই 2026 অনুযায়ী; SC/ST এলাকায় 21 বছরের প্রার্থী না পাওয়া গেলে 18 বছর বয়সীরাও যোগ্য)। মাসিক সাম্মানিক বেতন Anganwadi Worker পদের জন্য ₹11,500 এবং Anganwadi Helper পদের জন্য ₹7,000।",
+              "নির্বাচন পদ্ধতি: CDPO কর্তৃক রোস্টার অনুযায়ী আবেদনপত্র যাচাই, Telugu ডিকটেশন পরীক্ষা এবং ইন্টারভিউ। বিজ্ঞপ্তিতে কোনো আবেদন ফি উল্লেখ নেই।",
+              "Advt No. 233226 অনুযায়ী 1 জানুয়ারি 2027 থেকে 8 জানুয়ারি 2027-এর মধ্যে অফলাইনে (ডাকযোগে বা সশরীরে) সংশ্লিষ্ট ICDS Project Office-এ আবেদন জমা দিতে হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/dw-cw-eo-ananthapuramu-recruitment-2026-anganwadi-helper-3095699",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2027-01-01 09:22 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "afd6072beca8",
+            "title_bn": "UKSSSC Instructor (Electrician, Fitter ও অন্যান্য) পদে নিয়োগ ২০২৬",
+            "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+            "qualification": "ITI/NAC, Diploma, B.Voc, B.Tech/B.E, MBA/PGDM, B.B.A, CA, CS, PGDCA (পদ অনুযায়ী অভিজ্ঞতা ও NCIC সহ)",
+            "vacancies": "297টি (45টি ভূমিকা)",
+            "last_date": "11-02-2027",
+            "location": "Uttarakhand",
+            "key_points_bn": [
+              "বয়সসীমা 21 থেকে 42 বছর এবং বেতনক্রম ₹44,900 - ₹1,42,400 (Level-07)।",
+              "নির্বাচন প্রক্রিয়া: অবজেক্টিভ টাইপ মাল্টিপল-চয়েস অফলাইন প্রতিযোগিতামূলক পরীক্ষা; আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "অনলাইন আবেদন শুরু 12 জানুয়ারি 2027 এবং শেষ তারিখ 11 ফেব্রুয়ারি 2027 (Advt No. 89/उ0अ0से0च0आ0/2026)।"
+            ],
+            "source_id": "fja_iti",
+            "source_name": "FreeJobAlert - ITI",
+            "tag": "ITI",
+            "url": "https://www.freejobalert.com/articles/uksssc-recruitment-2026-instructor-electrician-3095715",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2027-01-01 09:22 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "4a25f93a65b4",
+            "title_bn": "RGNAU নিয়োগ 2026: UDC, Programmer ও অন্যান্য 32টি নন-টিচিং পদ",
+            "organization": "Rajiv Gandhi National Aviation University (RGNAU), Fursatganj, Amethi",
+            "qualification": "B.Tech/B.E, Diploma, M.Sc, MCA, PG Diploma ও অন্যান্য (পদ অনুযায়ী অভিজ্ঞতাসহ; Programmer পদের জন্য ন্যূনতম 55% নম্বরসহ সংশ্লিষ্ট ডিগ্রি প্রয়োজন।",
+            "vacancies": "32টি (19টি সরাসরি নিয়োগ, 13টি ডেপুটেশন ভিত্তিতে 3 বছরের জন্য।",
+            "last_date": "01-03-2027",
+            "location": "Fursatganj, Amethi, Uttar Pradesh",
+            "key_points_bn": [
+              "বয়সসীমা: সরাসরি নিয়োগে UDC পদের জন্য সর্বোচ্চ 32 বছর এবং অন্যান্য পদের জন্য 35 বছর; ডেপুটেশন পদের ক্ষেত্রে সর্বোচ্চ 56 বছর (SC/ST/OBC-NCL/PwBD/EWS প্রার্থীদের জন্য সরকারি নিয়ম অনুযায়ী ছাড়।",
+              "আবেদন ফি: UR/OBC-NCL/EWS প্রার্থীদের জন্য ₹1,000; SC/ST/PwBD/Ex-Servicemen এবং মহিলা প্রার্থীদের কোনো আবেদন ফি লাগবে না।",
+              "বেতন ও আবেদন প্রক্রিয়া: পে ম্যাট্রিক্সের Level 4 (₹25,500 - ₹81,100) থেকে Level 7 (₹44,900 - ₹1,42,400) পর্যন্ত বেতন। কেবল অনলাইনে rgnaunt.samarth.edu.in ওয়েবসাইটে 1 মার্চ 2027-এর মধ্যে আবেদন করতে হবে (বিজ্ঞপ্তি নং: RGNAU/5230/02/ADMIN/832)।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/rgnau-recruitment-2026-udc-programmer-3095701",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2027-01-01 09:22 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "4d1df8d04316",
+            "title_bn": "UKSSSC Deputy Librarian ও Library Clerk নিয়োগ 2026",
+            "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC), Dehradun",
+            "qualification": "Intermediate, Graduate, B.Lib/M.Lib বা 1-year Library Science Certificate ও 1-year Computer Diploma",
+            "vacancies": "20টি (Deputy Librarian: 1, Library Clerk: 19)",
+            "last_date": "07-02-2027",
+            "location": "উত্তরাখণ্ড (Nainital ও Haldwani)",
+            "key_points_bn": [
+              "বয়সসীমা (1 জুলাই 2026 অনুযায়ী): Deputy Librarian পদে 21-42 বছর ও Library Clerk পদে 18-42 বছর (উত্তরাখণ্ডের সংরক্ষিত শ্রেণির জন্য ছাড় রয়েছে); বেতন: Deputy Librarian ₹44,900-1,42,400 (Level-07) ও Library Clerk ₹21,700-69,100 (Level-03)।",
+              "আবেদন ফি: UR ও উত্তরাখণ্ড OBC প্রার্থীদের ₹300 এবং উত্তরাখণ্ড SC/ST/EWS/Divyang প্রার্থীদের ₹150; অনলাইনে আবেদন চলবে 8 জানুয়ারি 2027 থেকে 7 ফেব্রুয়ারি 2027 পর্যন্ত।",
+              "নির্বাচন প্রক্রিয়া: 100 নম্বরের (2 ঘণ্টা) অফলাইন MCQ লিখিত পরীক্ষা, নথি যাচাই এবং মেধা তালিকার মাধ্যমে নিয়োগ করা হবে (Advt No. 88/उ0अ0से0च0आ0/2026)।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/uksssc-recruitment-2026-library-clerk-deputy-librarian-3095693",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2027-01-01 09:22 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "3dc32217bd8d",
+            "title_bn": "AIIMS Raipur-এ DEO, Laboratory Technician ও অন্যান্য পদে নিয়োগ",
+            "organization": "AIIMS Raipur (Department of Microbiology)",
+            "qualification": "Graduate + DCA, B.Sc (MLT), DMLT, Post Graduate, Ph.D / Medical বা Veterinary ডিগ্রি",
+            "vacancies": "5টি পদ (প্রতিটি পদে 1টি)",
+            "last_date": "07-01-2027",
+            "location": "রায়পুর, ছত্তিশগড় (Chhattisgarh)",
+            "key_points_bn": [
+              "বয়সসীমা ও বেতন: পদ অনুযায়ী সর্বোচ্চ বয়স 30 থেকে 45 বছর; মাসিক বেতন ₹20,000 থেকে ₹75,000 (Laboratory Technician VRDL পদে ₹28,000 + HRA)।",
+              "নির্বাচন প্রক্রিয়া ও তারিখ: 07/01/2027 তারিখে সরাসরি ওয়াক-ইন ইন্টারভিউ (রিপোর্টিং সকাল 9:00টা–9:30টা ও নথি যাচাই 9:30টা–10:30টা) হবে Gate No. 05, Department of Microbiology, Medical College Building, AIIMS Raipur-এ।",
+              "নিয়োগের ধরন ও ফি: এটি চুক্তিভিত্তিক (Contractual) নিয়োগ (বিজ্ঞপ্তি নং Micro/ AIIMS.RPR/Contract/2026/ 992); আবেদন ফি সম্পর্কে বিজ্ঞপ্তিতে উল্লেখ নেই।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/aiims-raipur-recruitment-2026-deo-laboratory-technician-3095683",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2027-01-01 09:22 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "9502edcf6ca5",
+            "title_bn": "GMRC নিয়োগ 2026 - DGM, Asst. Manager ও Draughtsman / Auto CAD Operator পদে 7টি শূন্যপদ",
+            "organization": "Gujarat Metro Rail Corporation (GMRC) Limited",
+            "qualification": "B.E./B.Tech (Electrical / Electronics / Electronics & Communication / Instrumentation Engineering) ও 5-10 বছরের অভিজ্ঞতা; অথবা Diploma সহ Auto CAD সার্টিফিকেশন ও 3 বছরের অভিজ্ঞতা",
+            "vacancies": "7টি পদ",
+            "last_date": "15-01-2027",
+            "location": "Ahmedabad, Gandhinagar, Surat ও Gujarat-এ GMRC-এর যেকোনো প্রকল্প",
+            "key_points_bn": [
+              "বয়সসীমা ও আবেদন ফি: 31 ডিসেম্বর 2026 অনুযায়ী সর্বোচ্চ 32 বছর (Draughtsman), 35 বছর (Asst. Manager) এবং DGM পদের জন্য 45 বছর (চুক্তিভিত্তিক), 57 বছর (ডেপুটেশন) ও 62 বছর (অবসরোত্তর)। বিজ্ঞপ্তিতে আবেদন ফি-এর উল্লেখ নেই।",
+              "বেতনক্রম: পদভেদে ₹33,000 থেকে ₹2,00,000 (IDA স্কেল: Draughtsman ₹33,000-₹1,00,000, Asst. Manager ₹50,000-₹1,60,000, DGM ₹70,000-₹2,00,000); অবসরোত্তর ভিত্তিতে DGM পদের জন্য স্থির বেতন মাসিক ₹1,00,000।",
+              "নির্বাচন ও আবেদন প্রক্রিয়া: বিজ্ঞপ্তি নং GMRCL/HR/RECT/Systems/Dec-2026/36 অনুযায়ী অনলাইনে আবেদন করতে হবে। ব্যক্তিগত ইন্টারভিউ, নথি যাচাইকরণ ও মেডিকেল পরীক্ষার মাধ্যমে প্রার্থী নির্বাচন করা হবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/gmrc-recruitment-2026-draughtsman-auto-cad-operator-3095681",
+            "posted_date": "31/12/2026",
+            "fetched_at_ist": "2027-01-01 09:22 IST",
+            "ai_summarized": true
+          }
+        ]
+      }
+    },
     "2026-12-31": {
       "Morning": {
         "updated_at_ist": "2026-12-31 09:18 IST",

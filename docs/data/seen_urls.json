@@ -1,6 +1,15 @@
 {
   "schema_version": 1,
   "urls": {
+    "https://anilsiriti.in/railway-annual-recruitment-calendar-2027-out": "2027-01-01",
+    "https://freejobalert.com/articles/hssc-group-c-posts-cet-phase-ii-recruitment-2027-3095731": "2027-01-01",
+    "https://freejobalert.com/articles/district-health-society-tiruvannamalai-recruitment-2027-nursing-3095729": "2027-01-01",
+    "https://freejobalert.com/articles/dw-cw-eo-ananthapuramu-recruitment-2026-anganwadi-helper-3095699": "2027-01-01",
+    "https://freejobalert.com/articles/uksssc-recruitment-2026-instructor-electrician-3095715": "2027-01-01",
+    "https://freejobalert.com/articles/rgnau-recruitment-2026-udc-programmer-3095701": "2027-01-01",
+    "https://freejobalert.com/articles/uksssc-recruitment-2026-library-clerk-deputy-librarian-3095693": "2027-01-01",
+    "https://freejobalert.com/articles/aiims-raipur-recruitment-2026-deo-laboratory-technician-3095683": "2027-01-01",
+    "https://freejobalert.com/articles/gmrc-recruitment-2026-draughtsman-auto-cad-operator-3095681": "2027-01-01",
     "https://anilsiriti.in/dsssb-recruitment-2027-out": "2026-12-31",
     "https://freejobalert.com/articles/wapcos-recruitment-2026-computer-operator-nontechnical-3095416": "2026-12-31",
     "https://freejobalert.com/articles/wbprb-constable-recruitment-2026-3095396": "2026-12-31",
@@ -113,6 +122,15 @@
     "https://freejobalert.com/articles/iit-ropar-recruitment-2026-field-assistant-field-investigator-3087321": "2026-12-28"
   },
   "title_org_keys": {
+    "annual|calendar|railway": "2027-01-01",
+    "cet|group|hssc|ii|phase": "2027-01-01",
+    "31|assistant|attender|dispenser|district|doctor|doctors|female|gmch|health|lab|male": "2027-01-01",
+    "160|ananthapuramu|anganwadi|cw|dw|eo|helper|worker": "2027-01-01",
+    "297|electrician|instructor|uksssc": "2027-01-01",
+    "32|programmer|rgnau|udc": "2027-01-01",
+    "20|clerk|deputy|librarian|library|uksssc": "2027-01-01",
+    "aiims|deo|laboratory|raipur|technician": "2027-01-01",
+    "auto|cad|deputy|draughtsman|general|gmrc|manager|operator": "2027-01-01",
     "195|computer|engineer|operator|structure|wapcos": "2026-12-31",
     "985|rifleman|wbprb": "2026-12-31",
     "11|anganwadi|cdpo|helper|sahayika|sangini|worker": "2026-12-31",
