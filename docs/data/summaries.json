@@ -1,7 +1,247 @@
 {
   "schema_version": 1,
-  "last_updated_ist": "2027-01-01 18:08 IST",
+  "last_updated_ist": "2027-01-02 09:12 IST",
   "days": {
+    "2027-01-02": {
+      "Morning": {
+        "updated_at_ist": "2027-01-02 09:12 IST",
+        "session_overview": "আজ 2027-01-02 সকালের ডাইজেস্টে মোট 11টি নিয়োগ বিজ্ঞপ্তি রয়েছে, যার মধ্যে সবচেয়ে বড় সুযোগগুলো হলো HSSC Group C (1,205টি পদ), HSSC ITI Instructor (600টি পদ) এবং UKSSSC ITI Instructor (297টি পদ)। এতে GKK, CSIR-CECRI, CDB, GGSGH ও JMH-সহ বিভিন্ন সংস্থায় 8th/10th/12th পাস, ITI (NTC/NAC/CITS), Diploma, Graduate এবং MBBS/PG/Ph.D যোগ্যতাসম্পন্ন প্রার্থীদের জন্য পদ রয়েছে। দ্রুততম আসন্ন শেষ তারিখগুলো হলো GGSGH (06-01-2027), Innovsource ও JMH (11-01-2027) এবং CSIR-CECRI (13-01-2027), আর HSSC-এর দুটি বড় নিয়োগে আবেদনের শেষ তারিখ 23.01.2027।",
+        "new_count": 11,
+        "jobs": [
+          {
+            "id": "d594741f1ca7",
+            "title_bn": "HSSC Group C নিয়োগ ২০২৭ (১,২০৫টি পদ - ITI, Diploma ও অন্যান্য)",
+            "organization": "HSSC",
+            "qualification": "CET Group C উত্তীর্ণসহ Matric + ITI (Electrician/Wireman/Instrumentation/Surveying), Diploma/Degree (Electrical/Mechanical/Civil/Mining/Instrumentation) বা B.Sc. Geology",
+            "vacancies": "1,205",
+            "last_date": "23.01.2027 (11:59 PM)",
+            "location": "Haryana",
+            "key_points_bn": [
+              "বয়সসীমা ১৮ থেকে ৪২ বছর (হরিয়ানা নিয়ম অনুযায়ী ছাড়); আবেদন ফি: কোনো ফি নেই।",
+              "অনলাইন আবেদন ১১.০১.২০২৭ থেকে ২৩.০১.২০২৭ পর্যন্ত এবং সংশোধন ২৪.০১.২০২৭ থেকে ২৬.০১.২০২৭।",
+              "নির্বাচন প্রক্রিয়া: CET নম্বরের ভিত্তিতে ১০ গুণ প্রার্থীকে ১০০ নম্বরের অফলাইন OMR পরীক্ষায় (১ ঘণ্টা ৪৫ মিনিট) ডাকা হবে; Ex-Agniveers লিখিত পরীক্ষা থেকে অব্যাহতি পাবেন।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/hssc-group-c-recruitment-2027-out-1205-posts-iti-diploma/",
+            "posted_date": "2027-01-01",
+            "fetched_at_ist": "2027-01-02 09:12 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "9da270ee7c29",
+            "title_bn": "HSSC ITI Instructor নিয়োগ ২০২৭ (৬০০টি পদ)",
+            "organization": "HSSC",
+            "qualification": "Haryana CET Group C উত্তীর্ণসহ সংশ্লিষ্ট ট্রেডে NTC/NAC + CITS + অভিজ্ঞতা অথবা Diploma/Degree + অভিজ্ঞতা (পদ অনুযায়ী ভিন্ন)",
+            "vacancies": "600",
+            "last_date": "23 January 2027 (11:59 PM)",
+            "location": "Haryana",
+            "key_points_bn": [
+              "বয়সসীমা ১৮ থেকে ৪২ বছর (নিয়ম অনুযায়ী ছাড়); বেতন স্কেল: FPL-6; আবেদন ফি: কোনো ফি নেই।",
+              "অনলাইন আবেদন ১১ জানুয়ারি থেকে ২৩ জানুয়ারি ২০২৭ পর্যন্ত; সংশোধন ২৪ থেকে ২৬ জানুয়ারি ২০২৭।",
+              "নির্বাচন প্রক্রিয়া: ১০০ নম্বরের অফলাইন OMR পরীক্ষা (১ ঘণ্টা ৪৫ মিনিট); ভুল উত্তরে নেগেটিভ মার্কিং নেই, তবে কোনো বৃত্ত পূরণ না করলে ১ নম্বর কাটা যাবে।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/hssc-iti-instructor-recruitment-2027-out/",
+            "posted_date": "2027-01-01",
+            "fetched_at_ist": "2027-01-02 09:12 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "090b47f94da4",
+            "title_bn": "UKSSSC ITI Instructor (অনুদেশক) নিয়োগ ২০২৭ (২৯৭টি পদ)",
+            "organization": "UKSSSC",
+            "qualification": "সংশ্লিষ্ট Trade-এ NTC/NAC + NCIC (CITS) বা Diploma/Degree + অভিজ্ঞতা (পদ অনুযায়ী ভিন্ন)",
+            "vacancies": "297",
+            "last_date": "11.02.2027",
+            "location": "Uttarakhand",
+            "key_points_bn": [
+              "বয়সসীমা (০১.০৭.২০২৬ অনুযায়ী) ২১ থেকে ৪২ বছর (নিয়ম অনুযায়ী ছাড়); বেতনমান: ₹44,900 থেকে ₹1,42,400 (Level-7)।",
+              "আবেদন ফি: UR/OBC ₹300, SC/ST/EWS/দিব্যাঙ্গ ₹150, অনাথ ₹0; অনলাইন আবেদন ১২ জানুয়ারি থেকে ১১ ফেব্রুয়ারি ২০২৭।",
+              "নির্বাচন প্রক্রিয়া: ১০০ নম্বরের অফলাইন OMR পরীক্ষা (সম্ভাব্য শুরু ৩০ মে ২০২৭, নেগেটিভ মার্কিং ১/৪) ও নথি যাচাই।"
+            ],
+            "source_id": "anilsiriti",
+            "source_name": "Anil Sir ITI",
+            "tag": "ITI / Sarkari",
+            "url": "https://anilsiriti.in/uksssc-iti-instructor-recruitment-2027/",
+            "posted_date": "2027-01-01",
+            "fetched_at_ist": "2027-01-02 09:12 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "0263cc2af248",
+            "title_bn": "GKK নিয়োগ ২০২৭ - Peon, Zonal Assistant ও অন্যান্য পদ (৮টি পদ)",
+            "organization": "GKK",
+            "qualification": "8th, 10th, 12th, Diploma, Graduate (পদ অনুযায়ী)",
+            "vacancies": "8",
+            "last_date": "20 January 2027",
+            "location": "New Delhi, Delhi",
+            "key_points_bn": [
+              "বয়সসীমা পদ অনুযায়ী সর্বোচ্চ ৩৫ বা ৪৫ বছর (Zonal Assistant পদে অবসরপ্রাপ্ত JCO/NCO-দের জন্য ৫৫ বছর পর্যন্ত)।",
+              "মাসিক বেতন পদ অনুযায়ী ₹8,500 থেকে ₹18,000; আবেদন ফি বিজ্ঞপ্তিতে উল্লেখ নেই।",
+              "চুক্তিভিত্তিক এই পদগুলোর জন্য অফলাইনে ডাকযোগে বা সরাসরি আবেদন ২০ জানুয়ারি ২০২৭-এর মধ্যে New Delhi-110003 ঠিকানায় পৌঁছাতে হবে।"
+            ],
+            "source_id": "fja_10th",
+            "source_name": "FreeJobAlert - 10th Pass",
+            "tag": "10th Pass",
+            "url": "https://www.freejobalert.com/articles/gkk-recruitment-2027-peon-zonal-assistant-day-care-attendant-3095963",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-02 09:12 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "91ab2e624239",
+            "title_bn": "Innovsource Technician (CSSD) ওয়াক-ইন নিয়োগ ২০২৭ (২টি পদ)",
+            "organization": "M/s Innovsource Services Pvt. Ltd.",
+            "qualification": "12th (Science) + C.S.S.D. Diploma + 3 yrs অভিজ্ঞতা অথবা B.Sc. + 1 yr অভিজ্ঞতা",
+            "vacancies": "2",
+            "last_date": "11-01-2027",
+            "location": "Visakhapatnam, Andhra Pradesh",
+            "key_points_bn": [
+              "বয়সসীমা সর্বোচ্চ ৩০ বছর; মাসিক এককালীন বেতন: ₹24,260 (অস্থায়ী, প্রাথমিকভাবে ৬ মাসের চুক্তি)।",
+              "ওয়াক-ইন ইন্টারভিউ: ১১ জানুয়ারি ২০২৭ (রিপোর্টিং সকাল ০৯:৩০ থেকে ১০:৩০), স্থান: Homi Bhabha Cancer Hospital Research Centre, Visakhapatnam।",
+              "আবেদন ফি বা লিখিত পরীক্ষার উল্লেখ বিজ্ঞপ্তিতে নেই; মূল সনদ ও ফটোকপি, রিজিউম, প্যান, আধার ও শেষ ৩ মাসের বেতন স্লিপ সাথে আনতে হবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/innovsource-technician-cssd-recruitment-2026-3095967",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-02 09:12 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "cffb1ff12a7e",
+            "title_bn": "CDB ডেপুটেশন নিয়োগ ২০২৭ - UDC, Deputy Director ও অন্যান্য (৯টি পদ)",
+            "organization": "CDB",
+            "qualification": "Master Degree (Horticulture/Agriculture/Plant Sciences/MBA) বা PG Diploma ও সার্ভিস শর্ত (ডেপুটেশন)",
+            "vacancies": "9",
+            "last_date": "17-02-2027",
+            "location": "Kochi, Kerala",
+            "key_points_bn": [
+              "বয়সসীমা সর্বোচ্চ ৫৬ বছর; বেতনমান: Level 4 (₹25,500-81,100) থেকে Level 11 (₹67,700-2,08,700)।",
+              "কেবল কেন্দ্র/রাজ্য সরকার, বিশ্ববিদ্যালয়, গবেষণা প্রতিষ্ঠান, PSU বা স্বায়ত্তশাসিত সংস্থার কর্মরত আধিকারিকরা ডেপুটেশন ভিত্তিতে (সাধারণত ৩ বছর) আবেদন করতে পারবেন।",
+              "আবেদন ফি ও নির্বাচন প্রক্রিয়া বিজ্ঞপ্তিতে উল্লেখ নেই; অফলাইন আবেদন আনুমানিক ১৭ ফেব্রুয়ারি ২০২৭-এর মধ্যে Kochi দপ্তরে পৌঁছাতে হবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/cdb-recruitment-2026-udc-deputy-director-3095961",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-02 09:12 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "c6e09e6039d1",
+            "title_bn": "Sultanpur হোমিওপ্যাথিক অফিস Yoga Instructor নিয়োগ ২০২৭ (৫টি পদ)",
+            "organization": "District Homoeopathic Medical Officer, Sultanpur",
+            "qualification": "BNYS Degree অথবা BA/BSc/MA/MSc (Yoga) + 1 yr exp অথবা PG Diploma + 2 yrs exp অথবা Yoga Wellness Instructor Certificate + 1 yr exp",
+            "vacancies": "5 (Male 2, Female 3)",
+            "last_date": "30 January 2027",
+            "location": "Sultanpur, Uttar Pradesh",
+            "key_points_bn": [
+              "বয়সসীমা ২১ থেকে ৬৫ বছর; মাসিক নির্দিষ্ট সাম্মানিক: পুরুষ ₹8,000 এবং মহিলা ₹5,000 (১ বছরের অস্থায়ী নিয়োগ)।",
+              "নির্বাচন প্রক্রিয়া ইন্টারভিউয়ের মাধ্যমে; আবেদন ফি উল্লেখ নেই, তবে দুটি ₹45 ডাকটিকিটযুক্ত ২৩x১০ খাম পাঠাতে হবে।",
+              "কেবল রেজিস্টার্ড বা স্পিড পোস্টে ৩০ জানুয়ারি ২০২৭ বিকেল ৫:০০টার মধ্যে Dubepur, Sultanpur-227808 ঠিকানায় আবেদন পৌঁছাতে হবে।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/district-homoeopathic-medical-officer-sultanpur-recruitment-2026-yoga-3095927",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-02 09:12 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "1b7aae4d0b95",
+            "title_bn": "MCD GLMH Senior Resident (Anesthesia) ওয়াক-ইন নিয়োগ ২০২৭ (৩টি পদ)",
+            "organization": "MCD GLMH",
+            "qualification": "MBBS এবং Anesthesia বিষয়ে PG Degree/DNB/Diploma",
+            "vacancies": "3 (SC-01, ST-01, OBC-01)",
+            "last_date": "21-01-2027",
+            "location": "New Delhi, Delhi",
+            "key_points_bn": [
+              "বয়সসীমা সর্বোচ্চ ৪৫ বছর (২১.০১.২০২৭ অনুযায়ী, নিয়ম অনুযায়ী ছাড়); বেতনের নির্দিষ্ট অঙ্ক উল্লেখ নেই (MCD নিয়ম অনুযায়ী প্রদেয়)।",
+              "আবেদন ফি (Demand Draft): General/OBC/EWS ₹1,000, SC/ST ₹500 এবং PwD প্রার্থীদের জন্য কোনো ফি নেই।",
+              "ওয়াক-ইন ইন্টারভিউ: ২১ জানুয়ারি ২০২৭ (রেজিস্ট্রেশন সকাল ১০:০০ থেকে দুপুর ০১:০০), স্থান: MS/GLMH চেম্বার, Ajmeri Gate, New Delhi-110002; প্রাথমিকভাবে ৬ মাসের চুক্তি।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/mcd-glmh-senior-resident-anesthesia-recruitment-2027-3095923",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-02 09:12 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "23845e2a7d6a",
+            "title_bn": "CSIR-CECRI-তে Research Associate-I, Project Associate-I ও Project Assistant-II নিয়োগ 2027",
+            "organization": "CSIR-CECRI",
+            "qualification": "Ph.D, M.Sc, Diploma (Mechanical/Chemical Engineering) — পদভেদে ভিন্ন",
+            "vacancies": "6টি (RA-I: 1, PAT-I: 3, PA-II: 2) — অস্থায়ী প্রজেক্ট পদ",
+            "last_date": "13-01-2027",
+            "location": "Karaikudi (ও Mandapam Unit), Tamil Nadu",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: সর্বোচ্চ বয়স 35 বছর (SC/ST/PwBD ও মহিলাদের জন্য 5 বছর এবং OBC-র জন্য 3 বছর ছাড়); আবেদন ফি: উল্লেখ নেই।",
+              "মাসিক স্টাইপেন্ড: পদভেদে ₹20,000 থেকে ₹58,000 + HRA (HCP002502 প্রজেক্টে NET/GATE উত্তীর্ণদের জন্য ₹31,000 + HRA)।",
+              "নির্বাচন ও সময়সূচি: সরাসরি ওয়াক-ইন ইন্টারভিউ 13 January 2027 তারিখে CSIR-CECRI, Karaikudi-তে (রিপোর্টিং সকাল 08:30 AM, 09:30 AM-এর পর প্রবেশ নিষেধ); বিজ্ঞপ্তি নং PS – 01/2027।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/csir-cecri-recruitment-2027-project-associate-project-assistant-3095921",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-02 09:12 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "28d2f7dbfe3f",
+            "title_bn": "GGSGH-এ Senior Resident (Radiology ও Eye) নিয়োগ 2027",
+            "organization": "GGSGH",
+            "qualification": "MBBS সহ PG Degree/Diploma/DNB অথবা সংশ্লিষ্ট বিষয়ে 3 বছরের অভিজ্ঞতা ও বৈধ DMC রেজিস্ট্রেশন",
+            "vacancies": "4টি (Radiology: 2, Eye: 2) — অস্থায়ী অ্যাডহক পদ",
+            "last_date": "06-01-2027",
+            "location": "Raghubir Nagar, New Delhi, Delhi",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: সর্বোচ্চ বয়স 45 বছর; আবেদন ফি: উল্লেখ নেই।",
+              "বেতন ও মেয়াদ: Pay Level-11 অনুযায়ী প্রাথমিক মূল বেতন ₹67,700 - ₹208,700 ও অন্যান্য ভাতা; 89 দিনের জন্য বা নিয়মিত নিয়োগ না হওয়া পর্যন্ত অস্থায়ী ভিত্তিতে।",
+              "নির্বাচন ও সময়সূচি: ওয়াক-ইন ইন্টারভিউ ও মূল নথি যাচাইয়ের মাধ্যমে 6 January 2027 (রিপোর্টিং সকাল 9:30 AM); বিজ্ঞপ্তি নং 3/3/155/2026/Estt./PI/GGSGH/Interview SR/Adhoc basis/-26-28।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/ggsgh-recruitment-2027-senior-resident-3095913",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-02 09:12 IST",
+            "ai_summarized": true
+          },
+          {
+            "id": "54d58328414b",
+            "title_bn": "JMH-এ Senior Resident নিয়োগ 2027 (4টি বিভাগ) — Karol Bagh",
+            "organization": "JMH",
+            "qualification": "MBBS সহ NMC স্বীকৃত PG Degree/Diploma বা সমতুল্য ও Delhi Medical Council রেজিস্ট্রেশন",
+            "vacancies": "4টি (Pathology: 1, Dermatology: 1, Obs & Gyane: 1, Anesthesia: 1) — অস্থায়ী পদ",
+            "last_date": "11-01-2027",
+            "location": "Karol Bagh, New Delhi, Delhi",
+            "key_points_bn": [
+              "বয়সসীমা ও ফি: সর্বোচ্চ বয়স 45 বছর (SC/ST-র জন্য 5 বছর এবং শুধুমাত্র Delhi OBC-র জন্য 3 বছর ছাড়); আবেদন ফি: উল্লেখ নেই।",
+              "বেতন: Pay Matrix Level-11 অনুযায়ী ₹67,700 - ₹208,700 এবং প্রযোজ্য ভাতা।",
+              "নির্বাচন ও শর্ত: ওয়াক-ইন ইন্টারভিউ 11 January 2027 তারিখে (রিপোর্টিং সকাল 11:00 AM); 3 বছর Senior Residency সম্পূর্ণ করা প্রার্থীরা আবেদন করতে পারবেন না; বিজ্ঞপ্তি নং F.4(109)/2026/JMH/Admn/1-3।"
+            ],
+            "source_id": "fja_diploma",
+            "source_name": "FreeJobAlert - Diploma",
+            "tag": "Diploma",
+            "url": "https://www.freejobalert.com/articles/jmh-recruitment-2027-senior-resident-3095901",
+            "posted_date": "01/01/2027",
+            "fetched_at_ist": "2027-01-02 09:12 IST",
+            "ai_summarized": true
+          }
+        ]
+      }
+    },
     "2027-01-01": {
       "Morning": {
         "updated_at_ist": "2027-01-01 09:22 IST",
